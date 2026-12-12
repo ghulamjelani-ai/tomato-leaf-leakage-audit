@@ -1,0 +1,5 @@
+domain,images,in_dup_group_pct,cross_domain_dup_pct,label_conflict_pct,naive_split_leak_pct
+netrokona,2000,2.7,0.0,0.0,2.16
+pakistan,449,39.2,34.74,2.0,8.95
+plantdoc,338,46.15,42.6,1.18,3.62
+plantvillage,9857,3.18,0.0,0.02,2.58

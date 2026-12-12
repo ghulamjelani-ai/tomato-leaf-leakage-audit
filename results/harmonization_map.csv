@@ -1,0 +1,30 @@
+domain,folder,label
+netrokona,Early Blight Leaf,early_blight
+netrokona,Healthy Leaf,healthy
+netrokona,Late Blight leaf,late_blight
+netrokona,Leaf Curl Virus,leaf_curl
+pakistan,Tomato_Early_blight_leaf,early_blight
+pakistan,Tomato_Healthy_leaf,healthy
+pakistan,Tomato_leaf_late_blight,late_blight
+pakistan,Tomato_leaf_yellow_curl_virus,leaf_curl
+plantdoc,test/Tomato Early blight leaf,early_blight
+plantdoc,test/Tomato Septoria leaf spot,
+plantdoc,test/Tomato leaf,healthy
+plantdoc,test/Tomato leaf bacterial spot,
+plantdoc,test/Tomato leaf late blight,late_blight
+plantdoc,test/Tomato leaf mosaic virus,
+plantdoc,test/Tomato leaf yellow virus,leaf_curl
+plantdoc,test/Tomato mold leaf,
+plantdoc,train/Tomato Early blight leaf,early_blight
+plantdoc,train/Tomato Septoria leaf spot,
+plantdoc,train/Tomato leaf,healthy
+plantdoc,train/Tomato leaf bacterial spot,
+plantdoc,train/Tomato leaf late blight,late_blight
+plantdoc,train/Tomato leaf mosaic virus,
+plantdoc,train/Tomato leaf yellow virus,leaf_curl
+plantdoc,train/Tomato mold leaf,
+plantdoc,train/Tomato two spotted spider mites leaf,
+plantvillage,Tomato___Early_blight,early_blight
+plantvillage,Tomato___Late_blight,late_blight
+plantvillage,Tomato___Tomato_Yellow_Leaf_Curl_Virus,leaf_curl
+plantvillage,Tomato___healthy,healthy
