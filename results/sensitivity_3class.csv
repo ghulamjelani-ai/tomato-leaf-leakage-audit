@@ -1,0 +1,11 @@
+config,macroF1_4class,macroF1_3class_noLB,CI_low,CI_high
+resnet18 plantvillage,0.149,0.164,0.113,0.222
+resnet18 netrokona,0.102,0.103,0.031,0.179
+resnet18 plantdoc,0.334,0.41,0.319,0.497
+deit_small plantvillage,0.121,0.127,0.091,0.161
+deit_small netrokona,0.391,0.499,0.43,0.568
+deit_small plantdoc,0.378,0.439,0.347,0.526
+E3 deit_small_domain_balanced,0.488,0.601,0.51,0.683
+E3 deit_small_pooled,0.435,0.554,0.474,0.633
+E3 resnet18_domain_balanced,0.312,0.381,0.288,0.468
+E3 resnet18_pooled,0.364,0.454,0.36,0.541

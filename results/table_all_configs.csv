@@ -1,0 +1,26 @@
+config,ensemble_macroF1,CI95_low,CI95_high
+resnet18 plantvillage,0.149,0.101,0.203
+resnet18 netrokona,0.102,0.045,0.161
+resnet18 plantdoc,0.334,0.261,0.407
+deit_small plantvillage,0.121,0.083,0.162
+deit_small netrokona,0.391,0.332,0.454
+deit_small plantdoc,0.378,0.298,0.453
+E3 deit_small_domain_balanced,0.488,0.407,0.568
+E3 deit_small_pooled,0.435,0.365,0.506
+E3 resnet18_domain_balanced,0.312,0.236,0.387
+E3 resnet18_pooled,0.364,0.287,0.436
+ResNet18 std plantvillage,0.151,0.103,0.204
+ResNet18 +AdaBN plantvillage,0.231,0.172,0.291
+ResNet18 +MixStyle plantvillage,0.141,0.1,0.186
+ResNet18 std netrokona,0.095,0.042,0.155
+ResNet18 +AdaBN netrokona,0.364,0.292,0.437
+ResNet18 +MixStyle netrokona,0.08,0.031,0.135
+ResNet18 std plantdoc,0.327,0.254,0.401
+ResNet18 +AdaBN plantdoc,0.437,0.359,0.513
+ResNet18 +MixStyle plantdoc,0.331,0.254,0.404
+DINOv2 probe plantvillage,0.226,0.177,0.272
+DINOv2 probe netrokona,0.433,0.353,0.513
+DINOv2 probe plantdoc,0.453,0.375,0.524
+DINOv2 probe all3,0.545,0.451,0.629
+UPPER BOUND 5-fold CV in PK-Field,0.599,0.543,0.65
+Train PK-Residual -> PK-Field,0.349,0.271,0.428

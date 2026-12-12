@@ -1,0 +1,7 @@
+A,B,diff,CI95_low,CI95_high,p_boot,p_holm,significant
+ResNet18 +AdaBN plantvillage,ResNet18 std plantvillage,0.0805,0.0032,0.1585,0.042,0.168,no
+ResNet18 +MixStyle plantvillage,ResNet18 std plantvillage,-0.0092,-0.0499,0.0233,0.6992,1.0,no
+ResNet18 +AdaBN netrokona,ResNet18 std netrokona,0.2696,0.1856,0.3541,0.0,0.0,YES
+ResNet18 +MixStyle netrokona,ResNet18 std netrokona,-0.015,-0.0541,0.0232,0.49,1.0,no
+ResNet18 +AdaBN plantdoc,ResNet18 std plantdoc,0.1104,0.0474,0.1739,0.0008,0.004,YES
+ResNet18 +MixStyle plantdoc,ResNet18 std plantdoc,0.0044,-0.0403,0.0468,0.838,1.0,no

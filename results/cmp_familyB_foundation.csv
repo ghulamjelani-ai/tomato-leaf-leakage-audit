@@ -1,0 +1,5 @@
+A,B,diff,CI95_low,CI95_high,p_boot,p_holm,significant
+DINOv2 probe plantvillage,deit_small plantvillage,0.1047,0.0527,0.1543,0.0,0.0,YES
+DINOv2 probe netrokona,deit_small netrokona,0.0426,-0.037,0.1174,0.3068,0.46,no
+DINOv2 probe plantdoc,deit_small plantdoc,0.0754,-0.0128,0.1633,0.0872,0.2616,no
+DINOv2 probe all3,E3 deit_small_domain_balanced,0.0573,-0.037,0.153,0.23,0.46,no
