@@ -1,0 +1,11 @@
+model,dataset,leaf_area_share,explanation_mass_on_leaf,ratio_to_area,mass_in_outer_16px
+ResNet-18 PlantVillage,plantvillage,0.5418,0.6846,1.2635,0.1606
+ResNet-18 Netrokona,plantvillage,0.5418,0.5728,1.0571,0.2326
+ResNet-18 PlantDoc,plantvillage,0.5418,0.6769,1.2493,0.1702
+ResNet-18 all three,plantvillage,0.5418,0.7168,1.3229,0.1316
+DeiT-S all three,plantvillage,0.5418,0.7006,1.293,0.2191
+ResNet-18 PlantVillage,netrokona,0.1831,0.3562,1.9459,0.0981
+ResNet-18 Netrokona,netrokona,0.1831,0.3471,1.8961,0.1064
+ResNet-18 PlantDoc,netrokona,0.1831,0.3225,1.7615,0.1445
+ResNet-18 all three,netrokona,0.1831,0.3496,1.9099,0.1025
+DeiT-S all three,netrokona,0.1831,0.5171,2.8244,0.1537

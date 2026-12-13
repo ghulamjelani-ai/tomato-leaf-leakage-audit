@@ -1,0 +1,6 @@
+{
+ "mapped_share": 0.380416032470827,
+ "test_mapped": 726,
+ "test_sharing_leaf_with_train": 711,
+ "leaves_per_mapped_image": 0.25126700453454254
+}

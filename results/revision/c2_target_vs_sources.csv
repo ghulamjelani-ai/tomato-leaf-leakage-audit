@@ -1,0 +1,828 @@
+rel,set,label,best_inliers,best_ref,ref_dom,ref_label,max_cos
+pakistan/Tomato_Early_blight_leaf/IMG_20251102_153119.jpg,field,early_blight,9,plantdoc/train/Tomato leaf late blight/LB-2-225x300.jpg,plantdoc,late_blight,0.819097638130188
+pakistan/Tomato_Early_blight_leaf/IMG_20251102_153239.jpg,field,early_blight,7,plantdoc/train/Tomato leaf bacterial spot/IMG_2348.jpg,plantdoc_all,,0.8170468211174011
+pakistan/Tomato_Early_blight_leaf/IMG_20251102_153246.jpg,field,early_blight,4,plantdoc/train/Tomato leaf bacterial spot/Tomato-Canker-Marginal-Necrosis-Leaf-GH-Guat-50-QUALITY-10e6dzu.jpg,plantdoc_all,,0.8635367155075073
+pakistan/Tomato_Early_blight_leaf/IMG_20251102_153620.jpg,field,early_blight,6,plantdoc/train/Tomato leaf bacterial spot/Canker-GHTom-CAG-leaf-collapse-copy-50-QUALITY-1ur7cyk.jpg,plantdoc_all,,0.8310943245887756
+pakistan/Tomato_Early_blight_leaf/IMG_20251102_154008.jpg,field,early_blight,6,plantdoc/train/Tomato mold leaf/tomato-leaf-2.jpg,plantdoc_all,,0.9173603653907776
+pakistan/Tomato_Early_blight_leaf/IMG_20251102_154702.jpg,field,early_blight,5,plantdoc/train/Tomato Septoria leaf spot/tomato-early-blight-e1437503226856.jpg,plantdoc_all,,0.700397253036499
+pakistan/Tomato_Early_blight_leaf/IMG_20251102_154710.jpg,field,early_blight,6,plantdoc/train/Tomato Early blight leaf/Tomato-Early-Blight.jpg,plantdoc,early_blight,0.7929596900939941
+pakistan/Tomato_Early_blight_leaf/IMG_20251102_155059.jpg,field,early_blight,7,plantdoc/train/Tomato Septoria leaf spot/5866245865865216.jpeg.jpg,plantdoc_all,,0.8851407170295715
+pakistan/Tomato_Early_blight_leaf/IMG_20251102_155133.jpg,field,early_blight,4,plantdoc/test/Tomato Early blight leaf/1234080-Early-Blight.jpg,plantdoc,early_blight,0.7918418645858765
+pakistan/Tomato_Early_blight_leaf/IMG_20251102_155138.jpg,field,early_blight,6,plantdoc/train/Tomato Septoria leaf spot/Tomato+leaf+spot2.jpg,plantdoc_all,,0.7557078003883362
+pakistan/Tomato_Early_blight_leaf/IMG_20251102_155144.jpg,field,early_blight,6,plantdoc/train/Tomato Septoria leaf spot/Sept9-300x225.jpg,plantdoc_all,,0.6809723377227783
+pakistan/Tomato_Early_blight_leaf/IMG_20251102_155205.jpg,field,early_blight,8,plantdoc/train/Tomato leaf late blight/2017-08-27%2B-%2BLate%2BBlight%2Bon%2BGypsy%2B1.jpg,plantdoc,late_blight,0.6167182922363281
+pakistan/Tomato_Early_blight_leaf/IMG_20251102_155246.jpg,field,early_blight,6,plantdoc/train/Tomato Early blight leaf/Tomato-early-blight_1_1-12wmver.jpg,plantdoc,early_blight,0.7828457951545715
+pakistan/Tomato_Early_blight_leaf/IMG_20251102_155250.jpg,field,early_blight,5,plantdoc/train/Tomato mold leaf/23633262_1572609386115825_1396180255_o.jpg,plantdoc_all,,0.8532810807228088
+pakistan/Tomato_Early_blight_leaf/IMG_20251102_155305.jpg,field,early_blight,5,plantdoc/train/Tomato leaf mosaic virus/tomato-mosaic-virus-1.jpg,plantdoc_all,,0.8499525785446167
+pakistan/Tomato_Early_blight_leaf/IMG_20251102_155435.jpg,field,early_blight,6,plantdoc/train/Tomato leaf late blight/IMG_1526.jpg,plantdoc,late_blight,0.8287373781204224
+pakistan/Tomato_Early_blight_leaf/IMG_20251102_155511.jpg,field,early_blight,7,plantdoc/train/Tomato mold leaf/23633262_1572609386115825_1396180255_o.jpg,plantdoc_all,,0.8687583804130554
+pakistan/Tomato_Early_blight_leaf/IMG_20251102_155609.jpg,field,early_blight,6,plantdoc/test/Tomato leaf late blight/636368370164094909-late-blight-15-.jpg,plantdoc,late_blight,0.5899307727813721
+pakistan/Tomato_Early_blight_leaf/IMG_20251102_155634.jpg,field,early_blight,0,plantdoc/train/Tomato Early blight leaf/100_46341.jpg,plantdoc,early_blight,0.6198738813400269
+pakistan/Tomato_Early_blight_leaf/IMG_20251102_155726.jpg,field,early_blight,6,plantdoc/train/Tomato leaf late blight/Tomato-late-blight-leaf-Margaret-McGrath-Cornell-Bugwood.jpg,plantdoc,late_blight,0.7016277313232422
+pakistan/Tomato_Early_blight_leaf/IMG_20251102_155827.jpg,field,early_blight,4,plantdoc/train/Tomato Septoria leaf spot/BCH%20medium%20thumbnail%20for%20upload%20%2861%29.jpg,plantdoc_all,,0.8323741555213928
+pakistan/Tomato_Early_blight_leaf/IMG_20251102_160035.jpg,field,early_blight,4,plantdoc/train/Tomato Early blight leaf/Tomato-Alternaria-Early-Blight.jpg,plantdoc,early_blight,0.718584418296814
+pakistan/Tomato_Early_blight_leaf/IMG_20251102_160221.jpg,field,early_blight,6,plantdoc/train/Tomato Early blight leaf/gn201410308259997ar-jpg.jpg,plantdoc,early_blight,0.717006504535675
+pakistan/Tomato_Early_blight_leaf/IMG_20251102_160234.jpg,field,early_blight,4,plantdoc/test/Tomato Septoria leaf spot/636227737977191231-septoria-leaf-spot-VT.jpg,plantdoc_all,,0.7154334187507629
+pakistan/Tomato_Early_blight_leaf/IMG_20251102_160523.jpg,field,early_blight,5,plantdoc/train/Tomato leaf mosaic virus/TNRV2.jpg,plantdoc_all,,0.6968782544136047
+pakistan/Tomato_Early_blight_leaf/IMG_20251102_160922.jpg,field,early_blight,7,plantdoc/train/Tomato leaf bacterial spot/39765006175_e2f0da764d_b.jpg,plantdoc_all,,0.8174145221710205
+pakistan/Tomato_Early_blight_leaf/IMG_20251102_160925.jpg,field,early_blight,6,plantdoc/train/Tomato leaf late blight/dsc_4621c.jpg,plantdoc,late_blight,0.8100515604019165
+pakistan/Tomato_Early_blight_leaf/IMG_20251102_160940.jpg,field,early_blight,8,plantdoc/train/Tomato leaf late blight/IMG_1526.jpg,plantdoc,late_blight,0.7653555274009705
+pakistan/Tomato_Early_blight_leaf/IMG_20251102_161007.jpg,field,early_blight,6,plantdoc/train/Tomato Septoria leaf spot/BCH%20medium%20thumbnail%20for%20upload%20%2861%29.jpg,plantdoc_all,,0.8132445216178894
+pakistan/Tomato_Early_blight_leaf/IMG_20251102_161020.jpg,field,early_blight,7,plantdoc/train/Tomato leaf bacterial spot/71c944d61b08f6373a9a38d3c250cb2e.jpg,plantdoc_all,,0.8469874858856201
+pakistan/Tomato_Early_blight_leaf/IMG_20251102_161104.jpg,field,early_blight,8,plantdoc/train/Tomato Septoria leaf spot/tomato-septoria-5-500x384.jpg,plantdoc_all,,0.7698060870170593
+pakistan/Tomato_Early_blight_leaf/IMG_20251102_161134.jpg,field,early_blight,4,plantdoc/train/Tomato leaf late blight/photo-2.jpg,plantdoc,late_blight,0.6479835510253906
+pakistan/Tomato_Early_blight_leaf/IMG_20251102_161144.jpg,field,early_blight,6,plantdoc/train/Tomato Early blight leaf/Diseased-Tomato-Plant.jpg,plantdoc,early_blight,0.7276949286460876
+pakistan/Tomato_Early_blight_leaf/IMG_20251102_161230.jpg,field,early_blight,5,plantdoc/train/Tomato leaf late blight/photo-2.jpg,plantdoc,late_blight,0.7365134954452515
+pakistan/Tomato_Early_blight_leaf/IMG_20251102_161239.jpg,field,early_blight,6,plantdoc/train/Tomato Septoria leaf spot/TomatoDisease_IMG_2744_2016Jul01_original.JPG?1472858324.jpg,plantdoc_all,,0.7800729274749756
+pakistan/Tomato_Early_blight_leaf/IMG_20251102_161544.jpg,field,early_blight,5,plantdoc/train/Tomato mold leaf/Leaf-mold-caused-by-the-fungal-pathogen-Passalore-fulva-in-tomatoes.jpg,plantdoc_all,,0.8981733918190002
+pakistan/Tomato_Early_blight_leaf/_storage_emulated_0_DCIM_Camera_IMG_20251102_155855.jpg,field,early_blight,6,plantdoc/train/Tomato mold leaf/23633262_1572609386115825_1396180255_o.jpg,plantdoc_all,,0.793967604637146
+pakistan/Tomato_Early_blight_leaf/_storage_emulated_0_DCIM_Camera_IMG_20251102_161045.jpg,field,early_blight,7,plantdoc/train/Tomato mold leaf/leaf%2Binf%2B800%2B1.jpg,plantdoc_all,,0.7216897010803223
+pakistan/Tomato_Early_blight_leaf/_storage_emulated_0_DCIM_Camera_IMG_20251102_161217.jpg,field,early_blight,5,plantdoc/test/Tomato Early blight leaf/dscn3175.jpg,plantdoc,early_blight,0.7200585007667542
+pakistan/Tomato_Healthy_leaf/IMG_20251102_152940.jpg,field,healthy,5,plantdoc/train/Tomato leaf bacterial spot/Canker-GHTom-CAG-leaf-collapse-copy-50-QUALITY-1ur7cyk.jpg,plantdoc_all,,0.8780103325843811
+pakistan/Tomato_Healthy_leaf/IMG_20251102_153304.jpg,field,healthy,5,plantdoc/train/Tomato Early blight leaf/p1020083cs.jpg,plantdoc,early_blight,0.830479085445404
+pakistan/Tomato_Healthy_leaf/IMG_20251102_153353.jpg,field,healthy,7,plantdoc/train/Tomato mold leaf/23633262_1572609386115825_1396180255_o.jpg,plantdoc_all,,0.8630263209342957
+pakistan/Tomato_Healthy_leaf/IMG_20251102_153538.jpg,field,healthy,7,plantdoc/test/Tomato leaf/IMG_1246.jpg,plantdoc,healthy,0.9203176498413086
+pakistan/Tomato_Healthy_leaf/IMG_20251102_155139.jpg,field,healthy,6,plantdoc/train/Tomato leaf yellow virus/yellowing.JPG.jpg,plantdoc,leaf_curl,0.8563117384910583
+pakistan/Tomato_Healthy_leaf/IMG_20251102_160342.jpg,field,healthy,4,plantdoc/train/Tomato leaf mosaic virus/tmv-tomato-16.jpg,plantdoc_all,,0.8706308603286743
+pakistan/Tomato_Healthy_leaf/IMG_20251102_161615.jpg,field,healthy,5,plantdoc/train/Tomato leaf late blight/August-17-2012-Supplemental-6.jpg,plantdoc,late_blight,0.8447254300117493
+pakistan/Tomato_Healthy_leaf/IMG_20251102_161616.jpg,field,healthy,5,plantdoc/train/Tomato mold leaf/Leaf-mold-caused-by-the-fungal-pathogen-Passalore-fulva-in-tomatoes.jpg,plantdoc_all,,0.8405861854553223
+pakistan/Tomato_Healthy_leaf/IMG_20251102_161618.jpg,field,healthy,7,plantdoc/train/Tomato leaf late blight/tomato-late-blight-conn-2015-139rcs.jpg,plantdoc,late_blight,0.8296013474464417
+pakistan/Tomato_Healthy_leaf/IMG_20251102_161619.jpg,field,healthy,5,plantdoc/train/Tomato leaf late blight/August-17-2012-Supplemental-6.jpg,plantdoc,late_blight,0.8614752888679504
+pakistan/Tomato_Healthy_leaf/IMG_20251102_161622.jpg,field,healthy,5,plantdoc/train/Tomato mold leaf/Leaf-mold-caused-by-the-fungal-pathogen-Passalore-fulva-in-tomatoes.jpg,plantdoc_all,,0.7792518734931946
+pakistan/Tomato_Healthy_leaf/IMG_20251102_161624.jpg,field,healthy,5,plantdoc/train/Tomato leaf bacterial spot/71c944d61b08f6373a9a38d3c250cb2e.jpg,plantdoc_all,,0.853786051273346
+pakistan/Tomato_Healthy_leaf/IMG_20251102_161625.jpg,field,healthy,4,plantdoc/train/Tomato Septoria leaf spot/BCH%20medium%20thumbnail%20for%20upload%20%2861%29.jpg,plantdoc_all,,0.8871521353721619
+pakistan/Tomato_Healthy_leaf/IMG_20251102_161629.jpg,field,healthy,5,plantdoc/train/Tomato leaf mosaic virus/image024.jpg,plantdoc_all,,0.8314896821975708
+pakistan/Tomato_Healthy_leaf/IMG_20251102_161633.jpg,field,healthy,5,plantdoc/train/Tomato leaf/happier-inside.jpg,plantdoc,healthy,0.8795067071914673
+pakistan/Tomato_Healthy_leaf/IMG_20251102_161637.jpg,field,healthy,6,plantdoc/train/Tomato Septoria leaf spot/septoria-leaf-spot-treatment-leaf-spot-septoria-leaf-spot-soil-treatment-septoria-leaf-spot-tomato-organic-treatment.jpg,plantdoc_all,,0.8863569498062134
+pakistan/Tomato_Healthy_leaf/IMG_20251102_161638.jpg,field,healthy,5,plantdoc/train/Tomato Septoria leaf spot/BCH%20medium%20thumbnail%20for%20upload%20%2861%29.jpg,plantdoc_all,,0.8721398711204529
+pakistan/Tomato_Healthy_leaf/IMG_20251102_161643.jpg,field,healthy,0,plantdoc/test/Tomato leaf/IMG_1246.jpg,plantdoc,healthy,0.7720960378646851
+pakistan/Tomato_Healthy_leaf/IMG_20251102_161647.jpg,field,healthy,5,plantdoc/train/Tomato leaf bacterial spot/Tomato%20greenhouse%20phythotoxicity03F.JPG.jpg,plantdoc_all,,0.866005003452301
+pakistan/Tomato_Healthy_leaf/IMG_20251102_161649.jpg,field,healthy,0,plantdoc/train/Tomato leaf mosaic virus/image018.jpg,plantdoc_all,,0.8425042033195496
+pakistan/Tomato_Healthy_leaf/IMG_20251102_161652.jpg,field,healthy,4,plantdoc/train/Tomato leaf yellow virus/5146.jpg,plantdoc,leaf_curl,0.8326155543327332
+pakistan/Tomato_Healthy_leaf/IMG_20251102_161657.jpg,field,healthy,4,plantdoc/train/Tomato Early blight leaf/spotonleaf1.jpg,plantdoc,early_blight,0.8636031150817871
+pakistan/Tomato_Healthy_leaf/IMG_20251102_161703.jpg,field,healthy,5,plantdoc/train/Tomato mold leaf/leaf_mold1.jpg,plantdoc_all,,0.8114411234855652
+pakistan/Tomato_Healthy_leaf/IMG_20251102_161709.jpg,field,healthy,5,plantdoc/train/Tomato mold leaf/P1020365.jpg,plantdoc_all,,0.840850293636322
+pakistan/Tomato_Healthy_leaf/IMG_20251102_161719.jpg,field,healthy,5,plantdoc/train/Tomato mold leaf/23601051_1572608349449262_2029169498_o.jpg,plantdoc_all,,0.8507691025733948
+pakistan/Tomato_Healthy_leaf/IMG_20251102_161720.jpg,field,healthy,4,plantdoc/train/Tomato mold leaf/Tomato+leaf+mold.jpg,plantdoc_all,,0.8533493876457214
+pakistan/Tomato_Healthy_leaf/IMG_20251102_161733.jpg,field,healthy,7,netrokona/Healthy Leaf/image_0238.jpg,netrokona,healthy,0.8466653823852539
+pakistan/Tomato_Healthy_leaf/IMG_20251102_161748.jpg,field,healthy,0,plantdoc/train/Tomato mold leaf/leaf_mold1.jpg,plantdoc_all,,0.7758198976516724
+pakistan/Tomato_Healthy_leaf/IMG_20251102_161752.jpg,field,healthy,5,plantdoc/train/Tomato leaf bacterial spot/Bacterial-spot-tomato.jpg,plantdoc_all,,0.9042021036148071
+pakistan/Tomato_Healthy_leaf/IMG_20251102_161755.jpg,field,healthy,5,plantdoc/train/Tomato leaf bacterial spot/71c944d61b08f6373a9a38d3c250cb2e.jpg,plantdoc_all,,0.8404169082641602
+pakistan/Tomato_Healthy_leaf/IMG_20251102_161800.jpg,field,healthy,0,plantdoc/train/Tomato leaf/happier-inside.jpg,plantdoc,healthy,0.8216934204101562
+pakistan/Tomato_Healthy_leaf/IMG_20251102_161804.jpg,field,healthy,5,plantdoc/train/Tomato leaf bacterial spot/71c944d61b08f6373a9a38d3c250cb2e.jpg,plantdoc_all,,0.8480665683746338
+pakistan/Tomato_Healthy_leaf/IMG_20251102_161810.jpg,field,healthy,4,plantdoc/train/Tomato Early blight leaf/tomato_early-blight_03_zoom.jpg,plantdoc,early_blight,0.8131821155548096
+pakistan/Tomato_Healthy_leaf/IMG_20251102_161812.jpg,field,healthy,5,plantdoc/train/Tomato leaf bacterial spot/Tomato2_original.JPG?1472597932.jpg,plantdoc_all,,0.8400476574897766
+pakistan/Tomato_Healthy_leaf/IMG_20251102_161815.jpg,field,healthy,5,plantdoc/train/Tomato mold leaf/Leaf-mold-caused-by-the-fungal-pathogen-Passalore-fulva-in-tomatoes.jpg,plantdoc_all,,0.8703156113624573
+pakistan/Tomato_Healthy_leaf/IMG_20251102_161817.jpg,field,healthy,5,plantdoc/train/Tomato Septoria leaf spot/tomato-badleaves.jpg,plantdoc_all,,0.8082185387611389
+pakistan/Tomato_Healthy_leaf/IMG_20251102_161819.jpg,field,healthy,5,plantdoc/train/Tomato mold leaf/Leaf-mold-caused-by-the-fungal-pathogen-Passalore-fulva-in-tomatoes.jpg,plantdoc_all,,0.8685654997825623
+pakistan/Tomato_Healthy_leaf/IMG_20251102_161822.jpg,field,healthy,5,plantdoc/test/Tomato leaf mosaic virus/tmv-tomato-34.jpg,plantdoc_all,,0.8713093996047974
+pakistan/Tomato_Healthy_leaf/IMG_20251102_161824.jpg,field,healthy,5,plantdoc/test/Tomato leaf mosaic virus/tmv-tomato-34.jpg,plantdoc_all,,0.828978955745697
+pakistan/Tomato_Healthy_leaf/IMG_20251102_161826.jpg,field,healthy,5,plantdoc/train/Tomato mold leaf/leaf_mold1.jpg,plantdoc_all,,0.8692405223846436
+pakistan/Tomato_Healthy_leaf/IMG_20251102_161827.jpg,field,healthy,5,plantdoc/train/Tomato leaf late blight/Late-Blight-A.jpg,plantdoc,late_blight,0.869601845741272
+pakistan/Tomato_Healthy_leaf/IMG_20251102_161833.jpg,field,healthy,5,plantdoc/train/Tomato leaf bacterial spot/photo-764060.JPG.jpg,plantdoc_all,,0.8434047102928162
+pakistan/Tomato_Healthy_leaf/IMG_20251102_161837.jpg,field,healthy,5,plantdoc/train/Tomato Septoria leaf spot/TomatoDisease_IMG_2744_2016Jul01_original.JPG?1472858324.jpg,plantdoc_all,,0.833031952381134
+pakistan/Tomato_Healthy_leaf/IMG_20251102_161844.jpg,field,healthy,5,plantdoc/train/Tomato leaf bacterial spot/110608-01-8356c-lg.jpg,plantdoc_all,,0.9108520150184631
+pakistan/Tomato_Healthy_leaf/IMG_20251102_161850.jpg,field,healthy,6,plantdoc/test/Tomato leaf/IMG_1246.jpg,plantdoc,healthy,0.894576907157898
+pakistan/Tomato_Healthy_leaf/IMG_20251102_161853.jpg,field,healthy,5,plantdoc/train/Tomato leaf bacterial spot/Canker-GHTom-CAG-leaf-collapse-copy-50-QUALITY-1ur7cyk.jpg,plantdoc_all,,0.8996893167495728
+pakistan/Tomato_Healthy_leaf/IMG_20251102_161856.jpg,field,healthy,4,plantdoc/train/Tomato Early blight leaf/p1020083cs.jpg,plantdoc,early_blight,0.9033949971199036
+pakistan/Tomato_Healthy_leaf/IMG_20251102_161859.jpg,field,healthy,8,plantdoc/train/Tomato leaf bacterial spot/71c944d61b08f6373a9a38d3c250cb2e.jpg,plantdoc_all,,0.8358644247055054
+pakistan/Tomato_Healthy_leaf/IMG_20251102_161931.jpg,field,healthy,6,plantdoc/test/Tomato mold leaf/dscn6689.jpg,plantdoc_all,,0.8688376545906067
+pakistan/Tomato_Healthy_leaf/IMG_20251102_161933.jpg,field,healthy,6,plantdoc/train/Tomato leaf bacterial spot/71c944d61b08f6373a9a38d3c250cb2e.jpg,plantdoc_all,,0.8900720477104187
+pakistan/Tomato_Healthy_leaf/IMG_20251102_161935.jpg,field,healthy,6,plantdoc/train/Tomato leaf mosaic virus/tomato-mosaic-virus-1.jpg,plantdoc_all,,0.9035391211509705
+pakistan/Tomato_Healthy_leaf/IMG_20251102_161940.jpg,field,healthy,7,plantdoc/train/Tomato leaf bacterial spot/71c944d61b08f6373a9a38d3c250cb2e.jpg,plantdoc_all,,0.8369435667991638
+pakistan/Tomato_Healthy_leaf/IMG_20251102_161944.jpg,field,healthy,7,plantdoc/train/Tomato leaf mosaic virus/image024.jpg,plantdoc_all,,0.8625366687774658
+pakistan/Tomato_Healthy_leaf/IMG_20251102_161948.jpg,field,healthy,5,plantdoc/train/Tomato leaf mosaic virus/tomato-mosaic-virus-1.jpg,plantdoc_all,,0.8939570188522339
+pakistan/Tomato_Healthy_leaf/IMG_20251102_161954.jpg,field,healthy,5,plantdoc/train/Tomato leaf bacterial spot/photo-764060.JPG.jpg,plantdoc_all,,0.8525327444076538
+pakistan/Tomato_Healthy_leaf/IMG_20251102_162005.jpg,field,healthy,0,plantdoc/test/Tomato leaf mosaic virus/tmv-tomato-34.jpg,plantdoc_all,,0.8749552965164185
+pakistan/Tomato_Healthy_leaf/IMG_20251102_162015.jpg,field,healthy,6,plantdoc/train/Tomato leaf bacterial spot/3182.jpg,plantdoc_all,,0.8345937728881836
+pakistan/Tomato_Healthy_leaf/IMG_20251102_162020.jpg,field,healthy,6,plantdoc/train/Tomato leaf/PxWBE.jpg,plantdoc,healthy,0.7884539365768433
+pakistan/Tomato_Healthy_leaf/IMG_20251102_162022.jpg,field,healthy,6,plantdoc/train/Tomato mold leaf/leafmoldtomato2.jpg,plantdoc_all,,0.8371534943580627
+pakistan/Tomato_Healthy_leaf/IMG_20251102_162024.jpg,field,healthy,0,plantdoc/train/Tomato leaf/happier-inside.jpg,plantdoc,healthy,0.8689570426940918
+pakistan/Tomato_Healthy_leaf/IMG_20251102_162033.jpg,field,healthy,5,plantdoc/train/Tomato Septoria leaf spot/BCH%20medium%20thumbnail%20for%20upload%20%2861%29.jpg,plantdoc_all,,0.8171871304512024
+pakistan/Tomato_Healthy_leaf/IMG_20251102_162036.jpg,field,healthy,6,plantdoc/train/Tomato Septoria leaf spot/5775225744523264.jpeg.jpg,plantdoc_all,,0.8162181377410889
+pakistan/Tomato_Healthy_leaf/IMG_20251102_162040.jpg,field,healthy,4,plantdoc/train/Tomato leaf bacterial spot/Bacterial-spot-on-tomato-leaves.jpg,plantdoc_all,,0.8385183215141296
+pakistan/Tomato_Healthy_leaf/IMG_20251102_162042.jpg,field,healthy,4,plantdoc/train/Tomato leaf late blight/TomatoBlight.JPG.jpg,plantdoc,late_blight,0.8555528521537781
+pakistan/Tomato_Healthy_leaf/IMG_20251102_162044.jpg,field,healthy,4,plantdoc/train/Tomato mold leaf/leaf%2Binf%2B800%2B1.jpg,plantdoc_all,,0.8664495348930359
+pakistan/Tomato_Healthy_leaf/IMG_20251102_162045.jpg,field,healthy,6,plantdoc/test/Tomato leaf/DSCN1015.JPG.jpg,plantdoc,healthy,0.8033409714698792
+pakistan/Tomato_leaf_late_blight/IMG_20251102_155132.jpg,field,late_blight,5,plantdoc/train/Tomato leaf bacterial spot/pddl-highlights-fig-1-bact-spot.jpg,plantdoc_all,,0.8600872159004211
+pakistan/Tomato_leaf_late_blight/IMG_20251102_155447.jpg,field,late_blight,4,plantdoc/train/Tomato leaf late blight/symptoms_of_late_blight_0.jpg,plantdoc,late_blight,0.704565703868866
+pakistan/Tomato_leaf_late_blight/IMG_20251102_155822.jpg,field,late_blight,5,plantdoc/train/Tomato Early blight leaf/gn201410308259997ar-jpg.jpg,plantdoc,early_blight,0.7775152325630188
+pakistan/Tomato_leaf_late_blight/IMG_20251102_160928.jpg,field,late_blight,6,plantdoc/train/Tomato mold leaf/23633262_1572609386115825_1396180255_o.jpg,plantdoc_all,,0.8872495293617249
+pakistan/Tomato_leaf_late_blight/IMG_20251102_161026.jpg,field,late_blight,0,plantdoc/train/Tomato Septoria leaf spot/tomato-septoria-3-500x384.jpg,plantdoc_all,,0.670471727848053
+pakistan/Tomato_leaf_late_blight/IMG_20251102_161536.jpg,field,late_blight,7,plantdoc/train/Tomato Early blight leaf/gn201410308259997ar-jpg.jpg,plantdoc,early_blight,0.8242923021316528
+pakistan/Tomato_leaf_late_blight/IMG_20251102_161541.jpg,field,late_blight,6,plantdoc/train/Tomato leaf bacterial spot/Canker-GHTom-CAG-leaf-collapse-copy-50-QUALITY-1ur7cyk.jpg,plantdoc_all,,0.8525070548057556
+pakistan/Tomato_leaf_yellow_curl_virus/IMG_20251102_153430.jpg,field,leaf_curl,7,plantdoc/train/Tomato Early blight leaf/gn201410308259997ar-jpg.jpg,plantdoc,early_blight,0.7993544340133667
+pakistan/Tomato_leaf_yellow_curl_virus/IMG_20251102_153921.jpg,field,leaf_curl,5,plantdoc/train/Tomato leaf late blight/photo-2.jpg,plantdoc,late_blight,0.8529274463653564
+pakistan/Tomato_leaf_yellow_curl_virus/IMG_20251102_154334.jpg,field,leaf_curl,6,plantdoc/train/Tomato leaf late blight/Tomato_Blight_Leaves.JPG.jpg,plantdoc,late_blight,0.8513709902763367
+pakistan/Tomato_leaf_yellow_curl_virus/IMG_20251102_154339.jpg,field,leaf_curl,5,plantdoc/train/Tomato leaf late blight/symptoms_of_late_blight_0.jpg,plantdoc,late_blight,0.8655123710632324
+pakistan/Tomato_leaf_yellow_curl_virus/IMG_20251102_154344.jpg,field,leaf_curl,6,plantdoc/train/Tomato Septoria leaf spot/5454635393351680.jpeg.jpg,plantdoc_all,,0.843427836894989
+pakistan/Tomato_leaf_yellow_curl_virus/IMG_20251102_154350.jpg,field,leaf_curl,6,plantdoc/train/Tomato leaf yellow virus/tomato-yellow-leaf-curl-virus-tomato-1.jpg,plantdoc,leaf_curl,0.8656520247459412
+pakistan/Tomato_leaf_yellow_curl_virus/IMG_20251102_154355.jpg,field,leaf_curl,11,plantdoc/train/Tomato mold leaf/leafmoldtomato1.jpg,plantdoc_all,,0.8038169145584106
+pakistan/Tomato_leaf_yellow_curl_virus/IMG_20251102_155012.jpg,field,leaf_curl,5,plantdoc/train/Tomato leaf bacterial spot/tomato1A.jpg,plantdoc_all,,0.9050187468528748
+pakistan/Tomato_leaf_yellow_curl_virus/IMG_20251102_155031.jpg,field,leaf_curl,4,plantdoc/train/Tomato mold leaf/leaf_mold_tomato6x1200.jpg,plantdoc_all,,0.854356586933136
+pakistan/Tomato_leaf_yellow_curl_virus/IMG_20251102_155036.jpg,field,leaf_curl,4,plantdoc/train/Tomato mold leaf/Leaf-mold-caused-by-the-fungal-pathogen-Passalore-fulva-in-tomatoes.jpg,plantdoc_all,,0.8611624240875244
+pakistan/Tomato_leaf_yellow_curl_virus/IMG_20251102_155041.jpg,field,leaf_curl,6,plantdoc/train/Tomato mold leaf/leafmoldtomato1.jpg,plantdoc_all,,0.886395275592804
+pakistan/Tomato_leaf_yellow_curl_virus/IMG_20251102_155042.jpg,field,leaf_curl,6,plantdoc/train/Tomato leaf late blight/Late-blight-symptoms-on-tomato-leaves-1r3uhy2.jpg,plantdoc,late_blight,0.7400842308998108
+pakistan/Tomato_leaf_yellow_curl_virus/IMG_20251102_155049.jpg,field,leaf_curl,5,plantdoc/train/Tomato mold leaf/DSCN2697.jpg,plantdoc_all,,0.7814267873764038
+pakistan/Tomato_leaf_yellow_curl_virus/IMG_20251102_155054.jpg,field,leaf_curl,4,plantdoc/train/Tomato leaf/20160428_080421.jpg,plantdoc,healthy,0.5922255516052246
+pakistan/Tomato_leaf_yellow_curl_virus/IMG_20251102_155103.jpg,field,leaf_curl,5,plantdoc/train/Tomato mold leaf/top-leaf-mold-Fulva-fulvea-WN.jpg,plantdoc_all,,0.8527709245681763
+pakistan/Tomato_leaf_yellow_curl_virus/IMG_20251102_155115.jpg,field,leaf_curl,17,plantdoc/train/Tomato leaf yellow virus/TYLCVDFerrinlr.jpg,plantdoc,leaf_curl,0.84505295753479
+pakistan/Tomato_leaf_yellow_curl_virus/IMG_20251102_155119.jpg,field,leaf_curl,8,plantdoc/train/Tomato leaf mosaic virus/fig2-2k11-1-12.jpg,plantdoc_all,,0.8264199495315552
+pakistan/Tomato_leaf_yellow_curl_virus/IMG_20251102_155150.jpg,field,leaf_curl,6,plantdoc/test/Tomato leaf late blight/image.jpg,plantdoc,late_blight,0.830810546875
+pakistan/Tomato_leaf_yellow_curl_virus/IMG_20251102_155154.jpg,field,leaf_curl,5,plantdoc/train/Tomato leaf bacterial spot/Canker-GHTom-CAG-leaf-collapse-copy-50-QUALITY-1ur7cyk.jpg,plantdoc_all,,0.7441627383232117
+pakistan/Tomato_leaf_yellow_curl_virus/IMG_20251102_155156.jpg,field,leaf_curl,6,plantdoc/train/Tomato Early blight leaf/Tomato-Early-Blight.jpg,plantdoc,early_blight,0.8618835806846619
+pakistan/Tomato_leaf_yellow_curl_virus/IMG_20251102_155213.jpg,field,leaf_curl,6,plantdoc/train/Tomato mold leaf/GIVXB.jpg,plantdoc_all,,0.8250275254249573
+pakistan/Tomato_leaf_yellow_curl_virus/IMG_20251102_155358.jpg,field,leaf_curl,7,plantdoc/test/Tomato Early blight leaf/Shoemaker_7068.JPG.jpg,plantdoc,early_blight,0.8172903060913086
+pakistan/Tomato_leaf_yellow_curl_virus/IMG_20251102_155916.jpg,field,leaf_curl,4,plantdoc/test/Tomato leaf/Tomato59.JPG.jpg,plantdoc,healthy,0.807729184627533
+pakistan/Tomato_leaf_yellow_curl_virus/IMG_20251102_155927.jpg,field,leaf_curl,4,plantdoc/train/Tomato leaf mosaic virus/tomato-mosaic-virus-1.jpg,plantdoc_all,,0.8690520524978638
+pakistan/Tomato_leaf_yellow_curl_virus/IMG_20251102_160455.jpg,field,leaf_curl,5,plantdoc/test/Tomato Early blight leaf/1234080-Early-Blight.jpg,plantdoc,early_blight,0.8122037053108215
+pakistan/Tomato_leaf_yellow_curl_virus/IMG_20251102_160553.jpg,field,leaf_curl,2,plantdoc/test/Tomato Early blight leaf/1234080-Early-Blight.jpg,plantdoc,early_blight,0.7842906713485718
+pakistan/Tomato_leaf_yellow_curl_virus/IMG_20251102_161543.jpg,field,leaf_curl,5,plantdoc/train/Tomato mold leaf/603-116-0.jpg,plantdoc_all,,0.7754817008972168
+pakistan/Tomato_leaf_yellow_curl_virus/IMG_20251102_161547.jpg,field,leaf_curl,5,plantdoc/test/Tomato Early blight leaf/dscn3175.jpg,plantdoc,early_blight,0.8322818875312805
+pakistan/Tomato_leaf_yellow_curl_virus/IMG_20251102_161617.jpg,field,leaf_curl,6,plantdoc/train/Tomato Septoria leaf spot/tomato-septoria-5-500x384.jpg,plantdoc_all,,0.8385254740715027
+pakistan/Tomato_leaf_yellow_curl_virus/IMG_20251102_161626.jpg,field,leaf_curl,4,plantdoc/train/Tomato mold leaf/Tomato+leaf+mold.jpg,plantdoc_all,,0.8810326457023621
+pakistan/Tomato_Early_blight_leaf/1576389-early%20blight%20symptoms.jpg,residual,early_blight,530,plantdoc/train/Tomato Early blight leaf/1576389-early%20blight%20symptoms.jpg,plantdoc,early_blight,0.919353187084198
+pakistan/Tomato_Early_blight_leaf/1723454500663.jpg,residual,early_blight,7,plantdoc/train/Tomato leaf late blight/late_blight_tomato_leaf5x12001.jpg,plantdoc,late_blight,0.7753748893737793
+pakistan/Tomato_Early_blight_leaf/1723454501459.jpg,residual,early_blight,4,plantdoc/train/Tomato leaf bacterial spot/photo-764060.JPG.jpg,plantdoc_all,,0.8091651201248169
+pakistan/Tomato_Early_blight_leaf/1723454503004.jpg,residual,early_blight,0,plantdoc/train/Tomato leaf bacterial spot/kg32-beefsteak-tomatoes-08_lg.jpg,plantdoc_all,,0.79604572057724
+pakistan/Tomato_Early_blight_leaf/1723454503045.jpg,residual,early_blight,4,plantdoc/train/Tomato leaf bacterial spot/Tomato2_original.JPG?1472597932.jpg,plantdoc_all,,0.7871718406677246
+pakistan/Tomato_Early_blight_leaf/1723454503368.jpg,residual,early_blight,5,plantdoc/test/Tomato Septoria leaf spot/636227737977191231-septoria-leaf-spot-VT.jpg,plantdoc_all,,0.792518138885498
+pakistan/Tomato_Early_blight_leaf/1723454503528.jpg,residual,early_blight,6,plantdoc/train/Tomato leaf bacterial spot/bacterialLeafSpot07-2jqdlmz.jpg,plantdoc_all,,0.7196342349052429
+pakistan/Tomato_Early_blight_leaf/1723454503933.jpg,residual,early_blight,5,plantdoc/test/Tomato mold leaf/dscn6689.jpg,plantdoc_all,,0.8468578457832336
+pakistan/Tomato_Early_blight_leaf/1723454504369.jpg,residual,early_blight,5,plantdoc/test/Tomato Early blight leaf/bugs-and-blight-061.jpg,plantdoc,early_blight,0.7675378322601318
+pakistan/Tomato_Early_blight_leaf/1723454506040.jpg,residual,early_blight,4,plantdoc/train/Tomato leaf late blight/LateBlight-Leaflet-Large-Spot_9005-ROTATED-sbzntn.jpg,plantdoc,late_blight,0.823310136795044
+pakistan/Tomato_Early_blight_leaf/1723454507087.jpg,residual,early_blight,4,plantdoc/train/Tomato leaf bacterial spot/Leaf-spots-on-tomato-leaves-Credits-Hank-Dankers_Q320.jpg,plantdoc_all,,0.8670827150344849
+pakistan/Tomato_Early_blight_leaf/1723454507240.jpg,residual,early_blight,5,plantdoc/train/Tomato leaf/20140818-tomato-sauce-vicky-wasik-1.jpg,plantdoc,healthy,0.9132958650588989
+pakistan/Tomato_Early_blight_leaf/1723454507692.jpg,residual,early_blight,6,plantdoc/train/Tomato leaf yellow virus/yellowing.JPG.jpg,plantdoc,leaf_curl,0.7737202048301697
+pakistan/Tomato_Early_blight_leaf/1723454507847.jpg,residual,early_blight,6,plantdoc/train/Tomato leaf bacterial spot/Canker-GHTom-CAG-leaf-collapse-copy-50-QUALITY-1ur7cyk.jpg,plantdoc_all,,0.8407443165779114
+pakistan/Tomato_Early_blight_leaf/Early-Blight.jpg,residual,early_blight,11,plantdoc/train/Tomato mold leaf/leafmoldtomato1.jpg,plantdoc_all,,0.6882203221321106
+pakistan/Tomato_Early_blight_leaf/Early-blight-of-tomato-980x380.jpg,residual,early_blight,5,plantvillage/Tomato___Late_blight/7a163b85-1356-4b3e-98f2-2d24b3a1adaf___RS_Late.B 6802.jpg,plantvillage,late_blight,0.6837924122810364
+pakistan/Tomato_Early_blight_leaf/Gls42.jpg,residual,early_blight,5,plantvillage/Tomato___Early_blight/7a5ff9e1-b55d-490c-ac89-8b5003e407d9___RS_Erly.B 8231.jpg,plantvillage,early_blight,0.7466695308685303
+pakistan/Tomato_Early_blight_leaf/Gls4_change_90.jpg,residual,early_blight,6,plantdoc/train/Tomato Septoria leaf spot/septoria+leaf+spota.jpg,plantdoc_all,,0.8461465239524841
+pakistan/Tomato_Early_blight_leaf/Gls64_mirror_vertical.jpg,residual,early_blight,17,plantdoc/train/Tomato Early blight leaf/early-tomato-blight.jpg,plantdoc,early_blight,0.8182137608528137
+pakistan/Tomato_Early_blight_leaf/Gls65_change_270.jpg,residual,early_blight,6,plantdoc/train/Tomato mold leaf/top-leaf-mold-Fulva-fulvea-WN.jpg,plantdoc_all,,0.8326433300971985
+pakistan/Tomato_Early_blight_leaf/IMG-20240729-WA0076.jpg,residual,early_blight,0,plantdoc/train/Tomato Septoria leaf spot/septoria+leaf+spota.jpg,plantdoc_all,,0.7792515158653259
+pakistan/Tomato_Early_blight_leaf/IMG-20240812-WA0139.jpg,residual,early_blight,5,plantdoc/train/Tomato Septoria leaf spot/early-blight-septoria-ls-fig-3.jpg,plantdoc_all,,0.8474680185317993
+pakistan/Tomato_Early_blight_leaf/IMG-20240812-WA0145.jpg,residual,early_blight,6,plantdoc/train/Tomato Early blight leaf/100_46341.jpg,plantdoc,early_blight,0.7563413977622986
+pakistan/Tomato_Early_blight_leaf/IMG-20240812-WA0153.jpg,residual,early_blight,5,plantdoc/train/Tomato leaf bacterial spot/bacterialLeafSpot07-2jqdlmz.jpg,plantdoc_all,,0.741123616695404
+pakistan/Tomato_Early_blight_leaf/IMG-20240812-WA0163.jpg,residual,early_blight,0,plantdoc/train/Tomato Early blight leaf/tomato-early-blight-1.jpg,plantdoc,early_blight,0.8319980502128601
+pakistan/Tomato_Early_blight_leaf/IMG-20240812-WA0261.jpg,residual,early_blight,6,plantvillage/Tomato___Early_blight/2840c2f1-b901-41c2-8d0c-7827bc7f8ab3___RS_Erly.B 9574.jpg,plantvillage,early_blight,0.7329091429710388
+pakistan/Tomato_Early_blight_leaf/IMG-20240812-WA0359.jpg,residual,early_blight,5,plantdoc/train/Tomato Septoria leaf spot/septoria+leaf+spota.jpg,plantdoc_all,,0.8306528925895691
+pakistan/Tomato_Early_blight_leaf/IMG-20240812-WA0407.jpg,residual,early_blight,7,plantdoc/train/Tomato Septoria leaf spot/66e7583ebe11cf0bd06435e4167bd4fd.jpg,plantdoc_all,,0.7347174286842346
+pakistan/Tomato_Early_blight_leaf/IMG-20240812-WA0429.jpg,residual,early_blight,0,plantdoc/train/Tomato Septoria leaf spot/septorialeafspot.jpg,plantdoc_all,,0.6994290351867676
+pakistan/Tomato_Early_blight_leaf/IMG-20240812-WA0435.jpg,residual,early_blight,5,plantdoc/test/Tomato Early blight leaf/dscn3175.jpg,plantdoc,early_blight,0.8395040035247803
+pakistan/Tomato_Early_blight_leaf/IMG-20240812-WA0445.jpg,residual,early_blight,0,plantdoc/train/Tomato Early blight leaf/earlyblightresize.jpg,plantdoc,early_blight,0.7577562928199768
+pakistan/Tomato_Early_blight_leaf/IMG-20240812-WA0453.jpg,residual,early_blight,6,plantdoc/train/Tomato leaf bacterial spot/38849847120_7ae02bd6c3_b.jpg,plantdoc_all,,0.8085571527481079
+pakistan/Tomato_Early_blight_leaf/early-blight-tomato-causal-agents-260nw-1746486380.jpg,residual,early_blight,5,plantdoc/train/Tomato mold leaf/4118c92ffde66d327ee14e4023320bf7.jpg,plantdoc_all,,0.8602122664451599
+pakistan/Tomato_Early_blight_leaf/early_blight_jpg.rf.2681831d98718a2ec71dd0e59e2cdab3.jpg,residual,early_blight,114,plantdoc/train/Tomato Early blight leaf/Tomato-Early-Blight-Leaves-Cornell-University.jpg,plantdoc,early_blight,0.7431139349937439
+pakistan/Tomato_Early_blight_leaf/tomato-blight-early-leaf.jpg,residual,early_blight,7,plantdoc/train/Tomato leaf late blight/Late-Blight-A.jpg,plantdoc,late_blight,0.8676493763923645
+pakistan/Tomato_Healthy_leaf/69_27_632_1200.jpg,residual,healthy,6,plantdoc/train/Tomato mold leaf/B%29-Leafunsidecladosp-envez.jpg,plantdoc_all,,0.8918415307998657
+pakistan/Tomato_Healthy_leaf/Brown-Spots-on-Tomato-Leaves.jpg,residual,healthy,472,plantdoc/train/Tomato leaf/tomato-leaf-close-up.jpg,plantdoc,healthy,0.9452736377716064
+pakistan/Tomato_Healthy_leaf/HL_(102).jpg,residual,healthy,12,plantdoc/train/Tomato leaf mosaic virus/image024.jpg,plantdoc_all,,0.854901909828186
+pakistan/Tomato_Healthy_leaf/HL_(103).jpg,residual,healthy,5,plantdoc/train/Tomato leaf yellow virus/yellowing.JPG.jpg,plantdoc,leaf_curl,0.9026132225990295
+pakistan/Tomato_Healthy_leaf/HL_(110).jpg,residual,healthy,8,plantdoc/train/Tomato Early blight leaf/12July_mwnews_3-C.jpg,plantdoc,early_blight,0.8774914741516113
+pakistan/Tomato_Healthy_leaf/HL_(119).jpg,residual,healthy,6,plantdoc/train/Tomato Early blight leaf/spotonleaf1.jpg,plantdoc,early_blight,0.879896342754364
+pakistan/Tomato_Healthy_leaf/HL_(128).jpg,residual,healthy,7,plantdoc/train/Tomato leaf bacterial spot/Tomato%20greenhouse%20phythotoxicity03F.JPG.jpg,plantdoc_all,,0.8787140846252441
+pakistan/Tomato_Healthy_leaf/HL_(138).jpg,residual,healthy,5,plantdoc/train/Tomato Early blight leaf/Tomato-Early-Blight.jpg,plantdoc,early_blight,0.8925223350524902
+pakistan/Tomato_Healthy_leaf/HL_(148).jpg,residual,healthy,6,plantdoc/train/Tomato leaf yellow virus/TYLCV-tomate-DB-445-171.jpg,plantdoc,leaf_curl,0.8344531059265137
+pakistan/Tomato_Healthy_leaf/HL_(149).jpg,residual,healthy,5,plantdoc/train/Tomato leaf bacterial spot/Bacterial-spot-tomato.jpg,plantdoc_all,,0.8878406882286072
+pakistan/Tomato_Healthy_leaf/HL_(161).jpg,residual,healthy,6,plantdoc/train/Tomato leaf yellow virus/yellowing.JPG.jpg,plantdoc,leaf_curl,0.8727890849113464
+pakistan/Tomato_Healthy_leaf/HL_(71).jpg,residual,healthy,6,plantdoc/test/Tomato leaf mosaic virus/9511.img.jpg,plantdoc_all,,0.8432697653770447
+pakistan/Tomato_Healthy_leaf/HL_(77).jpg,residual,healthy,7,plantdoc/train/Tomato two spotted spider mites leaf/SpotSpeckBlightMite-1l4v879.jpg,plantdoc_all,,0.8756995797157288
+pakistan/Tomato_Healthy_leaf/HL_(78).jpg,residual,healthy,6,plantdoc/train/Tomato leaf bacterial spot/Bacterial-Leaf-Spot-2.jpg,plantdoc_all,,0.8815195560455322
+pakistan/Tomato_Healthy_leaf/HL_(80).jpg,residual,healthy,6,plantdoc/train/Tomato leaf/CTG514794.jpg,plantdoc,healthy,0.8821883201599121
+pakistan/Tomato_Healthy_leaf/HL_(93).jpg,residual,healthy,6,plantdoc/train/Tomato leaf bacterial spot/71c944d61b08f6373a9a38d3c250cb2e.jpg,plantdoc_all,,0.8965782523155212
+pakistan/Tomato_Healthy_leaf/HL_(99).jpg,residual,healthy,8,plantdoc/train/Tomato leaf mosaic virus/image024.jpg,plantdoc_all,,0.8146010041236877
+pakistan/Tomato_Healthy_leaf/h10.jpg,residual,healthy,5,plantdoc/train/Tomato leaf yellow virus/yellowing.JPG.jpg,plantdoc,leaf_curl,0.7548518776893616
+pakistan/Tomato_Healthy_leaf/h101.jpg,residual,healthy,9,plantdoc/train/Tomato Early blight leaf/spotonleaf1.jpg,plantdoc,early_blight,0.866925060749054
+pakistan/Tomato_Healthy_leaf/h102_change_270.jpg,residual,healthy,6,plantdoc/train/Tomato leaf bacterial spot/71c944d61b08f6373a9a38d3c250cb2e.jpg,plantdoc_all,,0.8759332895278931
+pakistan/Tomato_Healthy_leaf/h103.jpg,residual,healthy,6,plantdoc/train/Tomato leaf late blight/August-17-2012-Supplemental-6.jpg,plantdoc,late_blight,0.898925244808197
+pakistan/Tomato_Healthy_leaf/h104_change_270.jpg,residual,healthy,6,plantdoc/train/Tomato leaf yellow virus/yellowing.JPG.jpg,plantdoc,leaf_curl,0.9180648922920227
+pakistan/Tomato_Healthy_leaf/h14.jpg,residual,healthy,5,plantdoc/train/Tomato Early blight leaf/early-blight-of-tomato-tomato-1.jpg,plantdoc,early_blight,0.867385983467102
+pakistan/Tomato_Healthy_leaf/h1_change_90.jpg,residual,healthy,5,plantdoc/test/Tomato mold leaf/dscn6689.jpg,plantdoc_all,,0.8549383282661438
+pakistan/Tomato_Healthy_leaf/h2.jpg,residual,healthy,5,plantdoc/train/Tomato leaf bacterial spot/Bacterial-spot-tomato.jpg,plantdoc_all,,0.8878406882286072
+pakistan/Tomato_Healthy_leaf/h25.jpg,residual,healthy,5,plantdoc/train/Tomato leaf/Tomato%2Bleaf.jpg,plantdoc,healthy,0.8742788434028625
+pakistan/Tomato_Healthy_leaf/h26.jpg,residual,healthy,7,plantdoc/train/Tomato Septoria leaf spot/tomato-septoria-leaf-spot-.jpg,plantdoc_all,,0.824173629283905
+pakistan/Tomato_Healthy_leaf/h39.jpg,residual,healthy,7,plantdoc/train/Tomato leaf bacterial spot/Tomato%20greenhouse%20phythotoxicity03F.JPG.jpg,plantdoc_all,,0.8787140846252441
+pakistan/Tomato_Healthy_leaf/h4.jpg,residual,healthy,7,plantdoc/train/Tomato leaf late blight/Late-blight-foliar-leasion-on-tomato.jpg,plantdoc,late_blight,0.8760808110237122
+pakistan/Tomato_Healthy_leaf/h44.jpg,residual,healthy,7,plantdoc/train/Tomato Early blight leaf/spotonleaf1.jpg,plantdoc,early_blight,0.8471876382827759
+pakistan/Tomato_Healthy_leaf/h45.jpg,residual,healthy,7,plantdoc/train/Tomato leaf/100_8283.jpg,plantdoc,healthy,0.8527249693870544
+pakistan/Tomato_Healthy_leaf/h49.jpg,residual,healthy,6,plantdoc/train/Tomato Early blight leaf/spotonleaf1.jpg,plantdoc,early_blight,0.8652608394622803
+pakistan/Tomato_Healthy_leaf/h6.jpg,residual,healthy,8,plantdoc/train/Tomato leaf late blight/LB-2-225x300.jpg,plantdoc,late_blight,0.8346836566925049
+pakistan/Tomato_Healthy_leaf/h61.jpg,residual,healthy,5,plantdoc/train/Tomato leaf yellow virus/yellowing.JPG.jpg,plantdoc,leaf_curl,0.9026132225990295
+pakistan/Tomato_Healthy_leaf/h64.jpg,residual,healthy,6,plantdoc/train/Tomato Early blight leaf/spotonleaf1.jpg,plantdoc,early_blight,0.8533846139907837
+pakistan/Tomato_Healthy_leaf/h69.jpg,residual,healthy,6,plantdoc/train/Tomato leaf yellow virus/yellowing.JPG.jpg,plantdoc,leaf_curl,0.893140435218811
+pakistan/Tomato_Healthy_leaf/h7.jpg,residual,healthy,0,plantdoc/train/Tomato leaf mosaic virus/tomato-mosaic-virus-disease-on-260nw-625499777.jpg,plantdoc_all,,0.8529729843139648
+pakistan/Tomato_Healthy_leaf/h71.jpg,residual,healthy,6,plantdoc/train/Tomato Early blight leaf/spotonleaf1.jpg,plantdoc,early_blight,0.8814399838447571
+pakistan/Tomato_Healthy_leaf/h73_change_90.jpg,residual,healthy,6,plantdoc/train/Tomato leaf mosaic virus/tomato-mosaic-virus-1.jpg,plantdoc_all,,0.7891454696655273
+pakistan/Tomato_Healthy_leaf/h75_mirror_vertical.jpg,residual,healthy,5,plantdoc/train/Tomato Early blight leaf/12July_mwnews_3-C.jpg,plantdoc,early_blight,0.7656608819961548
+pakistan/Tomato_Healthy_leaf/h76.jpg,residual,healthy,6,plantdoc/train/Tomato mold leaf/23633262_1572609386115825_1396180255_o.jpg,plantdoc_all,,0.8503400683403015
+pakistan/Tomato_Healthy_leaf/h77.jpg,residual,healthy,7,plantdoc/test/Tomato leaf yellow virus/fwa2013313115151.jpg,plantdoc,leaf_curl,0.8603139519691467
+pakistan/Tomato_Healthy_leaf/h79_change_270.jpg,residual,healthy,5,plantdoc/train/Tomato Early blight leaf/Tomato-Early-Blight.jpg,plantdoc,early_blight,0.8753154873847961
+pakistan/Tomato_Healthy_leaf/h8.jpg,residual,healthy,5,plantdoc/train/Tomato leaf late blight/LB-2-225x300.jpg,plantdoc,late_blight,0.8355187773704529
+pakistan/Tomato_Healthy_leaf/h80.jpg,residual,healthy,6,plantdoc/train/Tomato leaf yellow virus/yellowing.JPG.jpg,plantdoc,leaf_curl,0.9032667875289917
+pakistan/Tomato_Healthy_leaf/h81.jpg,residual,healthy,6,plantdoc/train/Tomato leaf late blight/August-17-2012-Supplemental-6.jpg,plantdoc,late_blight,0.8659061193466187
+pakistan/Tomato_Healthy_leaf/h84.jpg,residual,healthy,6,plantdoc/train/Tomato leaf bacterial spot/Bacterial-Leaf-Spot-2.jpg,plantdoc_all,,0.8815195560455322
+pakistan/Tomato_Healthy_leaf/h90.jpg,residual,healthy,6,plantdoc/test/Tomato leaf mosaic virus/9511.img.jpg,plantdoc_all,,0.8432697653770447
+pakistan/Tomato_Healthy_leaf/h95_mirror.jpg,residual,healthy,7,plantdoc/train/Tomato leaf bacterial spot/Tomato%20greenhouse%20phythotoxicity03F.JPG.jpg,plantdoc_all,,0.8979830145835876
+pakistan/Tomato_Healthy_leaf/h96.jpg,residual,healthy,5,plantdoc/train/Tomato Early blight leaf/12July_mwnews_3-C.jpg,plantdoc,early_blight,0.8382118940353394
+pakistan/Tomato_Healthy_leaf/h98_change_180.jpg,residual,healthy,8,plantdoc/train/Tomato leaf late blight/LB-2-225x300.jpg,plantdoc,late_blight,0.868043065071106
+pakistan/Tomato_Healthy_leaf/h99.jpg,residual,healthy,9,plantdoc/train/Tomato Early blight leaf/spotonleaf1.jpg,plantdoc,early_blight,0.8772562146186829
+pakistan/Tomato_Healthy_leaf/h9_change_90.jpg,residual,healthy,7,plantdoc/train/Tomato leaf mosaic virus/image024.jpg,plantdoc_all,,0.8069924116134644
+pakistan/Tomato_Healthy_leaf/images (1).jpg,residual,healthy,356,plantdoc/train/Tomato leaf/Leaves-of-Tomato.jpg,plantdoc,healthy,0.8624374270439148
+pakistan/Tomato_Healthy_leaf/unnamed.jpg,residual,healthy,7,plantdoc/train/Tomato leaf/tomato-leaf-close-up.jpg,plantdoc,healthy,0.8861952424049377
+pakistan/Tomato_leaf_late_blight/6-13lateblightleavesMARY_jpg.rf.1114a350a3d07eb0c4f5a4cdcbbe82ed.jpg,residual,late_blight,6,plantdoc/train/Tomato leaf mosaic virus/tomato-mosaic-virus-1.jpg,plantdoc_all,,0.8802111744880676
+pakistan/Tomato_leaf_late_blight/Gls35.jpg,residual,late_blight,5,plantdoc/train/Tomato mold leaf/Leaf-mold3.jpg,plantdoc_all,,0.8289991617202759
+pakistan/Tomato_leaf_late_blight/Gls45.jpg,residual,late_blight,0,plantdoc/train/Tomato Septoria leaf spot/5315825271570432-600x272.jpeg.jpg,plantdoc_all,,0.8189854621887207
+pakistan/Tomato_leaf_late_blight/Gls5.jpg,residual,late_blight,0,plantdoc/train/Tomato Early blight leaf/3606630.jpg,plantdoc,early_blight,0.7237491607666016
+pakistan/Tomato_leaf_late_blight/Gls70_change_90.jpg,residual,late_blight,5,plantdoc/train/Tomato Septoria leaf spot/septoria-leaf-spot-tomato-1.jpg,plantdoc_all,,0.8111770153045654
+pakistan/Tomato_leaf_late_blight/Gls75.jpg,residual,late_blight,0,plantdoc/train/Tomato leaf bacterial spot/Bacterial-spot-tomato.jpg,plantdoc_all,,0.8650149703025818
+pakistan/Tomato_leaf_late_blight/Gls78.jpg,residual,late_blight,6,plantdoc/train/Tomato Septoria leaf spot/septoria-leaf-spot-tomato-1.jpg,plantdoc_all,,0.785211980342865
+pakistan/Tomato_leaf_late_blight/Gls79.jpg,residual,late_blight,0,plantdoc/train/Tomato mold leaf/gray-mold-on-tomato-leaf.jpg,plantdoc_all,,0.7580041289329529
+pakistan/Tomato_leaf_late_blight/Gls80_change_90.jpg,residual,late_blight,0,plantdoc/train/Tomato Septoria leaf spot/septoria-leaf-spot-tomato-1.jpg,plantdoc_all,,0.759141206741333
+pakistan/Tomato_leaf_late_blight/IMG-20240812-WA0237.jpg,residual,late_blight,5,plantdoc/train/Tomato mold leaf/23633262_1572609386115825_1396180255_o.jpg,plantdoc_all,,0.8279341459274292
+pakistan/Tomato_leaf_late_blight/IMG_5808_jpg.rf.9de5af872dd2e7a58b115c4826fb18d4.jpg,residual,late_blight,411,plantdoc/test/Tomato leaf late blight/IMG_5808.jpg,plantdoc,late_blight,0.8907739520072937
+pakistan/Tomato_leaf_late_blight/LB_ (277).jpg,residual,late_blight,0,plantdoc/train/Tomato mold leaf/tomato_Leaf-roll-physiological-7059-SLoewen_thm.jpg,plantdoc_all,,0.8878345489501953
+pakistan/Tomato_leaf_late_blight/LB_ (319).jpg,residual,late_blight,6,plantdoc/train/Tomato leaf bacterial spot/Bacterial-spot-tomato.jpg,plantdoc_all,,0.8892641663551331
+pakistan/Tomato_leaf_late_blight/LB_ (353).jpg,residual,late_blight,7,plantdoc/train/Tomato leaf late blight/TomatoLateBlight-3-Underside-2ebj05b-300x225.jpg,plantdoc,late_blight,0.8517650961875916
+pakistan/Tomato_leaf_late_blight/LB_ (354).jpg,residual,late_blight,7,plantdoc/train/Tomato leaf late blight/tomato_late-blight_01_zoom.jpg,plantdoc,late_blight,0.8774860501289368
+pakistan/Tomato_leaf_late_blight/LB_ (360).jpg,residual,late_blight,7,plantdoc/train/Tomato Septoria leaf spot/septoria+leaf+spota.jpg,plantdoc_all,,0.8597726225852966
+pakistan/Tomato_leaf_late_blight/LB_ (361).jpg,residual,late_blight,4,plantdoc/train/Tomato Early blight leaf/earlyblighttomato.jpg,plantdoc,early_blight,0.750954806804657
+pakistan/Tomato_leaf_late_blight/LB_ (366).jpg,residual,late_blight,0,plantdoc/train/Tomato leaf late blight/August-17-2012-Supplemental-6.jpg,plantdoc,late_blight,0.7546043395996094
+pakistan/Tomato_leaf_late_blight/Late-Blight-56a34bc55f9b58b7d0d15210_jpg.rf.034b4a46ee6c29d40c358a6b3b6ea22d.jpg,residual,late_blight,10,plantdoc/train/Tomato mold leaf/leafmoldtomato1.jpg,plantdoc_all,,0.8617905378341675
+pakistan/Tomato_leaf_late_blight/Lateblight_jpg.rf.8edd47a7a725047f37d3023b985615ec.jpg,residual,late_blight,4,plantdoc/train/Tomato Septoria leaf spot/SeptoriaLeaf_T3.jpg,plantdoc_all,,0.8598682284355164
+pakistan/Tomato_leaf_late_blight/Lb11.jpg,residual,late_blight,7,plantdoc/train/Tomato mold leaf/leaf_mold1.jpg,plantdoc_all,,0.8793689012527466
+pakistan/Tomato_leaf_late_blight/Lb51_change_90.jpg,residual,late_blight,7,plantvillage/Tomato___Late_blight/86992828-48ea-428c-bb7d-0c89365314b9___GHLB_PS Leaf 18.2 Day 8.jpg,plantvillage,late_blight,0.8802709579467773
+pakistan/Tomato_leaf_late_blight/Lb52.jpg,residual,late_blight,6,plantdoc/train/Tomato leaf late blight/TomatoBlight.JPG.jpg,plantdoc,late_blight,0.8336225152015686
+pakistan/Tomato_leaf_late_blight/Lb57_change_90.jpg,residual,late_blight,0,plantdoc/test/Tomato Septoria leaf spot/6447731_orig.jpg,plantdoc_all,,0.8003968000411987
+pakistan/Tomato_leaf_late_blight/Lb59_change_180.jpg,residual,late_blight,7,plantdoc/train/Tomato leaf late blight/lateblightTom_lesion3.jpg,plantdoc,late_blight,0.8744634389877319
+pakistan/Tomato_leaf_late_blight/Lb67_change_90.jpg,residual,late_blight,7,plantdoc/train/Tomato Septoria leaf spot/septoria+leaf+spota.jpg,plantdoc_all,,0.765497088432312
+pakistan/Tomato_leaf_late_blight/Lb69.jpg,residual,late_blight,0,plantdoc/train/Tomato mold leaf/tomato_Leaf-roll-physiological-7059-SLoewen_thm.jpg,plantdoc_all,,0.8630161881446838
+pakistan/Tomato_leaf_late_blight/Lb76_lower.jpg,residual,late_blight,5,plantvillage/Tomato___Late_blight/7e10e4ed-19e9-4e89-a936-4b2bb30d4e90___GHLB_PS Leaf 1 Day 13.jpg,plantvillage,late_blight,0.8756849765777588
+pakistan/Tomato_leaf_late_blight/Lb77.jpg,residual,late_blight,4,plantdoc/train/Tomato leaf late blight/tomato_late-blight_04_zoom.jpg,plantdoc_all,,0.7569682598114014
+pakistan/Tomato_leaf_late_blight/Lb85.jpg,residual,late_blight,7,plantdoc/train/Tomato leaf late blight/TomatoLateBlight-3-Underside-2ebj05b-300x225.jpg,plantdoc,late_blight,0.8517650961875916
+pakistan/Tomato_leaf_late_blight/Lb87_change_90.jpg,residual,late_blight,4,plantdoc/train/Tomato Septoria leaf spot/septoria+leaf+spota.jpg,plantdoc_all,,0.79344242811203
+pakistan/Tomato_leaf_late_blight/Lb8_change_270.jpg,residual,late_blight,0,plantdoc/train/Tomato leaf mosaic virus/image018.jpg,plantdoc_all,,0.8176922798156738
+pakistan/Tomato_leaf_late_blight/Lb96_change_90.jpg,residual,late_blight,0,plantdoc/train/Tomato mold leaf/tomato_Leaf-roll-physiological-7059-SLoewen_thm.jpg,plantdoc_all,,0.7968042492866516
+pakistan/Tomato_leaf_late_blight/Lb97.jpg,residual,late_blight,7,plantvillage/Tomato___Late_blight/f73231ab-afd2-4d01-acd2-7ba229349de6___RS_Late.B 6969.jpg,plantvillage,late_blight,0.7221959233283997
+pakistan/Tomato_leaf_late_blight/Lb98_change_90.jpg,residual,late_blight,0,plantdoc/train/Tomato leaf late blight/August-17-2012-Supplemental-6.jpg,plantdoc,late_blight,0.7338611483573914
+pakistan/Tomato_leaf_late_blight/Leaf-2Bsymptoms-2BMDA_jpg.rf.39b220104d04636fad4f5aae043826cb.jpg,residual,late_blight,526,plantdoc/train/Tomato leaf bacterial spot/Leaf%2Bsymptoms%2BMDA.jpg,plantdoc_all,,0.9659921526908875
+pakistan/Tomato_leaf_late_blight/late-blight-leaves_jpg.rf.65d0be6c33fdefb7b0846cf58b09cd6a.jpg,residual,late_blight,6,plantdoc/train/Tomato Septoria leaf spot/5454635393351680.jpeg.jpg,plantdoc_all,,0.8652682304382324
+pakistan/Tomato_leaf_late_blight/late_jpg.rf.f64883c6ac50eb4f477851ddc23305e8.jpg,residual,late_blight,5,plantdoc/train/Tomato Early blight leaf/Early-bligh_t.jpg,plantdoc,early_blight,0.7399780750274658
+pakistan/Tomato_leaf_late_blight/lateblight8_jpg.rf.ed3080de5a06831f5546e3ea3d9ff7a3.jpg,residual,late_blight,4,plantdoc/test/Tomato Septoria leaf spot/early-blight-septoria-ls-fig-3.jpg,plantdoc_all,,0.8263092637062073
+pakistan/Tomato_leaf_late_blight/lb7_l_jpg.rf.2d03090b83ffe2e7ff5bb09c3d4fa293.jpg,residual,late_blight,6,plantdoc/train/Tomato leaf bacterial spot/Figure-3-7.jpg,plantdoc_all,,0.8304324150085449
+pakistan/Tomato_leaf_yellow_curl_virus/1422_0_jpeg_jpg.rf.141e71ae4e0fb1b8cf91de832e61eea5.jpg,residual,leaf_curl,413,plantdoc/train/Tomato leaf mosaic virus/1422_0.jpeg.jpg,plantdoc_all,,0.96535325050354
+pakistan/Tomato_leaf_yellow_curl_virus/3782849713_398f3a1086_b_jpg.rf.459a511773f9b32c153d53a41b5bd3d2.jpg,residual,leaf_curl,7,plantdoc/train/Tomato leaf/happier-inside.jpg,plantdoc,healthy,0.8023911118507385
+pakistan/Tomato_leaf_yellow_curl_virus/DSC02007.JPG.jpg,residual,leaf_curl,717,plantdoc/train/Tomato leaf yellow virus/DSC02007.JPG.jpg,plantdoc,leaf_curl,0.8961035013198853
+pakistan/Tomato_leaf_yellow_curl_virus/d-to-tylv-fo005-14496A31BE70553130A.jpg,residual,leaf_curl,801,plantdoc/train/Tomato mold leaf/d-to-tylv-fo005-14496A31BE70553130A.jpg,plantdoc_all,,0.9999999403953552
+pakistan/Tomato_leaf_yellow_curl_virus/tomato-yellow-closeup-2.jpg,residual,leaf_curl,619,plantdoc/train/Tomato leaf yellow virus/tomato-yellow-closeup-2.jpg,plantdoc,leaf_curl,0.9611534476280212
+pakistan/Tomato_leaf_yellow_curl_virus/tomato-yellow-closeup-3.jpg,residual,leaf_curl,597,plantdoc/train/Tomato leaf yellow virus/tomato-yellow-closeup-3.jpg,plantdoc,leaf_curl,0.8399732112884521
+pakistan/Tomato_leaf_yellow_curl_virus/tomato-yellow-closeup-4.jpg,residual,leaf_curl,609,plantdoc/train/Tomato leaf yellow virus/tomato-yellow-closeup-4.jpg,plantdoc,leaf_curl,0.9306384921073914
+pakistan/Tomato_leaf_yellow_curl_virus/tomato-yellow-leaf-curl-disease-260nw-1072448252.jpg,residual,leaf_curl,660,plantdoc/train/Tomato leaf yellow virus/tomato-yellow-leaf-curl-disease-260nw-1072448252.jpg,plantdoc,leaf_curl,0.906406581401825
+pakistan/Tomato_leaf_yellow_curl_virus/virus1.jpg,residual,leaf_curl,573,plantdoc/train/Tomato leaf yellow virus/virus1.jpg,plantdoc,leaf_curl,0.8907024264335632
+pakistan_all/Tomato_Early_blight_leaf/100_46341.jpg,other_original,,800,plantdoc/train/Tomato Early blight leaf/100_46341.jpg,plantdoc,early_blight,0.9999998807907104
+pakistan_all/Tomato_Early_blight_leaf/126689-004-D622CD2F.jpg,other_original,,800,plantdoc/train/Tomato Early blight leaf/126689-004-D622CD2F.jpg,plantdoc,early_blight,0.9999998211860657
+pakistan_all/Tomato_Early_blight_leaf/20080526-_DSC4211.jpg,other_original,,801,plantdoc/train/Tomato Early blight leaf/20080526-_DSC4211.jpg,plantdoc,early_blight,1.0000001192092896
+pakistan_all/Tomato_Early_blight_leaf/BCH%20medium%20thumbnail%20for%20upload%20%2836%29.jpg,other_original,,800,plantdoc/train/Tomato Early blight leaf/BCH%20medium%20thumbnail%20for%20upload%20%2836%29.jpg,plantdoc,early_blight,0.9999998807907104
+pakistan_all/Tomato_Early_blight_leaf/Diseased-Tomato-Plant.jpg,other_original,,800,plantdoc/train/Tomato Early blight leaf/Diseased-Tomato-Plant.jpg,plantdoc,early_blight,0.9999998211860657
+pakistan_all/Tomato_Early_blight_leaf/EBTomato.jpg,other_original,,800,plantdoc/train/Tomato Early blight leaf/EBTomato.jpg,plantdoc,early_blight,0.9999999403953552
+pakistan_all/Tomato_Early_blight_leaf/EB_(972).jpg,other_original,,403,plantdoc/train/Tomato Early blight leaf/p1020083cs.jpg,plantdoc,early_blight,0.9999998807907104
+pakistan_all/Tomato_Early_blight_leaf/EB_(973).jpg,other_original,,800,plantdoc/train/Tomato Early blight leaf/p1020084s.jpg,plantdoc_all,,0.9999997019767761
+pakistan_all/Tomato_Early_blight_leaf/EB_(981).jpg,other_original,,800,plantdoc/train/Tomato Early blight leaf/tomato_early-blight_03_zoom.jpg,plantdoc,early_blight,1.0
+pakistan_all/Tomato_Early_blight_leaf/EB_(991).jpg,other_original,,801,plantdoc/train/Tomato Early blight leaf/Tomato-early-blight_1_1-12wmver.jpg,plantdoc,early_blight,0.9999999403953552
+pakistan_all/Tomato_Early_blight_leaf/EB_(992).jpg,other_original,,800,plantdoc/train/Tomato Early blight leaf/tomato-early-blight-1.jpg,plantdoc,early_blight,0.9999999403953552
+pakistan_all/Tomato_Early_blight_leaf/Early-blight-660x440.jpg,other_original,,800,plantdoc/train/Tomato Early blight leaf/Early-blight-660x440.jpg,plantdoc,early_blight,1.0
+pakistan_all/Tomato_Early_blight_leaf/Early_Blight_of_Tomato1687.jpg,other_original,,801,plantdoc/train/Tomato Early blight leaf/Early_Blight_of_Tomato1687.jpg,plantdoc,early_blight,0.9999999403953552
+pakistan_all/Tomato_Early_blight_leaf/Early_blight_1.jpg_1376579808.jpg,other_original,,800,plantdoc/train/Tomato Early blight leaf/Early_blight_1.jpg?1376579808.jpg,plantdoc,early_blight,0.9999999403953552
+pakistan_all/Tomato_Early_blight_leaf/Early_blight_on_tomato_leaves_(7871930010).jpg,other_original,,6,plantdoc/train/Tomato mold leaf/top-leaf-mold-Fulva-fulvea-WN.jpg,plantdoc_all,,0.8727453351020813
+pakistan_all/Tomato_Early_blight_leaf/IMG20240812111212.jpg,other_original,,6,plantdoc/train/Tomato Early blight leaf/BCH%20medium%20thumbnail%20for%20upload%20%2836%29.jpg,plantdoc,early_blight,0.8214492797851562
+pakistan_all/Tomato_Early_blight_leaf/IMG20240812111749.jpg,other_original,,6,plantdoc/train/Tomato leaf mosaic virus/tomato_virus_01_zoom.jpg,plantdoc_all,,0.8409557342529297
+pakistan_all/Tomato_Early_blight_leaf/IMG20240812112050.jpg,other_original,,0,plantdoc/train/Tomato Septoria leaf spot/tomato-badleaves.jpg,plantdoc_all,,0.7267140746116638
+pakistan_all/Tomato_Early_blight_leaf/IMG_20251102_155805.jpg,other_original,,5,plantdoc/train/Tomato leaf bacterial spot/Canker-GHTom-CAG-leaf-collapse-copy-50-QUALITY-1ur7cyk.jpg,plantdoc_all,,0.7809047698974609
+pakistan_all/Tomato_Early_blight_leaf/IMG_20251102_161202.jpg,other_original,,4,plantdoc/train/Tomato Septoria leaf spot/tomato-septoria-leaf-spot-.jpg,plantdoc_all,,0.7516966462135315
+pakistan_all/Tomato_Early_blight_leaf/IMG_2254.JPG.jpg,other_original,,467,plantdoc/train/Tomato leaf late blight/IMG_2254.JPG.jpg,plantdoc_all,,1.0
+pakistan_all/Tomato_Early_blight_leaf/IMG_2436w.jpg,other_original,,800,plantdoc/train/Tomato Early blight leaf/IMG_2436w.jpg,plantdoc,early_blight,0.9999999403953552
+pakistan_all/Tomato_Early_blight_leaf/Tomato%20early%20blight%20target%20like%20leaf%20spot.jpg,other_original,,470,plantdoc/train/Tomato Early blight leaf/Tomato%20early%20blight%20target%20like%20leaf%20spot.jpg,plantdoc,early_blight,1.0
+pakistan_all/Tomato_Early_blight_leaf/Tomato-Early-Blight.jpg,other_original,,800,plantdoc/train/Tomato Early blight leaf/Tomato-Early-Blight.jpg,plantdoc,early_blight,1.000000238418579
+pakistan_all/Tomato_Early_blight_leaf/Tomato-diseases-prevention-treatment--Early-blight-_jpg.rf.83f31e79700bb2de422ce9eafe28d2d0.jpg,other_original,,353,plantdoc/train/Tomato Early blight leaf/Tomato-diseases-prevention-treatment.-Early-blight..jpg,plantdoc,early_blight,0.901811420917511
+pakistan_all/Tomato_Early_blight_leaf/bugs-and-blight-061.jpg,other_original,,800,plantdoc/test/Tomato Early blight leaf/bugs-and-blight-061.jpg,plantdoc,early_blight,1.0000001192092896
+pakistan_all/Tomato_Early_blight_leaf/dscn3168.jpg,other_original,,800,plantdoc/train/Tomato Early blight leaf/dscn3168.jpg,plantdoc,early_blight,1.0
+pakistan_all/Tomato_Early_blight_leaf/dscn3175.jpg,other_original,,800,plantdoc/test/Tomato Early blight leaf/dscn3175.jpg,plantdoc,early_blight,1.0
+pakistan_all/Tomato_Early_blight_leaf/early-blight-2x.jpg,other_original,,801,plantdoc/train/Tomato Early blight leaf/early-blight-2x.jpg,plantdoc,early_blight,1.0000001192092896
+pakistan_all/Tomato_Early_blight_leaf/early-blight-in-high-tunnel-tomatoes-19tm74h.jpg,other_original,,800,plantdoc/train/Tomato Early blight leaf/early-blight-in-high-tunnel-tomatoes-19tm74h.jpg,plantdoc,early_blight,0.9999999403953552
+pakistan_all/Tomato_Early_blight_leaf/early-blight1.jpg,other_original,,800,plantdoc/train/Tomato Early blight leaf/early-blight1.jpg,plantdoc,early_blight,0.9999998211860657
+pakistan_all/Tomato_Early_blight_leaf/early_blight1-150x150.jpg,other_original,,299,plantdoc/test/Tomato Early blight leaf/early_blight1-150x150.jpg,plantdoc,early_blight,0.9999998211860657
+pakistan_all/Tomato_Early_blight_leaf/earlyblight21_.jpg,other_original,,800,plantdoc/test/Tomato Early blight leaf/earlyblight21_.jpg,plantdoc,early_blight,1.0
+pakistan_all/Tomato_Early_blight_leaf/ebleafb.jpg,other_original,,800,plantdoc/train/Tomato Early blight leaf/ebleafb.jpg,plantdoc,early_blight,1.000000238418579
+pakistan_all/Tomato_Early_blight_leaf/gray-leaf-spot-300x225.jpg,other_original,,800,plantdoc/train/Tomato mold leaf/gray-leaf-spot-300x225.jpg,plantdoc_all,,1.0000001192092896
+pakistan_all/Tomato_Early_blight_leaf/gray-mold-on-tomato-leaf.jpg,other_original,,800,plantdoc/train/Tomato mold leaf/gray-mold-on-tomato-leaf.jpg,plantdoc_all,,1.0
+pakistan_all/Tomato_Early_blight_leaf/halleck_tomato_earlyblight__inline-half.jpg,other_original,,494,plantdoc/train/Tomato Early blight leaf/halleck_tomato_earlyblight__inline-half.jpg,plantdoc,early_blight,1.0
+pakistan_all/Tomato_Early_blight_leaf/images.jpg,other_original,,366,plantdoc/train/Tomato Early blight leaf/tomato-early-blight-1.jpg,plantdoc,early_blight,0.9075744152069092
+pakistan_all/Tomato_Early_blight_leaf/p1020083cs.jpg,other_original,,403,plantdoc/train/Tomato Early blight leaf/p1020083cs.jpg,plantdoc,early_blight,0.9999998807907104
+pakistan_all/Tomato_Early_blight_leaf/p1020084s.jpg,other_original,,800,plantdoc/train/Tomato Early blight leaf/p1020084s.jpg,plantdoc_all,,0.9999997019767761
+pakistan_all/Tomato_Early_blight_leaf/spotonleaf1.jpg,other_original,,639,plantdoc/train/Tomato Early blight leaf/spotonleaf1.jpg,plantdoc,early_blight,1.0000001192092896
+pakistan_all/Tomato_Early_blight_leaf/tomato-early-blight-1.jpg,other_original,,800,plantdoc/train/Tomato Early blight leaf/tomato-early-blight-1.jpg,plantdoc,early_blight,0.9999999403953552
+pakistan_all/Tomato_Early_blight_leaf/tomato_early-blight_03_zoom.jpg,other_original,,800,plantdoc/train/Tomato Early blight leaf/tomato_early-blight_03_zoom.jpg,plantdoc,early_blight,1.0
+pakistan_all/Tomato_Early_blight_leaf/tomatoblight.jpg,other_original,,800,plantdoc/train/Tomato Early blight leaf/tomatoblight.jpg,plantdoc,early_blight,1.0000001192092896
+pakistan_all/Tomato_Early_blight_leaf/tomatoearlyblight.jpg,other_original,,801,plantdoc/train/Tomato Early blight leaf/tomatoearlyblight.jpg,plantdoc,early_blight,1.0
+pakistan_all/Tomato_Healthy_leaf/003.JPG.jpg,other_original,,800,plantdoc/train/Tomato leaf/003.JPG.jpg,plantdoc,healthy,0.9999998807907104
+pakistan_all/Tomato_Healthy_leaf/009-e1373768789869.jpg,other_original,,800,plantdoc/train/Tomato leaf/009-e1373768789869.jpg,plantdoc,healthy,1.0
+pakistan_all/Tomato_Healthy_leaf/100_8283.jpg,other_original,,800,plantdoc/train/Tomato leaf/100_8283.jpg,plantdoc,healthy,1.0000001192092896
+pakistan_all/Tomato_Healthy_leaf/2013-08-20-03.jpg,other_original,,800,plantdoc/train/Tomato leaf/2013-08-20-03.jpg,plantdoc,healthy,1.0000001192092896
+pakistan_all/Tomato_Healthy_leaf/20130609_151253_zpsc7d93f62.jpg,other_original,,800,plantdoc/train/Tomato leaf/20130609_151253_zpsc7d93f62.jpg,plantdoc,healthy,1.0000001192092896
+pakistan_all/Tomato_Healthy_leaf/20140818-tomato-sauce-vicky-wasik-1.jpg,other_original,,440,plantdoc/train/Tomato leaf/20140818-tomato-sauce-vicky-wasik-1.jpg,plantdoc,healthy,1.0000001192092896
+pakistan_all/Tomato_Healthy_leaf/2015-09-17-01.jpg,other_original,,709,plantdoc/train/Tomato leaf/2015-09-17-01.jpg,plantdoc,healthy,1.0
+pakistan_all/Tomato_Healthy_leaf/Basil%2Binfected%2Bby%2BTomato%2BSpotted%2BWilt%2BVirus.jpg,other_original,,574,plantdoc/train/Tomato leaf/Basil%2Binfected%2Bby%2BTomato%2BSpotted%2BWilt%2BVirus.jpg,plantdoc,healthy,1.0000001192092896
+pakistan_all/Tomato_Healthy_leaf/Fig-2.jpg,other_original,,801,plantdoc/train/Tomato leaf/Fig-2.jpg,plantdoc,healthy,1.0000001192092896
+pakistan_all/Tomato_Healthy_leaf/HL_(3).jpg,other_original,,800,plantdoc/train/Tomato leaf/russian-2-319-dt-2010-leaves-high-tunnel-9-29-2014-c.jpg,plantdoc,healthy,1.0000001192092896
+pakistan_all/Tomato_Healthy_leaf/HL_(31).jpg,other_original,,800,plantdoc/train/Tomato leaf/IMG_2061.JPG.jpg,plantdoc,healthy,0.9999999403953552
+pakistan_all/Tomato_Healthy_leaf/HL_(36).jpg,other_original,,800,plantdoc/train/Tomato leaf/Leaves-of-Tomato.jpg,plantdoc,healthy,1.0000001192092896
+pakistan_all/Tomato_Healthy_leaf/HL_(43).jpg,other_original,,801,plantdoc/train/Tomato leaf/Tomato%2Bleaf.jpg,plantdoc,healthy,0.9999998211860657
+pakistan_all/Tomato_Healthy_leaf/HL_(5).jpg,other_original,,801,plantdoc/train/Tomato leaf/tomato-leaves.jpg,plantdoc,healthy,1.0000001192092896
+pakistan_all/Tomato_Healthy_leaf/PxWBE.jpg,other_original,,800,plantdoc/train/Tomato leaf/PxWBE.jpg,plantdoc,healthy,0.9999999403953552
+pakistan_all/Tomato_Healthy_leaf/curling-issues.jpg,other_original,,729,plantdoc/train/Tomato leaf/curling-issues.jpg,plantdoc,healthy,1.0000001192092896
+pakistan_all/Tomato_Septoria_leaf_spot/1058_0.jpeg_itok=OQkdtxgv.jpg,other_original,,372,plantdoc/train/Tomato Early blight leaf/1058_0.jpeg?itok=OQkdtxgv.jpg,plantdoc,early_blight,0.9999998211860657
+pakistan_all/Tomato_Septoria_leaf_spot/128110613-56a6d3633df78cf7729070ad.jpg,other_original,,800,plantdoc/train/Tomato Septoria leaf spot/128110613-56a6d3633df78cf7729070ad.jpg,plantdoc_all,,1.0
+pakistan_all/Tomato_Septoria_leaf_spot/12July_mwnews_3-C.jpg,other_original,,609,plantdoc/train/Tomato Early blight leaf/12July_mwnews_3-C.jpg,plantdoc,early_blight,1.0
+pakistan_all/Tomato_Septoria_leaf_spot/140714+%2811%29.JPG.jpg,other_original,,800,plantdoc/train/Tomato Septoria leaf spot/140714+%2811%29.JPG.jpg,plantdoc_all,,1.0
+pakistan_all/Tomato_Septoria_leaf_spot/1723454505812.jpg,other_original,,0,plantdoc/test/Tomato leaf/Tomato_leaf.jpg,plantdoc,healthy,0.8659626245498657
+pakistan_all/Tomato_Septoria_leaf_spot/1723454507354.jpg,other_original,,0,plantdoc/train/Tomato leaf bacterial spot/38849847120_7ae02bd6c3_b.jpg,plantdoc_all,,0.8309764862060547
+pakistan_all/Tomato_Septoria_leaf_spot/1723454507465.jpg,other_original,,5,plantdoc/test/Tomato leaf/Tomato_leaf.jpg,plantdoc,healthy,0.8444687128067017
+pakistan_all/Tomato_Septoria_leaf_spot/1723454507962.jpg,other_original,,5,plantdoc/train/Tomato Septoria leaf spot/early+blight+on+leaf+yel+halo+IMG_2313.JPG.jpg,plantdoc_all,,0.8419756889343262
+pakistan_all/Tomato_Septoria_leaf_spot/1b.jpg,other_original,,801,plantdoc/train/Tomato Septoria leaf spot/1b.jpg,plantdoc_all,,0.9999999403953552
+pakistan_all/Tomato_Septoria_leaf_spot/1c421500ddd390c90596ad2cf12d5429.jpg,other_original,,800,plantdoc/train/Tomato Septoria leaf spot/1c421500ddd390c90596ad2cf12d5429.jpg,plantdoc_all,,1.0000001192092896
+pakistan_all/Tomato_Septoria_leaf_spot/20809116-standard.jpg,other_original,,640,plantdoc/train/Tomato Septoria leaf spot/20809116-standard.jpg,plantdoc_all,,1.0000001192092896
+pakistan_all/Tomato_Septoria_leaf_spot/4853086777_bc41d29801.jpg,other_original,,800,plantdoc/train/Tomato Septoria leaf spot/4853086777_bc41d29801.jpg,plantdoc_all,,0.9999997615814209
+pakistan_all/Tomato_Septoria_leaf_spot/49-Septoria-leaf-spot.jpg,other_original,,800,plantdoc/train/Tomato Septoria leaf spot/49-Septoria-leaf-spot.jpg,plantdoc_all,,1.0
+pakistan_all/Tomato_Septoria_leaf_spot/5008922249_880e15c21f.jpg,other_original,,793,plantdoc/train/Tomato Septoria leaf spot/5008922249_880e15c21f.jpg,plantdoc_all,,0.9999999403953552
+pakistan_all/Tomato_Septoria_leaf_spot/5454635393351680.jpeg.jpg,other_original,,802,plantdoc/train/Tomato Septoria leaf spot/5454635393351680.jpeg.jpg,plantdoc_all,,1.0
+pakistan_all/Tomato_Septoria_leaf_spot/5775225744523264.jpeg.jpg,other_original,,800,plantdoc/train/Tomato Septoria leaf spot/5775225744523264.jpeg.jpg,plantdoc_all,,0.9999999403953552
+pakistan_all/Tomato_Septoria_leaf_spot/5866245865865216.jpeg.jpg,other_original,,800,plantdoc/train/Tomato Septoria leaf spot/5866245865865216.jpeg.jpg,plantdoc_all,,1.0
+pakistan_all/Tomato_Septoria_leaf_spot/5c77186a4ea326e5495c9d03cd89ce16.jpg,other_original,,800,plantdoc/train/Tomato Septoria leaf spot/5c77186a4ea326e5495c9d03cd89ce16.jpg,plantdoc_all,,0.9999997615814209
+pakistan_all/Tomato_Septoria_leaf_spot/6+1+09+019.jpg,other_original,,800,plantdoc/train/Tomato Septoria leaf spot/6+1+09+019.jpg,plantdoc_all,,1.0
+pakistan_all/Tomato_Septoria_leaf_spot/6078710516023296.jpeg.jpg,other_original,,800,plantdoc/train/Tomato Septoria leaf spot/6078710516023296.jpeg.jpg,plantdoc_all,,0.9999996423721313
+pakistan_all/Tomato_Septoria_leaf_spot/6242739939180544.jpeg.jpg,other_original,,800,plantdoc/train/Tomato Septoria leaf spot/6242739939180544.jpeg.jpg,plantdoc_all,,1.0
+pakistan_all/Tomato_Septoria_leaf_spot/6336392950972416.jpeg.jpg,other_original,,801,plantdoc/train/Tomato Septoria leaf spot/6336392950972416.jpeg.jpg,plantdoc_all,,1.000000238418579
+pakistan_all/Tomato_Septoria_leaf_spot/66e7583ebe11cf0bd06435e4167bd4fd.jpg,other_original,,613,plantdoc/train/Tomato Septoria leaf spot/66e7583ebe11cf0bd06435e4167bd4fd.jpg,plantdoc_all,,0.9529891014099121
+pakistan_all/Tomato_Septoria_leaf_spot/71c944d61b08f6373a9a38d3c250cb2e_jpg.rf.a329e53178be5dc3b85f3a36074cfae7.jpg,other_original,,390,plantdoc/train/Tomato leaf bacterial spot/71c944d61b08f6373a9a38d3c250cb2e.jpg,plantdoc_all,,0.909214437007904
+pakistan_all/Tomato_Septoria_leaf_spot/BCH%20medium%20thumbnail%20for%20upload%20%2861%29.jpg,other_original,,801,plantdoc/train/Tomato Septoria leaf spot/BCH%20medium%20thumbnail%20for%20upload%20%2861%29.jpg,plantdoc_all,,0.9999999403953552
+pakistan_all/Tomato_Septoria_leaf_spot/Bean-rust-on-leaves.jpg,other_original,,800,plantdoc/train/Tomato Septoria leaf spot/Bean-rust-on-leaves.jpg,plantdoc_all,,0.9999998807907104
+pakistan_all/Tomato_Septoria_leaf_spot/EB_(16).jpg,other_original,,801,plantdoc/train/Tomato Early blight leaf/blog_early_blight_628.jpg,plantdoc,early_blight,1.0
+pakistan_all/Tomato_Septoria_leaf_spot/EB_(22).jpg,other_original,,800,plantdoc/test/Tomato Early blight leaf/dscn3175.jpg,plantdoc,early_blight,1.0
+pakistan_all/Tomato_Septoria_leaf_spot/EB_(23).jpg,other_original,,800,plantdoc/train/Tomato Early blight leaf/ealryblight.jpg,plantdoc,early_blight,1.000000238418579
+pakistan_all/Tomato_Septoria_leaf_spot/EB_(969).jpg,other_original,,800,plantdoc/train/Tomato Early blight leaf/IMG_2436w.jpg,plantdoc,early_blight,0.9999999403953552
+pakistan_all/Tomato_Septoria_leaf_spot/EB_(971).jpg,other_original,,800,plantdoc/train/Tomato Early blight leaf/Original_e-blight.JPG.rend.hgtvcom.966.725.jpeg.jpg,plantdoc,early_blight,0.9999999403953552
+pakistan_all/Tomato_Septoria_leaf_spot/EB_(978).jpg,other_original,,800,plantdoc/train/Tomato Early blight leaf/tomato_D2b-Early-blight---RPitblado_zoom.jpg,plantdoc,early_blight,0.9999998211860657
+pakistan_all/Tomato_Septoria_leaf_spot/EB_(985).jpg,other_original,,800,plantdoc/train/Tomato Early blight leaf/Tomato-blight-large.jpg,plantdoc,early_blight,1.0000001192092896
+pakistan_all/Tomato_Septoria_leaf_spot/EB_(988).jpg,other_original,,629,plantdoc/train/Tomato Early blight leaf/Tomato-diseases-prevention-treatment.-Early-blight..jpg,plantdoc,early_blight,1.000000238418579
+pakistan_all/Tomato_Septoria_leaf_spot/Early-blight-300x225.jpg,other_original,,6,plantdoc/train/Tomato mold leaf/100_4542.jpg,plantdoc_all,,0.8681109547615051
+pakistan_all/Tomato_Septoria_leaf_spot/FS547-4-big.jpg,other_original,,800,plantdoc/train/Tomato leaf bacterial spot/FS547-4-big.jpg,plantdoc_all,,1.0000001192092896
+pakistan_all/Tomato_Septoria_leaf_spot/Gls1.jpg,other_original,,5,plantdoc/train/Tomato leaf bacterial spot/IMG_2348.jpg,plantdoc_all,,0.8083334565162659
+pakistan_all/Tomato_Septoria_leaf_spot/Gls11_mirror_vertical.jpg,other_original,,5,plantvillage/Tomato___Early_blight/3b0f2e65-0005-4b3a-b63c-4ec99b3b92e5___RS_Erly.B 8227.jpg,plantvillage,early_blight,0.7957343459129333
+pakistan_all/Tomato_Septoria_leaf_spot/Gls29.jpg,other_original,,5,plantdoc/train/Tomato Septoria leaf spot/early+blight+on+leaf+yel+halo+IMG_2313.JPG.jpg,plantdoc_all,,0.8255796432495117
+pakistan_all/Tomato_Septoria_leaf_spot/Gls32_mirror_vertical.jpg,other_original,,5,plantdoc/train/Tomato leaf late blight/August-17-2012-Supplemental-6.jpg,plantdoc,late_blight,0.9194657206535339
+pakistan_all/Tomato_Septoria_leaf_spot/Gls36.jpg,other_original,,4,plantdoc/train/Tomato mold leaf/B%29-Leafunsidecladosp-envez.jpg,plantdoc_all,,0.8451111316680908
+pakistan_all/Tomato_Septoria_leaf_spot/Gls37.jpg,other_original,,5,plantdoc/train/Tomato Early blight leaf/8%20mistakes%204.jpg,plantdoc,early_blight,0.8818148970603943
+pakistan_all/Tomato_Septoria_leaf_spot/Gls37_change_90.jpg,other_original,,4,plantdoc/train/Tomato leaf late blight/August-17-2012-Supplemental-6.jpg,plantdoc,late_blight,0.8110237717628479
+pakistan_all/Tomato_Septoria_leaf_spot/Gls38.jpg,other_original,,5,plantvillage/Tomato___Late_blight/b657dc7a-df76-40e1-bc87-2d61b81040a8___GHLB Leaf 27.1 Day 12.jpg,plantvillage,late_blight,0.779898464679718
+pakistan_all/Tomato_Septoria_leaf_spot/Gls41.jpg,other_original,,4,plantdoc/train/Tomato leaf mosaic virus/mosaic_virus_tomato.jpg,plantdoc_all,,0.8651407361030579
+pakistan_all/Tomato_Septoria_leaf_spot/Gls46.jpg,other_original,,4,plantdoc/train/Tomato mold leaf/B%29-Leafunsidecladosp-envez.jpg,plantdoc_all,,0.8521600365638733
+pakistan_all/Tomato_Septoria_leaf_spot/Gls47.jpg,other_original,,5,plantdoc/train/Tomato leaf mosaic virus/mosiac-virus3.jpg,plantdoc_all,,0.8787727355957031
+pakistan_all/Tomato_Septoria_leaf_spot/Gls6.jpg,other_original,,5,plantdoc/train/Tomato Septoria leaf spot/early-blight-septoria-ls-fig-3.jpg,plantdoc_all,,0.7962368130683899
+pakistan_all/Tomato_Septoria_leaf_spot/Gls7.jpg,other_original,,4,plantdoc/test/Tomato mold leaf/dscn6689.jpg,plantdoc_all,,0.8797429800033569
+pakistan_all/Tomato_Septoria_leaf_spot/Gls81.jpg,other_original,,4,plantdoc/train/Tomato Early blight leaf/gn201410308259997ar-jpg.jpg,plantdoc,early_blight,0.6891655325889587
+pakistan_all/Tomato_Septoria_leaf_spot/Gls82.jpg,other_original,,5,plantdoc/train/Tomato Septoria leaf spot/IMG_0863_1500x1500%253E.jpg,plantdoc_all,,0.8276875615119934
+pakistan_all/Tomato_Septoria_leaf_spot/IMG-20240728-WA0069.jpg,other_original,,6,plantdoc/train/Tomato leaf bacterial spot/Bacterial+Speck+-+Tomatoes.jpg,plantdoc_all,,0.8867678046226501
+pakistan_all/Tomato_Septoria_leaf_spot/IMG-20240812-WA0141.jpg,other_original,,5,plantdoc/train/Tomato Septoria leaf spot/leafspot-5aba8283642dca003687f6fa.jpg,plantdoc_all,,0.8099907636642456
+pakistan_all/Tomato_Septoria_leaf_spot/IMG-20240812-WA0143.jpg,other_original,,4,plantdoc/train/Tomato leaf bacterial spot/38849847120_7ae02bd6c3_b.jpg,plantdoc_all,,0.870822548866272
+pakistan_all/Tomato_Septoria_leaf_spot/IMG-20240812-WA0147.jpg,other_original,,4,plantdoc/train/Tomato Septoria leaf spot/septoria-lycopersici-ascomycota-common-fungal-leaf-disease-of-tomato-picture-id128110611.jpg,plantdoc_all,,0.8190305233001709
+pakistan_all/Tomato_Septoria_leaf_spot/IMG-20240812-WA0159.jpg,other_original,,5,plantdoc/train/Tomato Septoria leaf spot/IMG_0863_1500x1500%253E.jpg,plantdoc_all,,0.7854846715927124
+pakistan_all/Tomato_Septoria_leaf_spot/IMG-20240812-WA0171.jpg,other_original,,5,plantdoc/train/Tomato Septoria leaf spot/IMG_3175.jpg,plantdoc_all,,0.8149680495262146
+pakistan_all/Tomato_Septoria_leaf_spot/IMG-20240812-WA0185.jpg,other_original,,6,plantdoc/train/Tomato Early blight leaf/Tomato-blight-large.jpg,plantdoc,early_blight,0.8010960221290588
+pakistan_all/Tomato_Septoria_leaf_spot/IMG-20240812-WA0203.jpg,other_original,,5,plantdoc/train/Tomato leaf/Bacterial-leaf-spot-transplants1.jpg,plantdoc,healthy,0.8293803930282593
+pakistan_all/Tomato_Septoria_leaf_spot/IMG-20240812-WA0205.jpg,other_original,,4,plantdoc/train/Tomato leaf mosaic virus/dahliaviralsymptoms2lowresjpg.jpg,plantdoc_all,,0.8675817847251892
+pakistan_all/Tomato_Septoria_leaf_spot/IMG-20240812-WA0207.jpg,other_original,,4,plantdoc/train/Tomato leaf bacterial spot/bacterial-speck-tomato-3.jpg,plantdoc_all,,0.796959638595581
+pakistan_all/Tomato_Septoria_leaf_spot/IMG-20240812-WA0211.jpg,other_original,,5,plantdoc/train/Tomato Septoria leaf spot/Septoria_Leaf_Spot_of_Tomato186.jpg,plantdoc_all,,0.748747706413269
+pakistan_all/Tomato_Septoria_leaf_spot/IMG-20240812-WA0213.jpg,other_original,,5,plantdoc/train/Tomato Early blight leaf/tomato-early-blight-1.jpg,plantdoc,early_blight,0.7659072279930115
+pakistan_all/Tomato_Septoria_leaf_spot/IMG-20240812-WA0215.jpg,other_original,,4,plantdoc/train/Tomato leaf bacterial spot/bacterialLeafSpot07-2jqdlmz.jpg,plantdoc_all,,0.8277630805969238
+pakistan_all/Tomato_Septoria_leaf_spot/IMG-20240812-WA0226.jpg,other_original,,0,plantdoc/train/Tomato leaf late blight/photo-9.jpg,plantdoc,late_blight,0.6218273639678955
+pakistan_all/Tomato_Septoria_leaf_spot/IMG-20240812-WA0247.jpg,other_original,,5,plantdoc/train/Tomato Early blight leaf/1058_0.jpeg?itok=OQkdtxgv.jpg,plantdoc,early_blight,0.6920241713523865
+pakistan_all/Tomato_Septoria_leaf_spot/IMG-20240812-WA0257.jpg,other_original,,7,plantdoc/train/Tomato Early blight leaf/tomato-early-blight-1.jpg,plantdoc,early_blight,0.8346335291862488
+pakistan_all/Tomato_Septoria_leaf_spot/IMG-20240812-WA0259.jpg,other_original,,6,plantdoc/train/Tomato mold leaf/tomato-leaf-2.jpg,plantdoc_all,,0.8067604899406433
+pakistan_all/Tomato_Septoria_leaf_spot/IMG-20240812-WA0263.jpg,other_original,,6,plantdoc/train/Tomato leaf bacterial spot/kg32-beefsteak-tomatoes-08_lg.jpg,plantdoc_all,,0.8361366391181946
+pakistan_all/Tomato_Septoria_leaf_spot/IMG-20240812-WA0297.jpg,other_original,,0,plantdoc/train/Tomato leaf bacterial spot/38849847120_7ae02bd6c3_b.jpg,plantdoc_all,,0.8091052174568176
+pakistan_all/Tomato_Septoria_leaf_spot/IMG-20240812-WA0323.jpg,other_original,,5,plantdoc/test/Tomato Early blight leaf/1234080-Early-Blight.jpg,plantdoc,early_blight,0.8390589952468872
+pakistan_all/Tomato_Septoria_leaf_spot/IMG-20240812-WA0363.jpg,other_original,,6,plantdoc/train/Tomato Septoria leaf spot/IMG_0863_1500x1500%253E.jpg,plantdoc_all,,0.8950161933898926
+pakistan_all/Tomato_Septoria_leaf_spot/IMG-20240812-WA0377.jpg,other_original,,6,plantdoc/train/Tomato leaf mosaic virus/tmv-tomato-16.jpg,plantdoc_all,,0.8664411902427673
+pakistan_all/Tomato_Septoria_leaf_spot/IMG-20240812-WA0409.jpg,other_original,,6,plantdoc/train/Tomato leaf bacterial spot/Tomato%20greenhouse%20phythotoxicity03F.JPG.jpg,plantdoc_all,,0.8967611193656921
+pakistan_all/Tomato_Septoria_leaf_spot/IMG_0312_original.jpg,other_original,,801,plantdoc/train/Tomato Septoria leaf spot/IMG_0312_original.jpg,plantdoc_all,,1.0
+pakistan_all/Tomato_Septoria_leaf_spot/IMG_0634.jpg,other_original,,5,plantdoc/train/Tomato Septoria leaf spot/Septoria-leaf-spot-on-tomato-FOR-WEB.jpg,plantdoc_all,,0.9208271503448486
+pakistan_all/Tomato_Septoria_leaf_spot/IMG_0863_1500x1500%253E.jpg,other_original,,800,plantdoc/train/Tomato Septoria leaf spot/IMG_0863_1500x1500%253E.jpg,plantdoc_all,,0.9999999403953552
+pakistan_all/Tomato_Septoria_leaf_spot/IMG_3175.jpg,other_original,,373,plantdoc/train/Tomato Septoria leaf spot/IMG_3175.jpg,plantdoc_all,,0.9657028317451477
+pakistan_all/Tomato_Septoria_leaf_spot/IMG_4452_1500x1500%253E.JPG_1407883119.jpg,other_original,,800,plantdoc/train/Tomato Septoria leaf spot/IMG_4452_1500x1500%253E.JPG?1407883119.jpg,plantdoc_all,,0.9999997615814209
+pakistan_all/Tomato_Septoria_leaf_spot/IMG_6433-300x225.jpg,other_original,,2,plantdoc/train/Tomato mold leaf/leafmoldtomato1.jpg,plantdoc_all,,0.8869955539703369
+pakistan_all/Tomato_Septoria_leaf_spot/Leaf%20spot.jpg,other_original,,800,plantdoc/train/Tomato Septoria leaf spot/Leaf%20spot.jpg,plantdoc_all,,0.9999999403953552
+pakistan_all/Tomato_Septoria_leaf_spot/Original_e-blight.JPG.rend.hgtvcom.966.725.jpeg.jpg,other_original,,800,plantdoc/train/Tomato Early blight leaf/Original_e-blight.JPG.rend.hgtvcom.966.725.jpeg.jpg,plantdoc,early_blight,0.9999999403953552
+pakistan_all/Tomato_Septoria_leaf_spot/Picture2.jpg,other_original,,202,plantdoc/train/Tomato Septoria leaf spot/tomato_septoria_alternaria_1.jpg,plantdoc_all,,0.8826494812965393
+pakistan_all/Tomato_Septoria_leaf_spot/SS_ (30).jpg,other_original,,773,plantdoc/train/Tomato Septoria leaf spot/5336411888680960-600x272.jpeg.jpg,plantdoc_all,,0.9999997019767761
+pakistan_all/Tomato_Septoria_leaf_spot/SS_ (31).jpg,other_original,,369,plantdoc/train/Tomato Septoria leaf spot/5454635393351680.jpeg.jpg,plantdoc_all,,0.8882023096084595
+pakistan_all/Tomato_Septoria_leaf_spot/SS_ (34).jpg,other_original,,376,plantdoc/train/Tomato Septoria leaf spot/5775225744523264-600x272.jpeg.jpg,plantdoc_all,,0.920375645160675
+pakistan_all/Tomato_Septoria_leaf_spot/SS_ (36).jpg,other_original,,328,plantdoc/train/Tomato Septoria leaf spot/5866245865865216.jpeg.jpg,plantdoc_all,,0.9638746380805969
+pakistan_all/Tomato_Septoria_leaf_spot/SS_ (37).jpg,other_original,,800,plantdoc/train/Tomato Septoria leaf spot/6078710516023296.jpeg.jpg,plantdoc_all,,0.9999996423721313
+pakistan_all/Tomato_Septoria_leaf_spot/SS_ (44).jpg,other_original,,801,plantdoc/train/Tomato Septoria leaf spot/b6ca3f80-cc10-4d4f-be0d-771deb9a4969.jpeg.jpg,plantdoc_all,,1.0000001192092896
+pakistan_all/Tomato_Septoria_leaf_spot/SS_ (46).jpg,other_original,,801,plantdoc/train/Tomato Septoria leaf spot/BCH%20medium%20thumbnail%20for%20upload%20%2861%29.jpg,plantdoc_all,,0.9999999403953552
+pakistan_all/Tomato_Septoria_leaf_spot/SS_ (47).jpg,other_original,,640,plantdoc/train/Tomato Septoria leaf spot/bd0b83af4c5e4b739ccc6c36fa66f141.jpg,plantdoc_all,,0.9999998807907104
+pakistan_all/Tomato_Septoria_leaf_spot/SS_ (51).jpg,other_original,,800,plantdoc/train/Tomato Septoria leaf spot/bnX8Q.jpg,plantdoc_all,,0.9999998211860657
+pakistan_all/Tomato_Septoria_leaf_spot/SS_ (52).jpg,other_original,,800,plantdoc/train/Tomato Septoria leaf spot/caf212ccf4696675469a0beaa9e57213.jpg,plantdoc_all,,1.0
+pakistan_all/Tomato_Septoria_leaf_spot/SS_ (53).jpg,other_original,,800,plantdoc/train/Tomato Septoria leaf spot/classic-septoria.jpg,plantdoc_all,,0.9999998211860657
+pakistan_all/Tomato_Septoria_leaf_spot/SS_ (56).jpg,other_original,,800,plantdoc/train/Tomato Septoria leaf spot/early+blight+on+leaf+yel+halo+IMG_2313.JPG.jpg,plantdoc_all,,1.0000001192092896
+pakistan_all/Tomato_Septoria_leaf_spot/SS_ (57).jpg,other_original,,800,plantdoc/test/Tomato Septoria leaf spot/early-blight-septoria-ls-fig-3.jpg,plantdoc_all,,1.0
+pakistan_all/Tomato_Septoria_leaf_spot/SS_ (8).jpg,other_original,,800,plantdoc/train/Tomato Septoria leaf spot/5c77186a4ea326e5495c9d03cd89ce16.jpg,plantdoc_all,,0.9999997615814209
+pakistan_all/Tomato_Septoria_leaf_spot/SS_ (9).jpg,other_original,,179,plantdoc/train/Tomato Septoria leaf spot/6+1+09+019.jpg,plantdoc_all,,0.7538653016090393
+pakistan_all/Tomato_Septoria_leaf_spot/SS_ (962).jpg,other_original,,800,plantdoc/train/Tomato Septoria leaf spot/sls1.jpg,plantdoc_all,,1.000000238418579
+pakistan_all/Tomato_Septoria_leaf_spot/SS_ (963).jpg,other_original,,155,plantdoc/train/Tomato Septoria leaf spot/Tom_Sept1.jpg,plantdoc_all,,0.8481991291046143
+pakistan_all/Tomato_Septoria_leaf_spot/SS_ (968).jpg,other_original,,395,plantdoc/train/Tomato Septoria leaf spot/tomato_leaves_300x300%2523.jpg,plantdoc_all,,0.924653947353363
+pakistan_all/Tomato_Septoria_leaf_spot/SS_ (969).jpg,other_original,,288,plantdoc/train/Tomato Septoria leaf spot/tomato_septoria_05_zoom.jpg,plantdoc_all,,0.842315673828125
+pakistan_all/Tomato_Septoria_leaf_spot/SS_ (970)1.jpg,other_original,,178,plantdoc/train/Tomato Septoria leaf spot/tomato_septoria_alternaria_1.jpg,plantdoc_all,,0.8899478316307068
+pakistan_all/Tomato_Septoria_leaf_spot/SS_ (974).jpg,other_original,,326,plantdoc/train/Tomato Septoria leaf spot/Septoria_Leaf_Spot_of_Tomato2241-450x300.jpg,plantdoc_all,,0.9352898001670837
+pakistan_all/Tomato_Septoria_leaf_spot/SS_ (974)1.jpg,other_original,,327,plantdoc/train/Tomato Septoria leaf spot/b6ca3f80-cc10-4d4f-be0d-771deb9a4969.jpeg.jpg,plantdoc_all,,0.9440387487411499
+pakistan_all/Tomato_Septoria_leaf_spot/SS_ (975)1.jpg,other_original,,118,plantdoc/train/Tomato Septoria leaf spot/tomato-badleaves.jpg,plantdoc_all,,0.8537612557411194
+pakistan_all/Tomato_Septoria_leaf_spot/SS_ (976).jpg,other_original,,359,plantdoc/train/Tomato Septoria leaf spot/tomato-blight-treatment-blight.jpg,plantdoc_all,,0.9299721717834473
+pakistan_all/Tomato_Septoria_leaf_spot/SS_ (977)1.jpg,other_original,,6,plantdoc/train/Tomato Septoria leaf spot/5516100468998144-600x272.jpeg.jpg,plantdoc_all,,0.6712297797203064
+pakistan_all/Tomato_Septoria_leaf_spot/SS_ (977)3.jpg,other_original,,122,plantdoc/train/Tomato Septoria leaf spot/TomatoDisease_IMG_2744_2016Jul01_original.JPG?1472858324.jpg,plantdoc_all,,0.7687276601791382
+pakistan_all/Tomato_Septoria_leaf_spot/SS_ (981).jpg,other_original,,578,plantdoc/train/Tomato Septoria leaf spot/tomato-disease-septoria-leaf-spot-d7e1xm.jpg,plantdoc_all,,0.9685509204864502
+pakistan_all/Tomato_Septoria_leaf_spot/SS_ (986).jpg,other_original,,800,plantdoc/train/Tomato Septoria leaf spot/tomato-plant-is-infected-with-septoria-leaf-spot-1.jpg,plantdoc_all,,1.0000001192092896
+pakistan_all/Tomato_Septoria_leaf_spot/SS_ (987).jpg,other_original,,4,plantdoc/train/Tomato Septoria leaf spot/BCH%20medium%20thumbnail%20for%20upload%20%2861%29.jpg,plantdoc_all,,0.8085451722145081
+pakistan_all/Tomato_Septoria_leaf_spot/SS_ (990).jpg,other_original,,234,plantdoc/train/Tomato Septoria leaf spot/tomato-septoria-5-500x384.jpg,plantdoc_all,,0.8496277928352356
+pakistan_all/Tomato_Septoria_leaf_spot/SS_ (993).jpg,other_original,,95,plantdoc/train/Tomato Septoria leaf spot/tomato-septoria-leaf-spot--.jpg,plantdoc_all,,0.8319211006164551
+pakistan_all/Tomato_Septoria_leaf_spot/SS_ (994).jpg,other_original,,800,plantdoc/train/Tomato Septoria leaf spot/tomato-septoria-leaf-spot-600.jpg,plantdoc_all,,1.0
+pakistan_all/Tomato_Septoria_leaf_spot/SS_ (995).jpg,other_original,,800,plantdoc/train/Tomato Septoria leaf spot/tomatoseptorialeafspotjpg-788d20798a3c74e7.jpg,plantdoc_all,,0.9999998211860657
+pakistan_all/Tomato_Septoria_leaf_spot/SS_ (998).jpg,other_original,,800,plantdoc/train/Tomato Septoria leaf spot/x3-most-common-types-tomato-blight.jpg.pagespeed.ic.5cLJi6TXEi.jpg,plantdoc_all,,0.9999999403953552
+pakistan_all/Tomato_Septoria_leaf_spot/Sept9-300x225.jpg,other_original,,800,plantdoc/train/Tomato Septoria leaf spot/Sept9-300x225.jpg,plantdoc_all,,1.0000001192092896
+pakistan_all/Tomato_Septoria_leaf_spot/Septoria-461x346.jpg,other_original,,549,plantdoc/train/Tomato Septoria leaf spot/Septoria-461x346.jpg,plantdoc_all,,1.0
+pakistan_all/Tomato_Septoria_leaf_spot/Septoria-Leaf-Spot (1).jpg,other_original,,685,plantdoc/train/Tomato leaf bacterial spot/Figure-1-6.jpg,plantdoc_all,,0.9968275427818298
+pakistan_all/Tomato_Septoria_leaf_spot/Septoria-Leaf-Spot.jpg,other_original,,10,plantdoc/train/Tomato leaf bacterial spot/Bacterial-speck-tomato-leaves.jpg,plantdoc_all,,0.6668572425842285
+pakistan_all/Tomato_Septoria_leaf_spot/Septoria-leaf-spot-on-tomato-FOR-WEB.jpg,other_original,,800,plantdoc/train/Tomato Septoria leaf spot/Septoria-leaf-spot-on-tomato-FOR-WEB.jpg,plantdoc_all,,1.0
+pakistan_all/Tomato_Septoria_leaf_spot/SeptoriaLeaf_T3.jpg,other_original,,621,plantdoc/train/Tomato Septoria leaf spot/SeptoriaLeaf_T3.jpg,plantdoc_all,,0.9805446863174438
+pakistan_all/Tomato_Septoria_leaf_spot/Septoria_Leaf_Spot_of_Tomato186.jpg,other_original,,801,plantdoc/train/Tomato Septoria leaf spot/Septoria_Leaf_Spot_of_Tomato186.jpg,plantdoc_all,,0.9999997615814209
+pakistan_all/Tomato_Septoria_leaf_spot/Septoria_Leaf_Spot_of_Tomato2241-450x300.jpg,other_original,,801,plantdoc/train/Tomato Septoria leaf spot/Septoria_Leaf_Spot_of_Tomato2241-450x300.jpg,plantdoc_all,,0.9999999403953552
+pakistan_all/Tomato_Septoria_leaf_spot/Septoria_tomato_Margaret%20B_p8170755_0002_25004.jpg,other_original,,800,plantdoc/train/Tomato Septoria leaf spot/Septoria_tomato_Margaret%20B_p8170755_0002_25004.jpg,plantdoc_all,,0.9999998807907104
+pakistan_all/Tomato_Septoria_leaf_spot/Tom_Sept1.jpg,other_original,,640,plantdoc/train/Tomato Septoria leaf spot/Tom_Sept1.jpg,plantdoc_all,,0.9526841640472412
+pakistan_all/Tomato_Septoria_leaf_spot/Tomato%20bacterial%20spot%20closeup-050S.JPG.jpg,other_original,,800,plantdoc/train/Tomato Septoria leaf spot/Tomato%20bacterial%20spot%20closeup-050S.JPG.jpg,plantdoc_all,,1.0000001192092896
+pakistan_all/Tomato_Septoria_leaf_spot/Tomato+leaf+spot2.jpg,other_original,,800,plantdoc/train/Tomato Septoria leaf spot/Tomato+leaf+spot2.jpg,plantdoc_all,,1.000000238418579
+pakistan_all/Tomato_Septoria_leaf_spot/Tomato-Early-Blight-Leaves-Cornell-University.jpg,other_original,,801,plantdoc/train/Tomato Early blight leaf/Tomato-Early-Blight-Leaves-Cornell-University.jpg,plantdoc,early_blight,1.0000001192092896
+pakistan_all/Tomato_Septoria_leaf_spot/Tomato-Early-Blight-e1513806873934.jpg,other_original,,800,plantdoc/train/Tomato Early blight leaf/Tomato-Early-Blight-e1513806873934.jpg,plantdoc,early_blight,0.9999999403953552
+pakistan_all/Tomato_Septoria_leaf_spot/Tomato-Plant-with-Septoria-Leaf-Spot.jpg,other_original,,7,plantdoc/train/Tomato Early blight leaf/ebleafb.jpg,plantdoc,early_blight,0.846828818321228
+pakistan_all/Tomato_Septoria_leaf_spot/Tomato-blight-large.jpg,other_original,,800,plantdoc/train/Tomato Early blight leaf/Tomato-blight-large.jpg,plantdoc,early_blight,1.0000001192092896
+pakistan_all/Tomato_Septoria_leaf_spot/Tomato-early-blight_1_1-12wmver.jpg,other_original,,801,plantdoc/train/Tomato Early blight leaf/Tomato-early-blight_1_1-12wmver.jpg,plantdoc,early_blight,0.9999999403953552
+pakistan_all/Tomato_Septoria_leaf_spot/TomatoDisease_IMG_2744_2016Jul01_original.JPG_1472858324.jpg,other_original,,800,plantdoc/train/Tomato Septoria leaf spot/TomatoDisease_IMG_2744_2016Jul01_original.JPG?1472858324.jpg,plantdoc_all,,1.0
+pakistan_all/Tomato_Septoria_leaf_spot/Tomato_Septoria_Leaf_Spot.jpg,other_original,,800,plantdoc/train/Tomato Septoria leaf spot/Tomato_Septoria_Leaf_Spot.jpg,plantdoc_all,,1.0
+pakistan_all/Tomato_Septoria_leaf_spot/b54d0e40027ff5e90e8ba7e1e9abf9bd.jpg,other_original,,800,plantdoc/train/Tomato Septoria leaf spot/b54d0e40027ff5e90e8ba7e1e9abf9bd.jpg,plantdoc_all,,1.0
+pakistan_all/Tomato_Septoria_leaf_spot/b6ca3f80-cc10-4d4f-be0d-771deb9a4969.jpeg.jpg,other_original,,801,plantdoc/train/Tomato Septoria leaf spot/b6ca3f80-cc10-4d4f-be0d-771deb9a4969.jpeg.jpg,plantdoc_all,,1.0000001192092896
+pakistan_all/Tomato_Septoria_leaf_spot/bd0b83af4c5e4b739ccc6c36fa66f141.jpg,other_original,,640,plantdoc/train/Tomato Septoria leaf spot/bd0b83af4c5e4b739ccc6c36fa66f141.jpg,plantdoc_all,,0.9999998807907104
+pakistan_all/Tomato_Septoria_leaf_spot/bed-4-tomatoes-23jun13.jpg,other_original,,800,plantdoc/train/Tomato Septoria leaf spot/bed-4-tomatoes-23jun13.jpg,plantdoc_all,,1.0
+pakistan_all/Tomato_Septoria_leaf_spot/bigseptoria01.jpg,other_original,,800,plantdoc/train/Tomato Septoria leaf spot/bigseptoria01.jpg,plantdoc_all,,1.000000238418579
+pakistan_all/Tomato_Septoria_leaf_spot/blog_early_blight_628.jpg,other_original,,801,plantdoc/train/Tomato Early blight leaf/blog_early_blight_628.jpg,plantdoc,early_blight,1.0
+pakistan_all/Tomato_Septoria_leaf_spot/bnX8Q.jpg,other_original,,800,plantdoc/train/Tomato Septoria leaf spot/bnX8Q.jpg,plantdoc_all,,0.9999998211860657
+pakistan_all/Tomato_Septoria_leaf_spot/caf212ccf4696675469a0beaa9e57213.jpg,other_original,,800,plantdoc/train/Tomato Septoria leaf spot/caf212ccf4696675469a0beaa9e57213.jpg,plantdoc_all,,1.0
+pakistan_all/Tomato_Septoria_leaf_spot/classic-septoria.jpg,other_original,,800,plantdoc/train/Tomato Septoria leaf spot/classic-septoria.jpg,plantdoc_all,,0.9999998211860657
+pakistan_all/Tomato_Septoria_leaf_spot/closeup-of-tomato-leaf-y4af51-1024x768.jpg,other_original,,800,plantdoc/train/Tomato Septoria leaf spot/closeup-of-tomato-leaf-y4af51-1024x768.jpg,plantdoc_all,,0.9999998211860657
+pakistan_all/Tomato_Septoria_leaf_spot/confused-early-blight-septoria-zoom.jpg,other_original,,682,plantdoc/train/Tomato Septoria leaf spot/confused-early-blight-septoria-zoom.jpg,plantdoc_all,,0.9673739075660706
+pakistan_all/Tomato_Septoria_leaf_spot/ealryblight.jpg,other_original,,800,plantdoc/train/Tomato Early blight leaf/ealryblight.jpg,plantdoc,early_blight,1.000000238418579
+pakistan_all/Tomato_Septoria_leaf_spot/early+blight+on+leaf+yel+halo+IMG_2313.JPG.jpg,other_original,,800,plantdoc/train/Tomato Septoria leaf spot/early+blight+on+leaf+yel+halo+IMG_2313.JPG.jpg,plantdoc_all,,1.0000001192092896
+pakistan_all/Tomato_Septoria_leaf_spot/early-blight-closeup-sm.jpg,other_original,,801,plantdoc/train/Tomato Early blight leaf/early-blight-closeup-sm.jpg,plantdoc,early_blight,1.0
+pakistan_all/Tomato_Septoria_leaf_spot/early-blight-of-tomato-tomato-1.jpg,other_original,,800,plantdoc/train/Tomato Early blight leaf/early-blight-of-tomato-tomato-1.jpg,plantdoc,early_blight,0.9999999403953552
+pakistan_all/Tomato_Septoria_leaf_spot/early-blight-septoria-ls-fig-3.jpg,other_original,,800,plantdoc/test/Tomato Septoria leaf spot/early-blight-septoria-ls-fig-3.jpg,plantdoc_all,,1.0
+pakistan_all/Tomato_Septoria_leaf_spot/early-blight-tomatoes-1200x746-1.jpg,other_original,,6,plantdoc/train/Tomato leaf late blight/Late-Blight-A.jpg,plantdoc,late_blight,0.8813601136207581
+pakistan_all/Tomato_Septoria_leaf_spot/early-tomato-blight.jpg,other_original,,439,plantdoc/train/Tomato Early blight leaf/early-tomato-blight.jpg,plantdoc,early_blight,0.9999999403953552
+pakistan_all/Tomato_Septoria_leaf_spot/earlyblightresize.jpg,other_original,,800,plantdoc/train/Tomato Early blight leaf/earlyblightresize.jpg,plantdoc,early_blight,1.0
+pakistan_all/Tomato_Septoria_leaf_spot/eb56b488e349c2de423ab6afbcc4bd5b_jpg.rf.55285dbd0f68011aa303f772d65a0a4d.jpg,other_original,,365,plantdoc/train/Tomato Septoria leaf spot/eb56b488e349c2de423ab6afbcc4bd5b.jpg,plantdoc_all,,0.9378855228424072
+pakistan_all/Tomato_Septoria_leaf_spot/file96924.jpg,other_original,,630,plantdoc/train/Tomato Early blight leaf/Tomato-Early-Blight-Leaves-Cornell-University.jpg,plantdoc,early_blight,0.9921056032180786
+pakistan_all/Tomato_Septoria_leaf_spot/gn201410308259997ar-jpg.jpg,other_original,,800,plantdoc/train/Tomato Early blight leaf/gn201410308259997ar-jpg.jpg,plantdoc,early_blight,1.0000001192092896
+pakistan_all/Tomato_Septoria_leaf_spot/image (1).jpg,other_original,,7,plantdoc/train/Tomato leaf late blight/LateBlight-Leaflet-Large-Spot_9005-ROTATED-sbzntn.jpg,plantdoc,late_blight,0.786939799785614
+pakistan_all/Tomato_Septoria_leaf_spot/leafspot-5aba8283642dca003687f6fa.jpg,other_original,,800,plantdoc/train/Tomato Septoria leaf spot/leafspot-5aba8283642dca003687f6fa.jpg,plantdoc_all,,1.0
+pakistan_all/Tomato_Septoria_leaf_spot/potato-blight.jpg,other_original,,6,plantdoc/train/Tomato mold leaf/tomato_leaf-mold_03_zoom.jpg,plantdoc_all,,0.7923817038536072
+pakistan_all/Tomato_Septoria_leaf_spot/septoria+leaf+spota.jpg,other_original,,495,plantdoc/train/Tomato Septoria leaf spot/septoria+leaf+spota.jpg,plantdoc_all,,0.9999999403953552
+pakistan_all/Tomato_Septoria_leaf_spot/septoria-leaf-spot-on-tomato-1.jpg,other_original,,800,plantdoc/train/Tomato Septoria leaf spot/septoria-leaf-spot-on-tomato-1.jpg,plantdoc_all,,1.0000001192092896
+pakistan_all/Tomato_Septoria_leaf_spot/septoria-leaf-spot-tomato-1.jpg,other_original,,755,plantdoc/train/Tomato Septoria leaf spot/septoria-leaf-spot-tomato-1.jpg,plantdoc_all,,1.0
+pakistan_all/Tomato_Septoria_leaf_spot/septoria-leaf-spot-treatment-leaf-spot-septoria-leaf-spot-soil-treatment-septoria-leaf-spot-tomato-organic-treatment.jpg,other_original,,800,plantdoc/train/Tomato Septoria leaf spot/septoria-leaf-spot-treatment-leaf-spot-septoria-leaf-spot-soil-treatment-septoria-leaf-spot-tomato-organic-treatment.jpg,plantdoc_all,,1.000000238418579
+pakistan_all/Tomato_Septoria_leaf_spot/septoria-leafspot-on-tomato-leaf-rp-c.jpg,other_original,,800,plantdoc/train/Tomato Septoria leaf spot/septoria-leafspot-on-tomato-leaf-rp-c.jpg,plantdoc_all,,1.0000001192092896
+pakistan_all/Tomato_Septoria_leaf_spot/septoria3.jpg,other_original,,608,plantdoc/train/Tomato Septoria leaf spot/septoria3.jpg,plantdoc_all,,0.9514347910881042
+pakistan_all/Tomato_Septoria_leaf_spot/septoria5.jpg,other_original,,435,plantdoc/train/Tomato Septoria leaf spot/septoria5.jpg,plantdoc_all,,0.9343335628509521
+pakistan_all/Tomato_Septoria_leaf_spot/septoria_leaf_spot_of_tomato-1500x750.jpg,other_original,,800,plantdoc/train/Tomato Septoria leaf spot/septoria_leaf_spot_of_tomato-1500x750.jpg,plantdoc_all,,0.9999999403953552
+pakistan_all/Tomato_Septoria_leaf_spot/septoria_tom_leaves1x1200.jpg,other_original,,800,plantdoc/train/Tomato Septoria leaf spot/septoria_tom_leaves1x1200.jpg,plantdoc_all,,1.0000001192092896
+pakistan_all/Tomato_Septoria_leaf_spot/septoria_tomato.jpg,other_original,,800,plantdoc/train/Tomato Septoria leaf spot/septoria_tomato.jpg,plantdoc_all,,0.9999998807907104
+pakistan_all/Tomato_Septoria_leaf_spot/septorialeafspot.jpg,other_original,,796,plantdoc/train/Tomato Septoria leaf spot/septorialeafspot.jpg,plantdoc_all,,1.0
+pakistan_all/Tomato_Septoria_leaf_spot/sls1.jpg,other_original,,800,plantdoc/train/Tomato Septoria leaf spot/sls1.jpg,plantdoc_all,,1.000000238418579
+pakistan_all/Tomato_Septoria_leaf_spot/tomato-badleaves.jpg,other_original,,800,plantdoc/train/Tomato Septoria leaf spot/tomato-badleaves.jpg,plantdoc_all,,1.0
+pakistan_all/Tomato_Septoria_leaf_spot/tomato-blight-treatment-blight.jpg,other_original,,441,plantdoc/train/Tomato Septoria leaf spot/tomato-blight-treatment-blight.jpg,plantdoc_all,,0.9397298097610474
+pakistan_all/Tomato_Septoria_leaf_spot/tomato-early-blight-e1437503226856.jpg,other_original,,614,plantdoc/train/Tomato Septoria leaf spot/tomato-early-blight-e1437503226856.jpg,plantdoc_all,,0.9554543495178223
+pakistan_all/Tomato_Septoria_leaf_spot/tomato-plant-is-infected-with-septoria-leaf-spot-1.jpg,other_original,,800,plantdoc/train/Tomato Septoria leaf spot/tomato-plant-is-infected-with-septoria-leaf-spot-1.jpg,plantdoc_all,,1.0000001192092896
+pakistan_all/Tomato_Septoria_leaf_spot/tomato-plant-is-infected-with-septoria-leaf-spot.jpg,other_original,,800,plantdoc/train/Tomato Septoria leaf spot/tomato-plant-is-infected-with-septoria-leaf-spot.jpg,plantdoc_all,,0.9999998211860657
+pakistan_all/Tomato_Septoria_leaf_spot/tomato-septoria-3.jpg,other_original,,800,plantdoc/train/Tomato Septoria leaf spot/tomato-septoria-3.jpg,plantdoc_all,,1.0
+pakistan_all/Tomato_Septoria_leaf_spot/tomato-septoria-5.jpg,other_original,,800,plantdoc/train/Tomato Septoria leaf spot/tomato-septoria-5.jpg,plantdoc_all,,1.000000238418579
+pakistan_all/Tomato_Septoria_leaf_spot/tomato-septoria-leaf-spot-.jpg,other_original,,801,plantdoc/train/Tomato Septoria leaf spot/tomato-septoria-leaf-spot-.jpg,plantdoc_all,,1.0
+pakistan_all/Tomato_Septoria_leaf_spot/tomato-septoria-leaf-spot-600.jpg,other_original,,800,plantdoc/train/Tomato Septoria leaf spot/tomato-septoria-leaf-spot-600.jpg,plantdoc_all,,1.0
+pakistan_all/Tomato_Septoria_leaf_spot/tomato-septoria-leaf-spot.jpg,other_original,,447,plantdoc/train/Tomato Septoria leaf spot/tomato-septoria-leaf-spot.jpg,plantdoc_all,,1.0000001192092896
+pakistan_all/Tomato_Septoria_leaf_spot/tomato_D2b-Early-blight---RPitblado_zoom.jpg,other_original,,800,plantdoc/train/Tomato Early blight leaf/tomato_D2b-Early-blight---RPitblado_zoom.jpg,plantdoc,early_blight,0.9999998211860657
+pakistan_all/Tomato_Septoria_leaf_spot/tomato_leaves_300x300%2523.jpg,other_original,,800,plantdoc/train/Tomato Septoria leaf spot/tomato_leaves_300x300%2523.jpg,plantdoc_all,,0.9999998807907104
+pakistan_all/Tomato_Septoria_leaf_spot/tomato_plants_1_original.JPG_1407178095.jpg,other_original,,800,plantdoc/train/Tomato mold leaf/tomato_plants_1_original.JPG?1407178095.jpg,plantdoc_all,,0.9999995231628418
+pakistan_all/Tomato_Septoria_leaf_spot/tomato_q1hq-early-blight-5052_zoom.jpg,other_original,,233,plantdoc/train/Tomato Early blight leaf/tomato_q1hq-early-blight-5052_zoom.jpg,plantdoc,early_blight,0.9999999403953552
+pakistan_all/Tomato_Septoria_leaf_spot/tomato_septoria_05_zoom.jpg,other_original,,800,plantdoc/train/Tomato Septoria leaf spot/tomato_septoria_05_zoom.jpg,plantdoc_all,,0.9999997019767761
+pakistan_all/Tomato_Septoria_leaf_spot/tomatoes_002_full_width.jpg,other_original,,8,plantdoc/train/Tomato leaf bacterial spot/bacterialLeafSpot07-2jqdlmz.jpg,plantdoc_all,,0.7423996329307556
+pakistan_all/Tomato_Septoria_leaf_spot/tomatoseptorialeafspotjpg-788d20798a3c74e7.jpg,other_original,,800,plantdoc/train/Tomato Septoria leaf spot/tomatoseptorialeafspotjpg-788d20798a3c74e7.jpg,plantdoc_all,,0.9999998211860657
+pakistan_all/Tomato_Septoria_leaf_spot/web1_copy_early-blight-6-_0.jpg,other_original,,800,plantdoc/train/Tomato Early blight leaf/web1_copy_early-blight-6-_0.jpg,plantdoc,early_blight,0.9999999403953552
+pakistan_all/Tomato_Septoria_leaf_spot/web1_copy_tomato-septoria-leaf-spot4.jpg,other_original,,800,plantdoc/train/Tomato Septoria leaf spot/web1_copy_tomato-septoria-leaf-spot4.jpg,plantdoc_all,,1.000000238418579
+pakistan_all/Tomato_Septoria_leaf_spot/x3-most-common-types-tomato-blight.jpg.pagespeed.ic.5cLJi6TXEi.jpg,other_original,,800,plantdoc/train/Tomato Septoria leaf spot/x3-most-common-types-tomato-blight.jpg.pagespeed.ic.5cLJi6TXEi.jpg,plantdoc_all,,0.9999999403953552
+pakistan_all/Tomato_leaf_late_blight/4621c.jpg,other_original,,695,plantdoc/train/Tomato leaf late blight/dsc_4621c.jpg,plantdoc,late_blight,1.0
+pakistan_all/Tomato_leaf_late_blight/4624s.jpg,other_original,,800,plantdoc/train/Tomato leaf late blight/dsc_4624s.jpg,plantdoc,late_blight,1.0
+pakistan_all/Tomato_leaf_late_blight/5816170621_e1cce08736_z.jpg,other_original,,598,plantdoc/train/Tomato leaf late blight/5816170621_e1cce08736_z.jpg,plantdoc,late_blight,1.0
+pakistan_all/Tomato_leaf_late_blight/8140cs.jpg,other_original,,800,plantdoc/train/Tomato leaf late blight/dsc_8140cs.jpg,plantdoc,late_blight,1.0
+pakistan_all/Tomato_leaf_late_blight/924977LateBlightLeaf.jpg,other_original,,761,plantdoc/train/Tomato leaf late blight/924977LateBlightLeaf.jpg,plantdoc,late_blight,1.0
+pakistan_all/Tomato_leaf_late_blight/August-17-2012-Supplemental-6.jpg,other_original,,274,plantdoc/train/Tomato leaf late blight/August-17-2012-Supplemental-6.jpg,plantdoc,late_blight,1.0
+pakistan_all/Tomato_leaf_late_blight/Fig.%2014_opta.jpg,other_original,,791,plantdoc/train/Tomato leaf late blight/Fig.%2014_opta.jpg,plantdoc,late_blight,1.0
+pakistan_all/Tomato_leaf_late_blight/IMG20251102153828.jpg,other_original,,5,plantdoc/train/Tomato leaf late blight/symptoms_of_late_blight_0.jpg,plantdoc,late_blight,0.659192681312561
+pakistan_all/Tomato_leaf_late_blight/IMG_1526.jpg,other_original,,801,plantdoc/train/Tomato leaf late blight/IMG_1526.jpg,plantdoc,late_blight,1.0
+pakistan_all/Tomato_leaf_late_blight/IMG_20251102_155805.jpg,other_original,,5,plantdoc/train/Tomato leaf bacterial spot/Canker-GHTom-CAG-leaf-collapse-copy-50-QUALITY-1ur7cyk.jpg,plantdoc_all,,0.7809047698974609
+pakistan_all/Tomato_leaf_late_blight/IMG_20251102_161202.jpg,other_original,,4,plantdoc/train/Tomato Septoria leaf spot/tomato-septoria-leaf-spot-.jpg,plantdoc_all,,0.7516966462135315
+pakistan_all/Tomato_leaf_late_blight/IMG_4182.JPG.jpg,other_original,,800,plantdoc/train/Tomato leaf late blight/IMG_4182.JPG.jpg,plantdoc,late_blight,0.9999998807907104
+pakistan_all/Tomato_leaf_late_blight/IMG_5813.jpg,other_original,,483,plantdoc/train/Tomato leaf late blight/IMG_5813.jpg,plantdoc,late_blight,1.0000001192092896
+pakistan_all/Tomato_leaf_late_blight/LB-2-225x300.jpg,other_original,,800,plantdoc/train/Tomato leaf late blight/LB-2-225x300.jpg,plantdoc,late_blight,0.9999998807907104
+pakistan_all/Tomato_leaf_late_blight/LB_ (1).jpg,other_original,,640,plantdoc/test/Tomato leaf late blight/110822-206-Tomato-blight.jpg,plantdoc,late_blight,0.9999999403953552
+pakistan_all/Tomato_leaf_late_blight/LB_ (221).jpg,other_original,,800,plantdoc/train/Tomato leaf late blight/IMG_4182.JPG.jpg,plantdoc,late_blight,0.9999998807907104
+pakistan_all/Tomato_leaf_late_blight/LB_ (369).jpg,other_original,,429,plantdoc/train/Tomato leaf late blight/p1020076cs.jpg,plantdoc,late_blight,1.0
+pakistan_all/Tomato_leaf_late_blight/LB_ (372).jpg,other_original,,800,plantdoc/train/Tomato leaf late blight/photo-9.jpg,plantdoc,late_blight,0.9999999403953552
+pakistan_all/Tomato_leaf_late_blight/LB_ (387).jpg,other_original,,800,plantdoc/train/Tomato leaf late blight/TomatoBlight.JPG.jpg,plantdoc,late_blight,1.0000001192092896
+pakistan_all/Tomato_leaf_late_blight/LB_ (6).jpg,other_original,,274,plantdoc/train/Tomato leaf late blight/August-17-2012-Supplemental-6.jpg,plantdoc,late_blight,1.0
+pakistan_all/Tomato_leaf_late_blight/LB_ (9).jpg,other_original,,800,plantdoc/train/Tomato leaf late blight/dsc_8140cs.jpg,plantdoc,late_blight,1.0
+pakistan_all/Tomato_leaf_late_blight/LBleaf2INIA_0.jpg,other_original,,800,plantdoc/train/Tomato leaf late blight/LBleaf2INIA_0.jpg,plantdoc,late_blight,0.9999999403953552
+pakistan_all/Tomato_leaf_late_blight/Late-Blight-A_jpg.rf.404bd45f3ea0a9664009b604aa4f0130.jpg,other_original,,262,plantdoc/train/Tomato leaf late blight/Late-Blight-A.jpg,plantdoc,late_blight,0.94245845079422
+pakistan_all/Tomato_leaf_late_blight/Late-Blight-on-Tomato-4JDill.jpg,other_original,,800,plantdoc/train/Tomato leaf late blight/Late-Blight-on-Tomato-4JDill.jpg,plantdoc,late_blight,0.9999998211860657
+pakistan_all/Tomato_leaf_late_blight/Late-blight-foliar-leasion-on-tomato.jpg,other_original,,800,plantdoc/train/Tomato leaf late blight/Late-blight-foliar-leasion-on-tomato.jpg,plantdoc,late_blight,1.0
+pakistan_all/Tomato_leaf_late_blight/Late-blight-on-a-tomato-leaf.jpg,other_original,,800,plantdoc/train/Tomato leaf late blight/Late-blight-on-a-tomato-leaf.jpg,plantdoc,late_blight,0.9999998211860657
+pakistan_all/Tomato_leaf_late_blight/Late-blight-symptoms-on-tomato-leaves-1r3uhy2.jpg,other_original,,800,plantdoc/train/Tomato leaf late blight/Late-blight-symptoms-on-tomato-leaves-1r3uhy2.jpg,plantdoc,late_blight,1.0000001192092896
+pakistan_all/Tomato_leaf_late_blight/Late-blight-tomato-leaf-VikramBisht-MBag.jpg,other_original,,800,plantdoc/train/Tomato leaf late blight/Late-blight-tomato-leaf-VikramBisht-MBag.jpg,plantdoc,late_blight,1.0000001192092896
+pakistan_all/Tomato_leaf_late_blight/LateBlight-Leaflet-Large-Spot_9005-ROTATED-sbzntn.jpg,other_original,,264,plantdoc/train/Tomato leaf late blight/LateBlight-Leaflet-Large-Spot_9005-ROTATED-sbzntn.jpg,plantdoc,late_blight,0.9999998807907104
+pakistan_all/Tomato_leaf_late_blight/LateBlight-Tomato-JJ-2009-17nxg4q.jpg,other_original,,413,plantdoc/train/Tomato leaf late blight/LateBlight-Tomato-JJ-2009-17nxg4q.jpg,plantdoc,late_blight,1.000000238418579
+pakistan_all/Tomato_leaf_late_blight/LateBlightLeaf.jpg,other_original,,748,plantdoc/train/Tomato leaf late blight/LateBlightLeaf.jpg,plantdoc,late_blight,0.9999998211860657
+pakistan_all/Tomato_leaf_late_blight/Late_blight_on_tomato_leaf_%287871756748%29.jpg,other_original,,396,plantdoc/train/Tomato leaf late blight/Late_blight_on_tomato_leaf_%287871756748%29.jpg,plantdoc,late_blight,0.9999998211860657
+pakistan_all/Tomato_leaf_late_blight/ToamtoLateBlight3-Version-3-oohvze.jpg,other_original,,552,plantdoc/train/Tomato leaf late blight/ToamtoLateBlight3-Version-3-oohvze.jpg,plantdoc,late_blight,1.0000001192092896
+pakistan_all/Tomato_leaf_late_blight/Tomato%20late%20blight%20lesion%20closeup%2013F.JPG.jpg,other_original,,254,plantdoc/train/Tomato leaf late blight/Tomato%20late%20blight%20lesion%20closeup%2013F.JPG.jpg,plantdoc,late_blight,1.0
+pakistan_all/Tomato_leaf_late_blight/TomatoBlight.JPG.jpg,other_original,,800,plantdoc/train/Tomato leaf late blight/TomatoBlight.JPG.jpg,plantdoc,late_blight,1.0000001192092896
+pakistan_all/Tomato_leaf_late_blight/Tomato_Blight_Leaves.JPG.jpg,other_original,,800,plantdoc/train/Tomato leaf late blight/Tomato_Blight_Leaves.JPG.jpg,plantdoc,late_blight,0.9999999403953552
+pakistan_all/Tomato_leaf_late_blight/a7710b5901ba1f8e9759ef7576cd9f09.jpg,other_original,,800,plantdoc/train/Tomato leaf late blight/a7710b5901ba1f8e9759ef7576cd9f09.jpg,plantdoc,late_blight,1.0000001192092896
+pakistan_all/Tomato_leaf_late_blight/gardening-moisture-lateblight-tomato-leaf.jpg,other_original,,800,plantdoc/train/Tomato leaf late blight/gardening-moisture-lateblight-tomato-leaf.jpg,plantdoc,late_blight,0.9999998211860657
+pakistan_all/Tomato_leaf_late_blight/late-blight-TomC2-10.jpg,other_original,,800,plantdoc/train/Tomato leaf late blight/late-blight-TomC2-10.jpg,plantdoc,late_blight,0.9999999403953552
+pakistan_all/Tomato_leaf_late_blight/late-blight-tomato.jpg,other_original,,692,plantdoc/train/Tomato leaf late blight/late-blight-tomato.jpg,plantdoc,late_blight,0.9971882104873657
+pakistan_all/Tomato_leaf_late_blight/late_blight_tomato_leaf.jpg,other_original,,701,plantdoc/train/Tomato leaf late blight/late_blight_tomato_leaf.jpg,plantdoc,late_blight,0.9999998807907104
+pakistan_all/Tomato_leaf_late_blight/late_blight_tomato_leaf1x1200.jpg,other_original,,592,plantdoc/train/Tomato leaf late blight/late_blight_tomato_leaf1x1200.jpg,plantdoc,late_blight,0.9999997019767761
+pakistan_all/Tomato_leaf_late_blight/late_blight_tomato_leaf4x1200_jpg.rf.28fa84b6e9cf0f64bf101d64024d631e.jpg,other_original,,457,plantdoc/train/Tomato leaf/late_blight_tomato_leaf4x1200.jpg,plantdoc_all,,0.9680506587028503
+pakistan_all/Tomato_leaf_late_blight/late_blight_tomato_leaf5x12001.jpg,other_original,,801,plantdoc/train/Tomato leaf late blight/late_blight_tomato_leaf5x12001.jpg,plantdoc,late_blight,0.9999999403953552
+pakistan_all/Tomato_leaf_late_blight/late_blight_tomato_leaf_.jpg,other_original,,800,plantdoc/train/Tomato leaf late blight/late_blight_tomato_leaf_.jpg,plantdoc,late_blight,0.9999999403953552
+pakistan_all/Tomato_leaf_late_blight/late_blight_tomato_leaf_sporex1200.jpg,other_original,,802,plantdoc/train/Tomato leaf late blight/late_blight_tomato_leaf_sporex1200.jpg,plantdoc,late_blight,1.0
+pakistan_all/Tomato_leaf_late_blight/late_blight_tomato_transplant2x1200.jpg,other_original,,800,plantdoc/train/Tomato leaf late blight/late_blight_tomato_transplant2x1200.jpg,plantdoc,late_blight,0.9999998807907104
+pakistan_all/Tomato_leaf_late_blight/lateblightTom_lesion.jpg,other_original,,653,plantdoc/train/Tomato leaf late blight/lateblightTom_lesion.jpg,plantdoc,late_blight,1.0000001192092896
+pakistan_all/Tomato_leaf_late_blight/lateblightTom_lesion3.jpg,other_original,,800,plantdoc/train/Tomato leaf late blight/lateblightTom_lesion3.jpg,plantdoc,late_blight,0.9999999403953552
+pakistan_all/Tomato_leaf_late_blight/lb_leaf_lesions2x1200.jpg,other_original,,800,plantdoc/train/Tomato leaf late blight/lb_leaf_lesions2x1200.jpg,plantdoc,late_blight,0.9999998807907104
+pakistan_all/Tomato_leaf_late_blight/lb_leaf_lesions3x1200.jpg,other_original,,800,plantdoc/train/Tomato leaf late blight/lb_leaf_lesions3x1200.jpg,plantdoc,late_blight,1.0
+pakistan_all/Tomato_leaf_late_blight/lb_leaf_lesions4x1200.jpg,other_original,,773,plantdoc/train/Tomato leaf late blight/lb_leaf_lesions4x1200.jpg,plantdoc,late_blight,0.9999999403953552
+pakistan_all/Tomato_leaf_late_blight/lbleaf.jpg,other_original,,800,plantdoc/train/Tomato leaf late blight/lbleaf.jpg,plantdoc,late_blight,0.9999998807907104
+pakistan_all/Tomato_leaf_late_blight/p1020076cs.jpg,other_original,,429,plantdoc/train/Tomato leaf late blight/p1020076cs.jpg,plantdoc,late_blight,1.0
+pakistan_all/Tomato_leaf_late_blight/photo-2.jpg,other_original,,800,plantdoc/train/Tomato leaf late blight/photo-2.jpg,plantdoc,late_blight,1.0
+pakistan_all/Tomato_leaf_late_blight/photo-9.jpg,other_original,,800,plantdoc/train/Tomato leaf late blight/photo-9.jpg,plantdoc,late_blight,0.9999999403953552
+pakistan_all/Tomato_leaf_late_blight/symptoms_of_late_blight_0.jpg,other_original,,801,plantdoc/train/Tomato leaf late blight/symptoms_of_late_blight_0.jpg,plantdoc,late_blight,0.9999997615814209
+pakistan_all/Tomato_leaf_late_blight/tomato-late-blight-conn-2015-137c.jpg,other_original,,531,plantdoc/train/Tomato leaf late blight/tomato-late-blight-conn-2015-137c.jpg,plantdoc,late_blight,1.0
+pakistan_all/Tomato_leaf_late_blight/tomato-late-blight-foliar-lesions_Scot-Nelson_CC-BY-SA-2.0.jpg,other_original,,425,plantdoc/train/Tomato leaf late blight/tomato-late-blight-foliar-lesions_Scot-Nelson_CC-BY-SA-2.0.jpg,plantdoc,late_blight,1.0000001192092896
+pakistan_all/Tomato_leaf_late_blight/tomato-late-blight-leaf-61-3x32.jpg,other_original,,300,plantdoc/train/Tomato leaf late blight/tomato-late-blight-leaf-61-3x32.jpg,plantdoc,late_blight,1.0000001192092896
+pakistan_all/Tomato_leaf_late_blight/tomato.early.blightH.jpg,other_original,,800,plantdoc/train/Tomato leaf late blight/tomato.early.blightH.jpg,plantdoc,late_blight,1.0
+pakistan_all/Tomato_leaf_late_blight/tomato_D33a-Late-blight-015-OMAFHRT_zoom.jpg,other_original,,800,plantdoc/train/Tomato leaf late blight/tomato_D33a-Late-blight-015-OMAFHRT_zoom.jpg,plantdoc,late_blight,0.9999998807907104
+pakistan_all/Tomato_leaf_late_blight/tomato_late-blight_01_zoom.jpg,other_original,,800,plantdoc/train/Tomato leaf late blight/tomato_late-blight_01_zoom.jpg,plantdoc,late_blight,1.0000001192092896
+pakistan_all/Tomato_leaf_late_blight/tomato_late-blight_03_zoom.jpg,other_original,,800,plantdoc/train/Tomato leaf late blight/tomato_late-blight_03_zoom.jpg,plantdoc,late_blight,1.0000001192092896
+pakistan_all/Tomato_leaf_late_blight/tomato_late-blight_04_zoom.jpg,other_original,,800,plantdoc/train/Tomato leaf late blight/tomato_late-blight_04_zoom.jpg,plantdoc_all,,0.9999999403953552
+pakistan_all/Tomato_leaf_late_blight/tomato_late-blight_05_zoom.jpg,other_original,,612,plantdoc/train/Tomato leaf late blight/tomato_late-blight_05_zoom.jpg,plantdoc,late_blight,1.0000001192092896
+pakistan_all/Tomato_leaf_yellow_curl_virus/1342017-162221-44540.jpg,other_original,,800,plantdoc/train/Tomato leaf yellow virus/1342017-162221-44540.jpg,plantdoc,leaf_curl,1.0
+pakistan_all/Tomato_leaf_yellow_curl_virus/18071.img.jpg,other_original,,800,plantdoc/train/Tomato leaf yellow virus/18071.img.jpg,plantdoc,leaf_curl,1.0
+pakistan_all/Tomato_leaf_yellow_curl_virus/2.--Virused-tomato-leaves-versus.jpg,other_original,,800,plantdoc/train/Tomato leaf yellow virus/2.--Virused-tomato-leaves-versus.jpg,plantdoc,leaf_curl,1.0000001192092896
+pakistan_all/Tomato_leaf_yellow_curl_virus/28619919393_7ef44acccc_b.jpg,other_original,,800,plantdoc/train/Tomato leaf yellow virus/28619919393_7ef44acccc_b.jpg,plantdoc,leaf_curl,1.0
+pakistan_all/Tomato_leaf_yellow_curl_virus/29994445671_b6914b44d0_b.jpg,other_original,,800,plantdoc/train/Tomato leaf yellow virus/29994445671_b6914b44d0_b.jpg,plantdoc,leaf_curl,1.0000001192092896
+pakistan_all/Tomato_leaf_yellow_curl_virus/36ca1410e232eec4a8003fe411246820.jpg,other_original,,800,plantdoc/train/Tomato leaf yellow virus/36ca1410e232eec4a8003fe411246820.jpg,plantdoc,leaf_curl,1.0
+pakistan_all/Tomato_leaf_yellow_curl_virus/5146.jpg,other_original,,600,plantdoc/train/Tomato leaf yellow virus/5146.jpg,plantdoc,leaf_curl,0.9896427392959595
+pakistan_all/Tomato_leaf_yellow_curl_virus/534ddf3a932e62dd929a3ac1b29bfa29.jpg,other_original,,800,plantdoc/train/Tomato leaf yellow virus/534ddf3a932e62dd929a3ac1b29bfa29.jpg,plantdoc,leaf_curl,1.0000001192092896
+pakistan_all/Tomato_leaf_yellow_curl_virus/8226402609_62d16884a7_b.jpg,other_original,,800,plantdoc/train/Tomato leaf yellow virus/8226402609_62d16884a7_b.jpg,plantdoc,leaf_curl,1.0
+pakistan_all/Tomato_leaf_yellow_curl_virus/8227475116_0d40e8f21c_b.jpg,other_original,,800,plantdoc/train/Tomato leaf yellow virus/8227475116_0d40e8f21c_b.jpg,plantdoc,leaf_curl,0.9999999403953552
+pakistan_all/Tomato_leaf_yellow_curl_virus/DSC01999.JPG.jpg,other_original,,695,plantdoc/train/Tomato leaf yellow virus/DSC01999.JPG.jpg,plantdoc,leaf_curl,0.9848087430000305
+pakistan_all/Tomato_leaf_yellow_curl_virus/DSC02006.JPG.jpg,other_original,,667,plantdoc/train/Tomato leaf yellow virus/DSC02006.JPG.jpg,plantdoc,leaf_curl,0.9717099070549011
+pakistan_all/Tomato_leaf_yellow_curl_virus/DSC_3019_320x209.jpg,other_original,,800,plantdoc/train/Tomato leaf yellow virus/DSC_3019_320x209.jpg,plantdoc,leaf_curl,0.9999997615814209
+pakistan_all/Tomato_leaf_yellow_curl_virus/IMG20251102153724.jpg,other_original,,0,plantdoc/test/Tomato leaf/Tomato59.JPG.jpg,plantdoc,healthy,0.8066202402114868
+pakistan_all/Tomato_leaf_yellow_curl_virus/TYLCV-tomate-DB-441-170.jpg,other_original,,653,plantdoc/train/Tomato leaf yellow virus/TYLCV-tomate-DB-441-170.jpg,plantdoc,leaf_curl,0.9827406406402588
+pakistan_all/Tomato_leaf_yellow_curl_virus/TYLCV-tomate-DB-442-167.jpg,other_original,,711,plantdoc/train/Tomato leaf yellow virus/TYLCV-tomate-DB-442-167.jpg,plantdoc,leaf_curl,0.9817573428153992
+pakistan_all/Tomato_leaf_yellow_curl_virus/TYLCV-tomate-DB-445-171.jpg,other_original,,653,plantdoc/train/Tomato leaf yellow virus/TYLCV-tomate-DB-445-171.jpg,plantdoc,leaf_curl,0.9848695397377014
+pakistan_all/Tomato_leaf_yellow_curl_virus/TYLCV1.jpg,other_original,,800,plantdoc/train/Tomato leaf yellow virus/TYLCV1.jpg,plantdoc,leaf_curl,1.0
+pakistan_all/Tomato_leaf_yellow_curl_virus/TYLCV2.jpg,other_original,,800,plantdoc/train/Tomato leaf yellow virus/TYLCV2.jpg,plantdoc,leaf_curl,1.0000001192092896
+pakistan_all/Tomato_leaf_yellow_curl_virus/TYLCV4.jpg,other_original,,800,plantdoc/train/Tomato leaf yellow virus/TYLCV4.jpg,plantdoc,leaf_curl,0.9999999403953552
+pakistan_all/Tomato_leaf_yellow_curl_virus/TYLCVDFerrinlr.jpg,other_original,,800,plantdoc/train/Tomato leaf yellow virus/TYLCVDFerrinlr.jpg,plantdoc,leaf_curl,1.0
+pakistan_all/Tomato_leaf_yellow_curl_virus/Tomato2.jpg,other_original,,800,plantdoc/train/Tomato leaf yellow virus/Tomato2.jpg,plantdoc,leaf_curl,1.0000001192092896
+pakistan_all/Tomato_leaf_yellow_curl_virus/ab40cce958c60d8b6e0ec2e4fdb8f526_jpg.rf.fc54d8302023bbae771a3d7a6aecbf89.jpg,other_original,,570,plantdoc/train/Tomato leaf yellow virus/Tomato2.jpg,plantdoc,leaf_curl,0.9728439450263977
+pakistan_all/Tomato_leaf_yellow_curl_virus/art_15017325188173_a24a66.jpg,other_original,,800,plantdoc/train/Tomato leaf yellow virus/art_15017325188173_a24a66.jpg,plantdoc,leaf_curl,0.9999998807907104
+pakistan_all/Tomato_leaf_yellow_curl_virus/dscn1652cropped.jpg,other_original,,800,plantdoc/train/Tomato leaf yellow virus/dscn1652cropped.jpg,plantdoc,leaf_curl,1.000000238418579
+pakistan_all/Tomato_leaf_yellow_curl_virus/fwa2013313115151_jpg.rf.f46c682f69e0115a10044a45345f437a.jpg,other_original,,377,plantdoc/test/Tomato leaf yellow virus/fwa2013313115151.jpg,plantdoc,leaf_curl,0.9676427841186523
+pakistan_all/Tomato_leaf_yellow_curl_virus/latest_cb=20100719124603.jpg,other_original,,630,plantdoc/train/Tomato leaf yellow virus/latest?cb=20100719124603.jpg,plantdoc,leaf_curl,0.9730756878852844
+pakistan_all/Tomato_leaf_yellow_curl_virus/leaf%20curl_3.jpg,other_original,,800,plantdoc/train/Tomato leaf yellow virus/leaf%20curl_3.jpg,plantdoc,leaf_curl,1.0000001192092896
+pakistan_all/Tomato_leaf_yellow_curl_virus/psyllid-yellows.jpg,other_original,,800,plantdoc/train/Tomato leaf yellow virus/psyllid-yellows.jpg,plantdoc,leaf_curl,0.9999999403953552
+pakistan_all/Tomato_leaf_yellow_curl_virus/r_tomato.jpg,other_original,,801,plantdoc/train/Tomato leaf yellow virus/r_tomato.jpg,plantdoc,leaf_curl,1.0
+pakistan_all/Tomato_leaf_yellow_curl_virus/s-prasanth-kumar-young-scientist-awarded-presentation-2-728.jpg,other_original,,601,plantdoc/train/Tomato leaf yellow virus/s-prasanth-kumar-young-scientist-awarded-presentation-2-728.jpg,plantdoc,leaf_curl,1.0000001192092896
+pakistan_all/Tomato_leaf_yellow_curl_virus/tj5itxzunn3k.jpg,other_original,,543,plantdoc/train/Tomato leaf yellow virus/tj5itxzunn3k.jpg,plantdoc,leaf_curl,1.0
+pakistan_all/Tomato_leaf_yellow_curl_virus/tomato-plant-virus-tomato-yellow-leaf-curl-virus-tomato-plant-disease-mosaic-virus.jpg,other_original,,800,plantdoc/train/Tomato leaf yellow virus/tomato-plant-virus-tomato-yellow-leaf-curl-virus-tomato-plant-disease-mosaic-virus.jpg,plantdoc,leaf_curl,0.9999999403953552
+pakistan_all/Tomato_leaf_yellow_curl_virus/tomato-yellow-leaf-curl-virus-tomato-1.jpg,other_original,,800,plantdoc/train/Tomato leaf yellow virus/tomato-yellow-leaf-curl-virus-tomato-1.jpg,plantdoc,leaf_curl,0.9999998211860657
+pakistan_all/Tomato_leaf_yellow_curl_virus/tomato-yellow-leaf-curl-virus-tylcv_950983.jpg,other_original,,800,plantdoc/train/Tomato leaf yellow virus/tomato-yellow-leaf-curl-virus-tylcv_950983.jpg,plantdoc,leaf_curl,1.0
+pakistan_all/Tomato_leaf_yellow_curl_virus/tomato_yellow_leaf_curl_virus.jpg,other_original,,800,plantdoc/train/Tomato leaf yellow virus/tomato_yellow_leaf_curl_virus.jpg,plantdoc,leaf_curl,1.0000001192092896
+pakistan_all/Tomato_leaf_yellow_curl_virus/tomatoyellowleafcurlcropped.jpg,other_original,,800,plantdoc/train/Tomato leaf yellow virus/tomatoyellowleafcurlcropped.jpg,plantdoc,leaf_curl,0.9999999403953552
+pakistan_all/Tomato_leaf_yellow_curl_virus/tylcv.jpg,other_original,,800,plantdoc/train/Tomato leaf yellow virus/tylcv.jpg,plantdoc,leaf_curl,1.0
+pakistan_all/Tomato_leaf_yellow_curl_virus/tylcv1-.jpg,other_original,,800,plantdoc/train/Tomato leaf yellow virus/tylcv1-.jpg,plantdoc,leaf_curl,1.0
+pakistan_all/Tomato_leaf_yellow_curl_virus/virus2.jpg,other_original,,800,plantdoc/train/Tomato leaf yellow virus/virus2.jpg,plantdoc,leaf_curl,1.0
+pakistan_all/Tomato_leaf_yellow_curl_virus/yellowing.JPG.jpg,other_original,,800,plantdoc/train/Tomato leaf yellow virus/yellowing.JPG.jpg,plantdoc,leaf_curl,0.9999999403953552
+pakistan_all/Tomato_mold_leaf/1723454500586.jpg,other_original,,8,plantdoc/test/Tomato Septoria leaf spot/6134794031202304.jpeg.jpg,plantdoc_all,,0.7063537240028381
+pakistan_all/Tomato_mold_leaf/23601051_1572608349449262_2029169498_o.jpg,other_original,,689,plantdoc/train/Tomato mold leaf/23601051_1572608349449262_2029169498_o.jpg,plantdoc_all,,1.0
+pakistan_all/Tomato_mold_leaf/23633262_1572609386115825_1396180255_o.jpg,other_original,,435,plantdoc/train/Tomato mold leaf/23633262_1572609386115825_1396180255_o.jpg,plantdoc_all,,1.0000001192092896
+pakistan_all/Tomato_mold_leaf/4118c92ffde66d327ee14e4023320bf7.jpg,other_original,,801,plantdoc/train/Tomato mold leaf/4118c92ffde66d327ee14e4023320bf7.jpg,plantdoc_all,,0.9999999403953552
+pakistan_all/Tomato_mold_leaf/6032331.JPG.jpg,other_original,,800,plantdoc/train/Tomato mold leaf/6032331.JPG.jpg,plantdoc_all,,1.0
+pakistan_all/Tomato_mold_leaf/607-155-0.jpg,other_original,,648,plantdoc/train/Tomato mold leaf/607-155-0.jpg,plantdoc_all,,0.9999998807907104
+pakistan_all/Tomato_mold_leaf/BlackLeafMold2.jpg,other_original,,773,plantdoc/train/Tomato mold leaf/BlackLeafMold2.jpg,plantdoc_all,,1.0000001192092896
+pakistan_all/Tomato_mold_leaf/Botrytis-Tomato-Seedlings-2-copy-50QUALITY-17wck0d.jpg,other_original,,800,plantdoc/train/Tomato mold leaf/Botrytis-Tomato-Seedlings-2-copy-50QUALITY-17wck0d.jpg,plantdoc_all,,0.9999999403953552
+pakistan_all/Tomato_mold_leaf/Fig.%2015_opta.jpg,other_original,,800,plantdoc/train/Tomato mold leaf/Fig.%2015_opta.jpg,plantdoc_all,,0.9999998211860657
+pakistan_all/Tomato_mold_leaf/Fig.%2016_opt.jpg,other_original,,800,plantdoc/train/Tomato mold leaf/Fig.%2016_opt.jpg,plantdoc_all,,1.000000238418579
+pakistan_all/Tomato_mold_leaf/GIVXB.jpg,other_original,,800,plantdoc/train/Tomato mold leaf/GIVXB.jpg,plantdoc_all,,0.9999999403953552
+pakistan_all/Tomato_mold_leaf/HighTunnel_TLM6.jpg,other_original,,576,plantdoc/train/Tomato mold leaf/HighTunnel_TLM6.jpg,plantdoc_all,,0.961424708366394
+pakistan_all/Tomato_mold_leaf/IMG-20240724-WA0016.jpg,other_original,,5,plantdoc/train/Tomato Early blight leaf/spotonleaf1.jpg,plantdoc,early_blight,0.8507003784179688
+pakistan_all/Tomato_mold_leaf/IMG-20240724-WA0019.jpg,other_original,,5,plantdoc/train/Tomato leaf yellow virus/072.jpg,plantdoc,leaf_curl,0.8495601415634155
+pakistan_all/Tomato_mold_leaf/IMG-20240724-WA0020.jpg,other_original,,6,plantdoc/train/Tomato leaf late blight/Late-blight-foliar-leasion-on-tomato.jpg,plantdoc,late_blight,0.8826266527175903
+pakistan_all/Tomato_mold_leaf/IMG-20240724-WA0022.jpg,other_original,,10,plantdoc/train/Tomato mold leaf/23633262_1572609386115825_1396180255_o.jpg,plantdoc_all,,0.8310766816139221
+pakistan_all/Tomato_mold_leaf/IMG-20240724-WA0023.jpg,other_original,,6,plantdoc/test/Tomato mold leaf/dscn6689.jpg,plantdoc_all,,0.7910999655723572
+pakistan_all/Tomato_mold_leaf/IMG-20240724-WA0024.jpg,other_original,,7,plantdoc/train/Tomato leaf/IMG_3011.jpg,plantdoc,healthy,0.7886490225791931
+pakistan_all/Tomato_mold_leaf/IMG-20240724-WA0025.jpg,other_original,,8,plantdoc/train/Tomato mold leaf/Ormvn.jpg,plantdoc_all,,0.8075072765350342
+pakistan_all/Tomato_mold_leaf/IMG-20240724-WA0044.jpg,other_original,,6,plantdoc/train/Tomato mold leaf/23601051_1572608349449262_2029169498_o.jpg,plantdoc_all,,0.8833304643630981
+pakistan_all/Tomato_mold_leaf/IMG-20240724-WA0045.jpg,other_original,,7,plantdoc/train/Tomato leaf late blight/Late-blight-foliar-leasion-on-tomato.jpg,plantdoc,late_blight,0.7969833612442017
+pakistan_all/Tomato_mold_leaf/IMG-20240724-WA0049.jpg,other_original,,5,plantdoc/test/Tomato Septoria leaf spot/636227737977191231-septoria-leaf-spot-VT.jpg,plantdoc_all,,0.8357621431350708
+pakistan_all/Tomato_mold_leaf/IMG-20240724-WA0052.jpg,other_original,,7,plantdoc/train/Tomato mold leaf/23600077_1572609202782510_2145699867_o.jpg,plantdoc_all,,0.8417817950248718
+pakistan_all/Tomato_mold_leaf/IMG-20240724-WA0053.jpg,other_original,,7,plantdoc/train/Tomato leaf/PxWBE.jpg,plantdoc,healthy,0.8588745594024658
+pakistan_all/Tomato_mold_leaf/IMG-20240724-WA0055.jpg,other_original,,8,plantdoc/train/Tomato mold leaf/23633262_1572609386115825_1396180255_o.jpg,plantdoc_all,,0.8390875458717346
+pakistan_all/Tomato_mold_leaf/IMG-20240724-WA0063.jpg,other_original,,5,plantdoc/train/Tomato mold leaf/Problem-2a.jpg,plantdoc_all,,0.8480810523033142
+pakistan_all/Tomato_mold_leaf/IMG-20240724-WA0065.jpg,other_original,,6,plantdoc/train/Tomato Septoria leaf spot/MPC105550.jpg.rendition.largest.550.jpg,plantdoc_all,,0.8564043641090393
+pakistan_all/Tomato_mold_leaf/IMG-20240724-WA0068.jpg,other_original,,7,plantdoc/train/Tomato Early blight leaf/spotonleaf1.jpg,plantdoc,early_blight,0.8393425941467285
+pakistan_all/Tomato_mold_leaf/IMG-20240724-WA0071.jpg,other_original,,9,plantdoc/train/Tomato leaf late blight/lb2.jpg,plantdoc,late_blight,0.8147862553596497
+pakistan_all/Tomato_mold_leaf/IMG-20240724-WA0072.jpg,other_original,,9,plantdoc/train/Tomato Early blight leaf/earlyblightresize.jpg,plantdoc,early_blight,0.7218883633613586
+pakistan_all/Tomato_mold_leaf/IMG-20240724-WA0073.jpg,other_original,,9,plantdoc/train/Tomato mold leaf/23633262_1572609386115825_1396180255_o.jpg,plantdoc_all,,0.8353909254074097
+pakistan_all/Tomato_mold_leaf/IMG-20240724-WA0078.jpg,other_original,,5,plantdoc/train/Tomato Early blight leaf/Early-blight.jpg,plantdoc,early_blight,0.8267449736595154
+pakistan_all/Tomato_mold_leaf/IMG-20240724-WA0099.jpg,other_original,,6,plantdoc/train/Tomato Early blight leaf/12July_mwnews_3-C.jpg,plantdoc,early_blight,0.8130470514297485
+pakistan_all/Tomato_mold_leaf/IMG-20240724-WA0102.jpg,other_original,,6,plantdoc/test/Tomato Septoria leaf spot/6134794031202304.jpeg.jpg,plantdoc_all,,0.8173768520355225
+pakistan_all/Tomato_mold_leaf/IMG-20240724-WA0103.jpg,other_original,,5,plantdoc/train/Tomato Septoria leaf spot/bnX8Q.jpg,plantdoc_all,,0.788336455821991
+pakistan_all/Tomato_mold_leaf/IMG-20240724-WA0105.jpg,other_original,,9,plantdoc/train/Tomato mold leaf/leaf_mold1.jpg,plantdoc_all,,0.8316107988357544
+pakistan_all/Tomato_mold_leaf/IMG-20240724-WA0106.jpg,other_original,,7,plantdoc/train/Tomato Septoria leaf spot/BCH%20medium%20thumbnail%20for%20upload%20%2861%29.jpg,plantdoc_all,,0.8875362873077393
+pakistan_all/Tomato_mold_leaf/IMG-20240724-WA0107.jpg,other_original,,6,plantdoc/train/Tomato two spotted spider mites leaf/SpotSpeckBlightMite-1l4v879.jpg,plantdoc_all,,0.8700625896453857
+pakistan_all/Tomato_mold_leaf/IMG-20240724-WA0108.jpg,other_original,,10,plantdoc/train/Tomato Early blight leaf/spotonleaf1.jpg,plantdoc,early_blight,0.8313268423080444
+pakistan_all/Tomato_mold_leaf/IMG-20240724-WA0109.jpg,other_original,,11,plantdoc/train/Tomato leaf yellow virus/TYLCVDFerrinlr.jpg,plantdoc,leaf_curl,0.8686602711677551
+pakistan_all/Tomato_mold_leaf/IMG-20240724-WA0110.jpg,other_original,,7,plantdoc/train/Tomato mold leaf/P1020365.jpg,plantdoc_all,,0.7925854921340942
+pakistan_all/Tomato_mold_leaf/IMG-20240724-WA0114.jpg,other_original,,7,plantdoc/test/Tomato Early blight leaf/1234080-Early-Blight.jpg,plantdoc,early_blight,0.7990081310272217
+pakistan_all/Tomato_mold_leaf/IMG-20240725-WA0017.jpg,other_original,,6,plantdoc/train/Tomato mold leaf/23633262_1572609386115825_1396180255_o.jpg,plantdoc_all,,0.808461606502533
+pakistan_all/Tomato_mold_leaf/IMG-20240725-WA0018.jpg,other_original,,6,plantdoc/train/Tomato leaf yellow virus/TYLCV4.jpg,plantdoc,leaf_curl,0.6966265439987183
+pakistan_all/Tomato_mold_leaf/IMG-20240725-WA0019.jpg,other_original,,5,plantdoc/train/Tomato two spotted spider mites leaf/SpotSpeckBlightMite-1l4v879.jpg,plantdoc_all,,0.8367300033569336
+pakistan_all/Tomato_mold_leaf/IMG-20240725-WA0021.jpg,other_original,,5,plantdoc/train/Tomato leaf late blight/TomatoBlight.JPG.jpg,plantdoc,late_blight,0.8571192622184753
+pakistan_all/Tomato_mold_leaf/IMG-20240725-WA0024.jpg,other_original,,6,plantdoc/test/Tomato Septoria leaf spot/636227737977191231-septoria-leaf-spot-VT.jpg,plantdoc_all,,0.8378143310546875
+pakistan_all/Tomato_mold_leaf/IMG-20240725-WA0025.jpg,other_original,,7,plantdoc/train/Tomato Septoria leaf spot/Sept9-300x225.jpg,plantdoc_all,,0.8408418297767639
+pakistan_all/Tomato_mold_leaf/IMG-20240725-WA0031.jpg,other_original,,6,plantdoc/train/Tomato leaf bacterial spot/Figure-1-6.jpg,plantdoc_all,,0.8230812549591064
+pakistan_all/Tomato_mold_leaf/IMG-20240725-WA0033.jpg,other_original,,5,plantdoc/train/Tomato Septoria leaf spot/5866245865865216.jpeg.jpg,plantdoc_all,,0.7875678539276123
+pakistan_all/Tomato_mold_leaf/IMG-20240725-WA0035.jpg,other_original,,6,plantdoc/train/Tomato Septoria leaf spot/BCH%20medium%20thumbnail%20for%20upload%20%2861%29.jpg,plantdoc_all,,0.8532761335372925
+pakistan_all/Tomato_mold_leaf/IMG-20240725-WA0037.jpg,other_original,,7,plantdoc/train/Tomato Septoria leaf spot/IMG_0312_original.jpg,plantdoc_all,,0.8411303758621216
+pakistan_all/Tomato_mold_leaf/IMG-20240725-WA0038.jpg,other_original,,8,plantdoc/train/Tomato Early blight leaf/spotonleaf1.jpg,plantdoc,early_blight,0.8039237856864929
+pakistan_all/Tomato_mold_leaf/IMG-20240727-WA0006.jpg,other_original,,6,plantvillage/Tomato___Late_blight/08931b78-a571-41bf-b5b4-6904ffbbe8b7___GHLB Leaf 1.1 Day 12.jpg,plantvillage,late_blight,0.7957247495651245
+pakistan_all/Tomato_mold_leaf/IMG-20240727-WA0014.jpg,other_original,,5,plantvillage/Tomato___Late_blight/12c80d02-59c6-4db4-a96e-b28c3fdaf3c2___GHLB_PS Leaf 1.2 Day 9.jpg,plantvillage,late_blight,0.8288542032241821
+pakistan_all/Tomato_mold_leaf/IMG-20240727-WA0037.jpg,other_original,,5,plantdoc/train/Tomato Early blight leaf/Tomato-Early-Blight.jpg,plantdoc,early_blight,0.8193783164024353
+pakistan_all/Tomato_mold_leaf/IMG-20240727-WA0038.jpg,other_original,,13,plantdoc/train/Tomato mold leaf/23633262_1572609386115825_1396180255_o.jpg,plantdoc_all,,0.8448803424835205
+pakistan_all/Tomato_mold_leaf/IMG-20240727-WA0040.jpg,other_original,,8,plantdoc/train/Tomato leaf bacterial spot/Tomato-Canker-Marginal-Necrosis-Leaf-GH-Guat-50-QUALITY-10e6dzu.jpg,plantdoc_all,,0.8545670509338379
+pakistan_all/Tomato_mold_leaf/IMG-20240727-WA0041.jpg,other_original,,8,plantdoc/train/Tomato mold leaf/23633262_1572609386115825_1396180255_o.jpg,plantdoc_all,,0.8254881501197815
+pakistan_all/Tomato_mold_leaf/IMG-20240727-WA0044.jpg,other_original,,5,plantdoc/train/Tomato leaf bacterial spot/Canker-GHTom-CAG-leaf-collapse-copy-50-QUALITY-1ur7cyk.jpg,plantdoc_all,,0.8498843908309937
+pakistan_all/Tomato_mold_leaf/IMG-20240727-WA0045.jpg,other_original,,6,plantdoc/train/Tomato mold leaf/leafmoldtomato1.jpg,plantdoc_all,,0.7950392365455627
+pakistan_all/Tomato_mold_leaf/IMG-20240727-WA0055.jpg,other_original,,7,plantdoc/train/Tomato Septoria leaf spot/septoria+leaf+spota.jpg,plantdoc_all,,0.8510398864746094
+pakistan_all/Tomato_mold_leaf/IMG-20240727-WA0059.jpg,other_original,,7,plantdoc/train/Tomato mold leaf/leafmoldtomato1.jpg,plantdoc_all,,0.8334470391273499
+pakistan_all/Tomato_mold_leaf/IMG-20240727-WA0061.jpg,other_original,,9,plantdoc/train/Tomato Early blight leaf/Original_e-blight.JPG.rend.hgtvcom.966.725.jpeg.jpg,plantdoc,early_blight,0.8072032928466797
+pakistan_all/Tomato_mold_leaf/IMG-20240727-WA0062.jpg,other_original,,0,plantdoc/train/Tomato leaf late blight/LateBlight-Leaflet-Large-Spot_9005-ROTATED-sbzntn.jpg,plantdoc,late_blight,0.8281354308128357
+pakistan_all/Tomato_mold_leaf/IMG-20240727-WA0100.jpg,other_original,,6,plantvillage/Tomato___Late_blight/b6a42b14-eb81-4e7b-9ca7-be9bed86c3b8___GHLB Leaf 1.5 Day 12.jpg,plantvillage,late_blight,0.7543071508407593
+pakistan_all/Tomato_mold_leaf/IMG-20240727-WA0108.jpg,other_original,,10,plantdoc/train/Tomato Septoria leaf spot/tomato-septoria-leaf-spot-.jpg,plantdoc_all,,0.8243823051452637
+pakistan_all/Tomato_mold_leaf/IMG-20240727-WA0112.jpg,other_original,,6,plantdoc/train/Tomato mold leaf/23633262_1572609386115825_1396180255_o.jpg,plantdoc_all,,0.8469646573066711
+pakistan_all/Tomato_mold_leaf/IMG-20240727-WA0115.jpg,other_original,,4,plantdoc/train/Tomato mold leaf/tomato-leaf-2.jpg,plantdoc_all,,0.8740611672401428
+pakistan_all/Tomato_mold_leaf/IMG-20240727-WA0117.jpg,other_original,,7,plantdoc/train/Tomato leaf late blight/LateBlight-Leaflet-Large-Spot_9005-ROTATED-sbzntn.jpg,plantdoc,late_blight,0.869937002658844
+pakistan_all/Tomato_mold_leaf/IMG-20240727-WA0118.jpg,other_original,,6,plantdoc/train/Tomato mold leaf/IMG_7442%20resized_0.preview.jpg,plantdoc_all,,0.7453294396400452
+pakistan_all/Tomato_mold_leaf/IMG-20240727-WA0120.jpg,other_original,,0,plantdoc/train/Tomato mold leaf/leaf_mold_tomato1x1200.jpg,plantdoc_all,,0.8165054321289062
+pakistan_all/Tomato_mold_leaf/IMG-20240727-WA0123.jpg,other_original,,4,plantdoc/train/Tomato mold leaf/tomato_leaf-mold_03_zoom.jpg,plantdoc_all,,0.8210882544517517
+pakistan_all/Tomato_mold_leaf/IMG-20240727-WA0124.jpg,other_original,,4,plantdoc/train/Tomato leaf bacterial spot/bacterial-speck-tomato-3.jpg,plantdoc_all,,0.8040719628334045
+pakistan_all/Tomato_mold_leaf/IMG-20240727-WA0125.jpg,other_original,,5,plantdoc/train/Tomato mold leaf/23633262_1572609386115825_1396180255_o.jpg,plantdoc_all,,0.8345149755477905
+pakistan_all/Tomato_mold_leaf/IMG-20240727-WA0149.jpg,other_original,,5,plantdoc/train/Tomato mold leaf/tomato_leaf-mold_02_zoom.jpg,plantdoc_all,,0.8321616649627686
+pakistan_all/Tomato_mold_leaf/IMG-20240727-WA0151.jpg,other_original,,6,plantdoc/train/Tomato mold leaf/tomato-leaf-2.jpg,plantdoc_all,,0.8633008003234863
+pakistan_all/Tomato_mold_leaf/IMG-20240727-WA0153.jpg,other_original,,0,plantdoc/train/Tomato mold leaf/607-155-0.jpg,plantdoc_all,,0.8235470056533813
+pakistan_all/Tomato_mold_leaf/IMG-20240727-WA0154.jpg,other_original,,4,plantdoc/train/Tomato leaf late blight/LateBlight-Leaflet-Large-Spot_9005-ROTATED-sbzntn.jpg,plantdoc,late_blight,0.8158847093582153
+pakistan_all/Tomato_mold_leaf/IMG-20240727-WA0155.jpg,other_original,,4,plantdoc/test/Tomato leaf yellow virus/8226402877_9abf151b5b_b.jpg,plantdoc,leaf_curl,0.7708457112312317
+pakistan_all/Tomato_mold_leaf/IMG-20240727-WA0156.jpg,other_original,,6,plantdoc/train/Tomato Septoria leaf spot/5866245865865216.jpeg.jpg,plantdoc_all,,0.8580160737037659
+pakistan_all/Tomato_mold_leaf/IMG-20240727-WA0157.jpg,other_original,,5,plantdoc/train/Tomato mold leaf/tomato_leaf-mold_02_zoom.jpg,plantdoc_all,,0.8120735287666321
+pakistan_all/Tomato_mold_leaf/IMG-20240727-WA0165.jpg,other_original,,5,plantdoc/train/Tomato mold leaf/tomato-leaf-2.jpg,plantdoc_all,,0.7296228408813477
+pakistan_all/Tomato_mold_leaf/IMG-20240727-WA0167.jpg,other_original,,0,plantdoc/train/Tomato mold leaf/tomato_leaf-mold_02_zoom.jpg,plantdoc_all,,0.8408556580543518
+pakistan_all/Tomato_mold_leaf/IMG-20240727-WA0169.jpg,other_original,,6,plantvillage/Tomato___Late_blight/e03a5780-cd8e-431e-8497-4d1233c793d2___GHLB_PS Leaf 28.1 Day 13.jpg,plantvillage,late_blight,0.754404604434967
+pakistan_all/Tomato_mold_leaf/IMG-20240727-WA0172.jpg,other_original,,5,plantdoc/train/Tomato leaf late blight/LateBlight-Leaflet-Large-Spot_9005-ROTATED-sbzntn.jpg,plantdoc,late_blight,0.8716713786125183
+pakistan_all/Tomato_mold_leaf/IMG-20240727-WA0174.jpg,other_original,,7,plantdoc/train/Tomato leaf bacterial spot/38849847120_7ae02bd6c3_b.jpg,plantdoc_all,,0.8810589909553528
+pakistan_all/Tomato_mold_leaf/IMG-20240727-WA0176.jpg,other_original,,5,plantdoc/train/Tomato Septoria leaf spot/PHOTO_1333642740144.jpg,plantdoc_all,,0.7762845158576965
+pakistan_all/Tomato_mold_leaf/IMG-20240727-WA0197.jpg,other_original,,5,plantdoc/train/Tomato mold leaf/23633262_1572609386115825_1396180255_o.jpg,plantdoc_all,,0.7008748054504395
+pakistan_all/Tomato_mold_leaf/IMG-20240727-WA0199.jpg,other_original,,6,plantdoc/train/Tomato Septoria leaf spot/septoria+leaf+spota.jpg,plantdoc_all,,0.8349818587303162
+pakistan_all/Tomato_mold_leaf/IMG-20240728-WA0014.jpg,other_original,,6,plantdoc/train/Tomato mold leaf/leaf_mold_tomato6x1200.jpg,plantdoc_all,,0.8325356841087341
+pakistan_all/Tomato_mold_leaf/IMG-20240728-WA0015.jpg,other_original,,5,plantvillage/Tomato___Late_blight/fdbc3a0b-5da5-452d-a6e4-b5a5e6dc396a___GHLB2 Leaf 8575.jpg,plantvillage,late_blight,0.8241424560546875
+pakistan_all/Tomato_mold_leaf/IMG-20240728-WA0016.jpg,other_original,,6,plantdoc/train/Tomato leaf late blight/tomato_late-blight_01_zoom.jpg,plantdoc,late_blight,0.8252807259559631
+pakistan_all/Tomato_mold_leaf/IMG-20240728-WA0019.jpg,other_original,,5,plantdoc/train/Tomato leaf yellow virus/tomato-yellow-leaf-curl-virus-tylvcv-symptoms-on-a-tomato-plant-under-BMYHXY.jpg,plantdoc,leaf_curl,0.7744999527931213
+pakistan_all/Tomato_mold_leaf/IMG-20240728-WA0020.jpg,other_original,,0,plantdoc/train/Tomato leaf bacterial spot/bacterialspottomato2.jpg,plantdoc_all,,0.8550824522972107
+pakistan_all/Tomato_mold_leaf/IMG-20240728-WA0021.jpg,other_original,,0,plantdoc/train/Tomato Early blight leaf/Tomato-Early-Blight.jpg,plantdoc,early_blight,0.802607536315918
+pakistan_all/Tomato_mold_leaf/IMG-20240728-WA0024.jpg,other_original,,4,plantvillage/Tomato___Late_blight/be22c9d7-82af-4062-89c3-24cc59d461dd___GHLB Leaf 1.6 Day 12.jpg,plantvillage,late_blight,0.8396382331848145
+pakistan_all/Tomato_mold_leaf/IMG-20240728-WA0026.jpg,other_original,,5,plantdoc/train/Tomato mold leaf/Fig.%2015_opta.jpg,plantdoc_all,,0.6863364577293396
+pakistan_all/Tomato_mold_leaf/IMG-20240728-WA0028.jpg,other_original,,4,plantvillage/Tomato___Late_blight/b6a42b14-eb81-4e7b-9ca7-be9bed86c3b8___GHLB Leaf 1.5 Day 12.jpg,plantvillage,late_blight,0.8038402199745178
+pakistan_all/Tomato_mold_leaf/IMG-20240728-WA0029.jpg,other_original,,7,plantdoc/train/Tomato mold leaf/leaf_mold_tomato6x1200.jpg,plantdoc_all,,0.8274879455566406
+pakistan_all/Tomato_mold_leaf/IMG-20240728-WA0035.jpg,other_original,,5,netrokona/Healthy Leaf/image_0263.jpg,netrokona,healthy,0.7778266668319702
+pakistan_all/Tomato_mold_leaf/IMG-20240728-WA0036.jpg,other_original,,6,plantdoc/train/Tomato leaf mosaic virus/tmv-tomato-16.jpg,plantdoc_all,,0.8678261041641235
+pakistan_all/Tomato_mold_leaf/IMG-20240728-WA0041.jpg,other_original,,7,plantdoc/train/Tomato leaf late blight/tomato_late-blight_01_zoom.jpg,plantdoc,late_blight,0.8511030077934265
+pakistan_all/Tomato_mold_leaf/IMG-20240728-WA0045.jpg,other_original,,5,plantdoc/train/Tomato mold leaf/23633262_1572609386115825_1396180255_o.jpg,plantdoc_all,,0.7858066558837891
+pakistan_all/Tomato_mold_leaf/IMG-20240728-WA0046.jpg,other_original,,6,plantdoc/train/Tomato leaf mosaic virus/tmv-tomato-16.jpg,plantdoc_all,,0.8373428583145142
+pakistan_all/Tomato_mold_leaf/IMG-20240728-WA0047.jpg,other_original,,5,plantdoc/train/Tomato mold leaf/2195890.jpg,plantdoc_all,,0.8169931769371033
+pakistan_all/Tomato_mold_leaf/IMG-20240728-WA0049.jpg,other_original,,0,plantdoc/train/Tomato mold leaf/23601051_1572608349449262_2029169498_o.jpg,plantdoc_all,,0.8278618454933167
+pakistan_all/Tomato_mold_leaf/IMG-20240728-WA0050.jpg,other_original,,5,plantdoc/train/Tomato leaf yellow virus/tj5itxzunn3k.jpg,plantdoc,leaf_curl,0.8754571080207825
+pakistan_all/Tomato_mold_leaf/IMG-20240728-WA0051.jpg,other_original,,7,plantdoc/train/Tomato Early blight leaf/12July_mwnews_3-C.jpg,plantdoc,early_blight,0.8521750569343567
+pakistan_all/Tomato_mold_leaf/IMG-20240728-WA0053.jpg,other_original,,5,plantdoc/test/Tomato mold leaf/dscn6689.jpg,plantdoc_all,,0.7829681038856506
+pakistan_all/Tomato_mold_leaf/IMG-20240728-WA0054.jpg,other_original,,4,plantdoc/train/Tomato Septoria leaf spot/Septoria-leaf-spot-on-tomato-FOR-WEB.jpg,plantdoc_all,,0.8451120257377625
+pakistan_all/Tomato_mold_leaf/IMG-20240728-WA0055.jpg,other_original,,6,plantdoc/train/Tomato mold leaf/100_4542.jpg,plantdoc_all,,0.8583272695541382
+pakistan_all/Tomato_mold_leaf/IMG-20240728-WA0057.jpg,other_original,,6,plantdoc/train/Tomato Septoria leaf spot/PHOTO_1333642740144.jpg,plantdoc_all,,0.7472772598266602
+pakistan_all/Tomato_mold_leaf/IMG-20240728-WA0058.jpg,other_original,,5,plantdoc/train/Tomato leaf mosaic virus/tomato-mosaic-virus-1.jpg,plantdoc_all,,0.8477501273155212
+pakistan_all/Tomato_mold_leaf/IMG-20240728-WA0059.jpg,other_original,,5,plantdoc/train/Tomato leaf mosaic virus/tomato-mosaic-virus-1.jpg,plantdoc_all,,0.8508860468864441
+pakistan_all/Tomato_mold_leaf/IMG-20240728-WA0060.jpg,other_original,,4,plantdoc/train/Tomato mold leaf/23633262_1572609386115825_1396180255_o.jpg,plantdoc_all,,0.8613988757133484
+pakistan_all/Tomato_mold_leaf/IMG-20240728-WA0061.jpg,other_original,,4,plantdoc/train/Tomato mold leaf/23601051_1572608349449262_2029169498_o.jpg,plantdoc_all,,0.814117431640625
+pakistan_all/Tomato_mold_leaf/IMG-20240728-WA0063.jpg,other_original,,6,plantdoc/train/Tomato leaf late blight/tomato_late-blight_01_zoom.jpg,plantdoc,late_blight,0.8735112547874451
+pakistan_all/Tomato_mold_leaf/IMG-20240728-WA0064.jpg,other_original,,8,plantdoc/train/Tomato leaf/100_8283.jpg,plantdoc,healthy,0.8203373551368713
+pakistan_all/Tomato_mold_leaf/IMG-20240728-WA0065.jpg,other_original,,5,plantdoc/train/Tomato mold leaf/GIVXB.jpg,plantdoc_all,,0.8017346858978271
+pakistan_all/Tomato_mold_leaf/IMG-20240728-WA0066.jpg,other_original,,5,plantdoc/train/Tomato leaf yellow virus/tj5itxzunn3k.jpg,plantdoc,leaf_curl,0.8665966987609863
+pakistan_all/Tomato_mold_leaf/IMG-20240728-WA0067.jpg,other_original,,6,plantdoc/train/Tomato leaf late blight/lb2.jpg,plantdoc,late_blight,0.8469893932342529
+pakistan_all/Tomato_mold_leaf/IMG-20240728-WA0068.jpg,other_original,,5,plantdoc/train/Tomato leaf bacterial spot/image3_original.JPG?1472755422.jpg,plantdoc_all,,0.7547391653060913
+pakistan_all/Tomato_mold_leaf/IMG-20240728-WA0070.jpg,other_original,,6,plantdoc/train/Tomato leaf bacterial spot/Bacterial+Speck+-+Tomatoes.jpg,plantdoc_all,,0.8919126987457275
+pakistan_all/Tomato_mold_leaf/IMG-20240728-WA0073.jpg,other_original,,6,plantdoc/train/Tomato leaf bacterial spot/pddl-highlights-fig-1-bact-spot.jpg,plantdoc_all,,0.8521051406860352
+pakistan_all/Tomato_mold_leaf/IMG-20240728-WA0074.jpg,other_original,,5,plantdoc/train/Tomato leaf bacterial spot/image3_original.JPG?1472755422.jpg,plantdoc_all,,0.8759469985961914
+pakistan_all/Tomato_mold_leaf/IMG-20240728-WA0075.jpg,other_original,,6,plantdoc/train/Tomato leaf bacterial spot/Canker-GHTom-CAG-leaf-collapse-copy-50-QUALITY-1ur7cyk.jpg,plantdoc_all,,0.834793210029602
+pakistan_all/Tomato_mold_leaf/IMG-20240728-WA0077.jpg,other_original,,5,plantdoc/train/Tomato leaf late blight/TomatoBlight.JPG.jpg,plantdoc,late_blight,0.8512290716171265
+pakistan_all/Tomato_mold_leaf/IMG-20240728-WA0078.jpg,other_original,,10,plantdoc/train/Tomato Septoria leaf spot/septoria+leaf+spota.jpg,plantdoc_all,,0.8717164397239685
+pakistan_all/Tomato_mold_leaf/IMG-20240728-WA0079.jpg,other_original,,5,plantdoc/train/Tomato leaf late blight/TomatoBlight.JPG.jpg,plantdoc,late_blight,0.8172169327735901
+pakistan_all/Tomato_mold_leaf/IMG-20240728-WA0080.jpg,other_original,,6,plantdoc/train/Tomato mold leaf/Fig.%2016_opt.jpg,plantdoc_all,,0.81880784034729
+pakistan_all/Tomato_mold_leaf/IMG-20240728-WA0083.jpg,other_original,,6,plantdoc/train/Tomato Early blight leaf/spotonleaf1.jpg,plantdoc,early_blight,0.8472822308540344
+pakistan_all/Tomato_mold_leaf/IMG-20240728-WA0085.jpg,other_original,,6,plantdoc/train/Tomato leaf bacterial spot/Bacterial+Speck+-+Tomatoes.jpg,plantdoc_all,,0.8865777850151062
+pakistan_all/Tomato_mold_leaf/IMG-20240728-WA0086.jpg,other_original,,6,plantdoc/train/Tomato mold leaf/23633262_1572609386115825_1396180255_o.jpg,plantdoc_all,,0.8731912970542908
+pakistan_all/Tomato_mold_leaf/IMG-20240728-WA0087.jpg,other_original,,4,plantdoc/train/Tomato leaf mosaic virus/fig2-2k11-1-12.jpg,plantdoc_all,,0.8944751620292664
+pakistan_all/Tomato_mold_leaf/IMG-20240728-WA0089.jpg,other_original,,5,plantdoc/train/Tomato mold leaf/23633262_1572609386115825_1396180255_o.jpg,plantdoc_all,,0.8187469840049744
+pakistan_all/Tomato_mold_leaf/IMG-20240728-WA0093.jpg,other_original,,4,plantdoc/train/Tomato leaf late blight/photo-2.jpg,plantdoc,late_blight,0.8329982161521912
+pakistan_all/Tomato_mold_leaf/IMG-20240728-WA0094.jpg,other_original,,5,plantdoc/train/Tomato mold leaf/tomato_leaf-mold_02_zoom.jpg,plantdoc_all,,0.8006332516670227
+pakistan_all/Tomato_mold_leaf/IMG-20240728-WA0096.jpg,other_original,,0,plantdoc/train/Tomato mold leaf/HighTunnel_TLM6.jpg,plantdoc_all,,0.7635148167610168
+pakistan_all/Tomato_mold_leaf/IMG-20240728-WA0101.jpg,other_original,,9,plantdoc/train/Tomato mold leaf/23633262_1572609386115825_1396180255_o.jpg,plantdoc_all,,0.8809798955917358
+pakistan_all/Tomato_mold_leaf/IMG-20240728-WA0102.jpg,other_original,,8,plantdoc/train/Tomato leaf bacterial spot/Canker-GHTom-CAG-leaf-collapse-copy-50-QUALITY-1ur7cyk.jpg,plantdoc_all,,0.8245490193367004
+pakistan_all/Tomato_mold_leaf/IMG-20240728-WA0103.jpg,other_original,,7,plantdoc/train/Tomato leaf mosaic virus/tomato-mosaic-virus-1.jpg,plantdoc_all,,0.8522933125495911
+pakistan_all/Tomato_mold_leaf/IMG-20240728-WA0107.jpg,other_original,,5,plantdoc/train/Tomato leaf bacterial spot/IMG_2348.jpg,plantdoc_all,,0.8342260122299194
+pakistan_all/Tomato_mold_leaf/IMG-20240728-WA0108.jpg,other_original,,5,plantdoc/train/Tomato mold leaf/23601051_1572608349449262_2029169498_o.jpg,plantdoc_all,,0.8416950106620789
+pakistan_all/Tomato_mold_leaf/IMG-20240729-WA0075.jpg,other_original,,0,plantdoc/train/Tomato mold leaf/tomato_leaf-mold_02_zoom.jpg,plantdoc_all,,0.8674522042274475
+pakistan_all/Tomato_mold_leaf/IMG-20240812-WA0183.jpg,other_original,,8,plantdoc/train/Tomato mold leaf/leafmoldtomato1.jpg,plantdoc_all,,0.8946423530578613
+pakistan_all/Tomato_mold_leaf/IMG-20240812-WA0209.jpg,other_original,,7,plantdoc/train/Tomato leaf late blight/late_blight_tomato_leaf_.jpg,plantdoc,late_blight,0.8738806247711182
+pakistan_all/Tomato_mold_leaf/IMG-20240812-WA0245.jpg,other_original,,5,plantdoc/train/Tomato Septoria leaf spot/Septoria-leaf-spot-on-tomato-FOR-WEB.jpg,plantdoc_all,,0.8487497568130493
+pakistan_all/Tomato_mold_leaf/IMG-20240812-WA0349.jpg,other_original,,5,plantdoc/train/Tomato leaf mosaic virus/tmv-tomato-16.jpg,plantdoc_all,,0.8720551133155823
+pakistan_all/Tomato_mold_leaf/IMG_1261.jpg,other_original,,380,plantdoc/train/Tomato mold leaf/IMG_1261.jpg,plantdoc_all,,0.9999994039535522
+pakistan_all/Tomato_mold_leaf/IMG_20251102_154920.jpg,other_original,,8,plantvillage/Tomato___Late_blight/12c80d02-59c6-4db4-a96e-b28c3fdaf3c2___GHLB_PS Leaf 1.2 Day 9.jpg,plantvillage,late_blight,0.8243125677108765
+pakistan_all/Tomato_mold_leaf/IMG_20251102_155427.jpg,other_original,,8,plantdoc/train/Tomato mold leaf/23633262_1572609386115825_1396180255_o.jpg,plantdoc_all,,0.8925600647926331
+pakistan_all/Tomato_mold_leaf/IMG_20251102_155449.jpg,other_original,,20,plantdoc/train/Tomato mold leaf/leafmoldtomato1.jpg,plantdoc_all,,0.8898250460624695
+pakistan_all/Tomato_mold_leaf/IMG_20251102_155536.jpg,other_original,,9,plantdoc/train/Tomato Septoria leaf spot/septoria+leaf+spota.jpg,plantdoc_all,,0.8421887755393982
+pakistan_all/Tomato_mold_leaf/IMG_20251102_155636.jpg,other_original,,5,plantdoc/train/Tomato leaf bacterial spot/71c944d61b08f6373a9a38d3c250cb2e.jpg,plantdoc_all,,0.8119810819625854
+pakistan_all/Tomato_mold_leaf/IMG_20251102_155801.jpg,other_original,,7,plantdoc/test/Tomato leaf/Tomato59.JPG.jpg,plantdoc,healthy,0.8301164507865906
+pakistan_all/Tomato_mold_leaf/IMG_20251102_155812.jpg,other_original,,5,plantdoc/train/Tomato mold leaf/23600077_1572609202782510_2145699867_o.jpg,plantdoc_all,,0.8242322206497192
+pakistan_all/Tomato_mold_leaf/IMG_20251102_160906.jpg,other_original,,5,plantdoc/train/Tomato leaf bacterial spot/Canker-GHTom-CAG-leaf-collapse-copy-50-QUALITY-1ur7cyk.jpg,plantdoc_all,,0.8592124581336975
+pakistan_all/Tomato_mold_leaf/IMG_20251102_160910.jpg,other_original,,7,plantdoc/test/Tomato mold leaf/dscn6689.jpg,plantdoc_all,,0.8677257895469666
+pakistan_all/Tomato_mold_leaf/IMG_20251102_160956.jpg,other_original,,6,plantdoc/train/Tomato mold leaf/23633262_1572609386115825_1396180255_o.jpg,plantdoc_all,,0.8735066056251526
+pakistan_all/Tomato_mold_leaf/IMG_20251102_161015.jpg,other_original,,5,plantdoc/train/Tomato leaf bacterial spot/71c944d61b08f6373a9a38d3c250cb2e.jpg,plantdoc_all,,0.7116029262542725
+pakistan_all/Tomato_mold_leaf/Leaf+mold+tomato+%25282%2529.JPG.jpg,other_original,,800,plantdoc/train/Tomato mold leaf/Leaf+mold+tomato+%25282%2529.JPG.jpg,plantdoc_all,,0.9999994039535522
+pakistan_all/Tomato_mold_leaf/Leaf-mold-web.jpg,other_original,,800,plantdoc/train/Tomato mold leaf/Leaf-mold-web.jpg,plantdoc_all,,0.999999463558197
+pakistan_all/Tomato_mold_leaf/Tomato+leaf+mold.jpg,other_original,,801,plantdoc/train/Tomato mold leaf/Tomato+leaf+mold.jpg,plantdoc_all,,0.9999995231628418
+pakistan_all/Tomato_mold_leaf/TomatoLeafMold1-50QUALITY-16lgkq6.jpg,other_original,,634,plantdoc/train/Tomato mold leaf/TomatoLeafMold1-50QUALITY-16lgkq6.jpg,plantdoc_all,,0.9999995231628418
+pakistan_all/Tomato_mold_leaf/dscn6690.jpg,other_original,,800,plantdoc/train/Tomato mold leaf/dscn6690.jpg,plantdoc_all,,0.9999994039535522
+pakistan_all/Tomato_mold_leaf/leaf%2Binf%2B800%2B1.jpg,other_original,,800,plantdoc/train/Tomato mold leaf/leaf%2Binf%2B800%2B1.jpg,plantdoc_all,,0.9999996423721313
+pakistan_all/Tomato_mold_leaf/leaf_mold_nightshade1x500.jpg,other_original,,800,plantdoc/train/Tomato mold leaf/leaf_mold_nightshade1x500.jpg,plantdoc_all,,0.9999998211860657
+pakistan_all/Tomato_mold_leaf/leaf_mold_nightshade2x500.jpg,other_original,,735,plantdoc/train/Tomato mold leaf/leaf_mold_nightshade2x500.jpg,plantdoc_all,,0.9999997019767761
+pakistan_all/Tomato_mold_leaf/leaf_mold_tomato1x1200.jpg,other_original,,802,plantdoc/train/Tomato mold leaf/leaf_mold_tomato1x1200.jpg,plantdoc_all,,0.999999463558197
+pakistan_all/Tomato_mold_leaf/leaf_mold_tomato2x1200.jpg,other_original,,800,plantdoc/train/Tomato mold leaf/leaf_mold_tomato2x1200.jpg,plantdoc_all,,0.9999991655349731
+pakistan_all/Tomato_mold_leaf/leaf_mold_tomato3x1200.jpg,other_original,,800,plantdoc/train/Tomato mold leaf/leaf_mold_tomato3x1200.jpg,plantdoc_all,,0.9999998211860657
+pakistan_all/Tomato_mold_leaf/leaf_mold_tomato4x1200.jpg,other_original,,800,plantdoc/train/Tomato mold leaf/leaf_mold_tomato4x1200.jpg,plantdoc_all,,0.9999996423721313
+pakistan_all/Tomato_mold_leaf/leaf_mold_tomato5x1200.jpg,other_original,,800,plantdoc/train/Tomato mold leaf/leaf_mold_tomato5x1200.jpg,plantdoc_all,,0.9999999403953552
+pakistan_all/Tomato_mold_leaf/leaf_mold_tomato6x1200.jpg,other_original,,800,plantdoc/train/Tomato mold leaf/leaf_mold_tomato6x1200.jpg,plantdoc_all,,0.9999999403953552
+pakistan_all/Tomato_mold_leaf/leaf_mold_tomato7x1200.jpg,other_original,,800,plantdoc/train/Tomato mold leaf/leaf_mold_tomato7x1200.jpg,plantdoc_all,,0.9999998211860657
+pakistan_all/Tomato_mold_leaf/leafmoldtomato1.jpg,other_original,,191,plantdoc/train/Tomato mold leaf/leafmoldtomato1.jpg,plantdoc_all,,0.9999996423721313
+pakistan_all/Tomato_mold_leaf/leafmoldtomato2.jpg,other_original,,429,plantdoc/train/Tomato mold leaf/leafmoldtomato2.jpg,plantdoc_all,,0.9999998807907104
+pakistan_all/Tomato_mold_leaf/pm3.jpg,other_original,,418,plantdoc/train/Tomato mold leaf/pm3.jpg,plantdoc_all,,0.9999998211860657
+pakistan_all/Tomato_mold_leaf/tomato-gray-leaf-spot.jpg,other_original,,800,plantdoc/train/Tomato mold leaf/tomato-gray-leaf-spot.jpg,plantdoc_all,,0.9999997615814209
+pakistan_all/Tomato_mold_leaf/tomato-leaf-2.jpg,other_original,,120,plantdoc/train/Tomato mold leaf/tomato-leaf-2.jpg,plantdoc_all,,0.9999997019767761
+pakistan_all/Tomato_mold_leaf/tomato-leaf-mold.jpg,other_original,,195,plantdoc/train/Tomato mold leaf/tomato-leaf-mold.jpg,plantdoc_all,,0.9999992251396179
+pakistan_all/Tomato_mold_leaf/tomato_fulvia.jpg,other_original,,800,plantdoc/train/Tomato mold leaf/tomato_fulvia.jpg,plantdoc_all,,0.9999995827674866
+pakistan_all/Tomato_mold_leaf/tomato_leaf-mold_02_zoom.jpg,other_original,,709,plantdoc/train/Tomato mold leaf/tomato_leaf-mold_02_zoom.jpg,plantdoc_all,,0.9999997615814209
+pakistan_all/Tomato_mold_leaf/tomato_leaf-mold_03_zoom.jpg,other_original,,664,plantdoc/train/Tomato mold leaf/tomato_leaf-mold_03_zoom.jpg,plantdoc_all,,0.9999997019767761

@@ -1,0 +1,5 @@
+dataset,images,groups,singletons,multi_groups,images_in_multi,largest,p99
+plantvillage,9855,9688,9544,144,311,6,2.0
+netrokona,2000,1973,1946,27,54,2,2.0
+plantdoc,334,325,316,9,18,2,2.0
+pakistan_field,142,142,142,0,0,1,1.0

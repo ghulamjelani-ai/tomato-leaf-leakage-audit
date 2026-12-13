@@ -1,0 +1,45 @@
+config,platform,n_seeds,seed_mean,seed_sd,ensemble,ci_lo,ci_hi,two_level_lo,two_level_hi,clean_ensemble,clean_lo,clean_hi
+E2 deit_small netrokona,Kaggle (paper E2),3,0.3702,0.0656,0.3906,0.2923,0.4536,0.2598,0.4934,0.3906,0.2862,0.4556
+E2 deit_small plantdoc,Kaggle (paper E2),3,0.3801,0.0401,0.3775,0.2979,0.4637,0.2839,0.4798,0.3775,0.2958,0.4666
+E2 deit_small plantvillage,Kaggle (paper E2),3,0.1351,0.0175,0.1209,0.0701,0.1835,0.0684,0.1964,0.1209,0.0694,0.1916
+E2 efficientnet_b0 netrokona,Kaggle (paper E2),3,0.3023,0.0378,0.2725,0.1915,0.3372,0.1998,0.3864,0.2725,0.1891,0.3362
+E2 efficientnet_b0 plantdoc,Kaggle (paper E2),3,0.3168,0.0404,0.3022,0.2206,0.3728,0.2183,0.3868,0.3022,0.2222,0.3767
+E2 efficientnet_b0 plantvillage,Kaggle (paper E2),3,0.1321,0.0129,0.1363,0.0771,0.2117,0.0714,0.2088,0.1363,0.0773,0.2188
+E2 mobilenet_v3_large netrokona,Kaggle (paper E2),3,0.3231,0.0768,0.3413,0.2147,0.4352,0.2061,0.4593,0.3413,0.2087,0.4398
+E2 mobilenet_v3_large plantdoc,Kaggle (paper E2),3,0.3577,0.0153,0.3824,0.2732,0.4446,0.2493,0.4464,0.3824,0.2729,0.4448
+E2 mobilenet_v3_large plantvillage,Kaggle (paper E2),3,0.1488,0.017,0.1597,0.0983,0.2418,0.0941,0.234,0.1597,0.0968,0.2497
+E2 resnet18 netrokona,Kaggle (paper E2),3,0.1277,0.0493,0.1019,0.0478,0.1647,0.0387,0.2125,0.1019,0.0485,0.165
+E2 resnet18 plantdoc,Kaggle (paper E2),3,0.3295,0.0236,0.3343,0.2475,0.4135,0.2438,0.4184,0.3343,0.2487,0.4209
+E2 resnet18 plantvillage,Kaggle (paper E2),3,0.1292,0.0082,0.1487,0.0859,0.2288,0.0724,0.2154,0.1487,0.0866,0.2342
+E3 deit_small_domain_balanced,Kaggle (paper E3),3,0.4654,0.0468,0.4879,0.4103,0.5479,0.3641,0.5655,0.4879,0.4096,0.5526
+E3 deit_small_pooled,Kaggle (paper E3),3,0.4489,0.063,0.4351,0.3494,0.5134,0.3409,0.538,0.4351,0.3455,0.5157
+E3 resnet18_domain_balanced,Kaggle (paper E3),3,0.3529,0.0353,0.3124,0.2235,0.4037,0.2324,0.447,0.3124,0.2238,0.4082
+E3 resnet18_pooled,Kaggle (paper E3),3,0.3539,0.0611,0.3636,0.2817,0.4509,0.2474,0.4615,0.3636,0.284,0.4538
+E7 resnet18 plantvillage,Kaggle,3,0.1203,0.0069,0.1206,0.0658,0.1881,0.0674,0.1945,0.1206,0.0692,0.1885
+E7 resnet18 plantvillage +AdaBN-all,Kaggle,3,0.2407,0.0222,0.2377,0.1585,0.304,0.1572,0.312,0.2377,0.1576,0.305
+E7 resnet18 plantvillage +AdaBN-crossfit,Kaggle,3,0.2723,0.0246,0.259,0.1711,0.3317,0.1702,0.3413,0.259,0.1704,0.3329
+E7 resnet18 plantvillage +AdaBN-first,Kaggle,3,0.1317,0.011,0.1247,0.0695,0.1902,0.0729,0.2085,0.1247,0.0723,0.1935
+E7 resnet18 plantvillage +AdaBN-all_but_first,Kaggle,3,0.2687,0.0227,0.2827,0.193,0.347,0.1786,0.3474,0.2827,0.1923,0.3478
+E7 resnet18 plantvillage +MixStyle(single-source),Kaggle,3,0.127,0.0132,0.1233,0.0648,0.1955,0.0661,0.2038,0.1233,0.0676,0.1979
+E7 resnet18 netrokona,Kaggle,3,0.1137,0.049,0.0866,0.039,0.1559,0.0391,0.2213,0.0866,0.0396,0.1551
+E7 resnet18 netrokona +AdaBN-all,Kaggle,3,0.3866,0.026,0.3743,0.2808,0.4457,0.2869,0.4646,0.3743,0.2828,0.4443
+E7 resnet18 netrokona +AdaBN-crossfit,Kaggle,3,0.3937,0.0312,0.3799,0.2854,0.4512,0.2875,0.4811,0.3799,0.286,0.451
+E7 resnet18 netrokona +AdaBN-first,Kaggle,3,0.2036,0.0331,0.1953,0.1374,0.273,0.1345,0.2913,0.1953,0.1374,0.2728
+E7 resnet18 netrokona +AdaBN-all_but_first,Kaggle,3,0.4032,0.0316,0.3907,0.2967,0.4677,0.2937,0.4927,0.3907,0.2965,0.4675
+E7 resnet18 netrokona +MixStyle(single-source),Kaggle,3,0.0821,0.0619,0.0798,0.0316,0.1281,0.0142,0.1942,0.0798,0.0335,0.1295
+E7 resnet18 plantdoc,Kaggle,3,0.3249,0.0223,0.3343,0.2481,0.4093,0.2436,0.4113,0.3343,0.2482,0.4171
+E7 resnet18 plantdoc +AdaBN-all,Kaggle,3,0.4366,0.0046,0.4435,0.3565,0.5489,0.353,0.5556,0.4435,0.3571,0.5637
+E7 resnet18 plantdoc +AdaBN-crossfit,Kaggle,3,0.4299,0.0161,0.4471,0.3542,0.556,0.3454,0.5536,0.4471,0.3546,0.5674
+E7 resnet18 plantdoc +AdaBN-first,Kaggle,3,0.413,0.0396,0.4298,0.3438,0.5253,0.3327,0.5311,0.4298,0.3453,0.5314
+E7 resnet18 plantdoc +AdaBN-all_but_first,Kaggle,3,0.4449,0.0086,0.46,0.3751,0.5574,0.3633,0.5551,0.46,0.3762,0.5704
+E7 resnet18 plantdoc +MixStyle(single-source),Kaggle,3,0.3178,0.0571,0.3326,0.2483,0.4128,0.2329,0.4242,0.3326,0.25,0.417
+E7 resnet18 all3 balanced,Kaggle,3,0.3489,0.0216,0.3145,0.226,0.4157,0.238,0.4367,0.3145,0.2268,0.4212
+E7 resnet18 all3 balanced +MixStyle(cross-domain),Kaggle,3,0.3505,0.0401,0.3697,0.29,0.461,0.2523,0.4487,0.3697,0.2929,0.4608
+DINOv2 probe plantvillage,Kaggle,1,0.2256,,0.2256,0.1737,0.2771,0.1724,0.2803,0.2256,0.1746,0.2783
+DINOv2 probe netrokona,Kaggle,1,0.4422,,0.4422,0.3428,0.5229,0.3403,0.5234,0.4422,0.3432,0.5277
+DINOv2 probe plantdoc,Kaggle,1,0.4529,,0.4529,0.371,0.5231,0.3686,0.523,0.4529,0.3721,0.5287
+DINOv2 probe all3,Kaggle,1,0.5452,,0.5452,0.452,0.6324,0.4517,0.6272,0.5452,0.4558,0.6354
+"Field-trained resnet18 (5-fold, clusters)",Kaggle,3,0.6061,0.0091,0.5954,0.501,0.657,0.499,0.6674,0.5954,0.4987,0.6562
+"Field-trained deit_small (5-fold, clusters)",Kaggle,3,0.619,0.0083,0.6171,0.5271,0.6817,0.5301,0.687,0.6171,0.5263,0.6812
+"Field-trained DINOv2 probe (5-fold, clusters)",Kaggle,1,0.5963,,0.5963,0.506,0.6577,0.5034,0.6582,0.5963,0.5026,0.6566
+Trained on PK-Residual (resnet18),Kaggle,3,0.3168,0.0175,0.3502,0.2432,0.5017,0.2286,0.482,0.3502,0.2478,0.5153

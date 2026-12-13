@@ -1,0 +1,5 @@
+dataset,features,bal_acc,shuffled_control
+plantvillage,all border pixels (paper),0.6817596018493407,0.24389669808385664
+plantvillage,background pixels only,0.6881582843467021,0.252544550146774
+netrokona,all border pixels (paper),0.8049999999999999,0.25849999999999995
+netrokona,background pixels only,0.7969999999999999,0.251

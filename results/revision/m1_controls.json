@@ -1,0 +1,7 @@
+{
+ "positive_detected_T50": "99.7% [98.1, 99.9]",
+ "negative_FA_T50_all": "3.3% [1.8, 6.0]",
+ "negative_same_photo_ge100": "3.3% [1.8, 6.0]",
+ "negative_FA_T50_after_removing_same_photo": "0.0% [0.0, 1.3]",
+ "negative_99th_pct_after_removal": 14.0
+}

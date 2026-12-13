@@ -1,0 +1,12 @@
+{
+ "mdd": {
+  "E3 deit_small_domain_balanced vs E2 deit_small plantdoc": 0.09628186902034497,
+  "E3 deit_small_pooled vs E2 deit_small plantdoc": 0.10701607660673519,
+  "E3 resnet18_domain_balanced vs E2 resnet18 plantdoc": 0.09178492619046492,
+  "E3 resnet18_pooled vs E2 resnet18 plantdoc": 0.10217040938797003,
+  "E2 deit_small plantdoc vs E2 resnet18 plantdoc": 0.11960339656592614,
+  "E3 deit_small_domain_balanced vs E3 resnet18_domain_balanced": 0.106593944070676
+ },
+ "n_clusters": 45,
+ "n_clean": 142
+}
